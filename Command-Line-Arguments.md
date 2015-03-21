@@ -1,5 +1,10 @@
 This page documents the command line arguments present in vanilla ToEE.
 
+* *-rng:SSSSS*
+
+    Sets the random number generator used by the game. Available types: default, arcanum, mt19937ar
+    Arcanum is just the basic rand() C function, while default is equivalent to mt199937ar, which is the mersenne twister random number generator.
+   
 * *-defaultpartyN*
     
     Where N is 1-5. Will add the given number of template PCs to your party and immediately start the game after the difficulty is chosen. The PCs are created from protos 13100-13104.
