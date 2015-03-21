@@ -1,5 +1,7 @@
 This page documents the command line arguments present in vanilla ToEE.
 
+The command line is converted to lower case before it is processed, which means these options are all case insensitive.
+
 * *-3dsound*
 
     Prints the list of available miles 3d sound providers to the debug output. Example output:
@@ -62,3 +64,91 @@ This page documents the command line arguments present in vanilla ToEE.
 * *-dicetestAAdBB+CC*
 
     Runs a test of dice rolling and outputs its result to the debug output. The +CC is optional. It runs with AA dice having BB sides and adds CC after the roll. It rolls as often as it can for 10 seconds and then outputs a histogram of how often each roll-result occured. [Example Output](https://gist.github.com/shartte/bf536ec7d08182ae9eeb)
+
+* *-cleanproto*
+
+    Sets memory location 0x108EE81C to 1, which seems to be never read from anywhere. **Untested**
+
+* *-mipmapping*
+
+    Sets startup flag 0x20000, which enables mipmapping for textures. Due to the perspective used by ToEE and how small the 3d models are, this might not really look any better. **Untested**
+
+* *-noantialiasing*
+
+    Prevents startup flag 0x10000 from being set. Means that anti aliasing will not be used.
+
+* *-maxrefresh:NN*
+
+    Sets the maximum refresh rate to the given number. **Untested** May not really be used.
+
+* *-geometry:WWWxHHH*
+
+    Sets the dimensions of the window in windowed mode to width WWW and height HHH.
+
+* *-window*
+
+    Enables windowed mode. Sets startup flag 0x20.
+
+* *-shadow_blobby*
+
+    Sets shadow type to 0.
+
+* *-shadow_poly*
+
+    Sets shadow type to 1.
+
+* *-shadow_map*
+
+    Sets shadow type to 2.
+
+* *-maxlevel:NN*
+
+    Sets the maximum level to NN (at most 20).
+
+* *-pathlimitNN*
+
+    If NN is >= 0 and <= 35, it is written to memory location 0x102AF7C0, where it is later read from. Purpose is yet unknown. The default is 10. **Untested**
+
+* *-4637*
+
+    Writes 3 to memory location 0x103072E0. Purpose unknown. It does not seem to be read from. **Untested**
+
+* *-0897*
+
+    Writes 2 to memory location 0x103072E0. Purpose unknown. It does not seem to be read from. **Untested**
+
+* *-2680*
+
+    Writes 1 to memory location 0x103072E0. Purpose unknown. It does not seem to be read from. **Untested**
+
+* *-nonmsmousez*
+
+    Writes 0 to memory location 0x10300974. This could disable mousewheel input. **Untested**
+
+* *-msmousez*
+
+    Writes 1 to memory location 0x10300974, which seems to be the default anyway. **Untested**
+
+* *-norandom*
+
+    Writes 1 to memory location 0x10BDDD9C, which could disable random encounters. **Untested**
+
+* *-animdebug*
+
+    Does nothing. Probably only present in debug builds.
+
+* *-animcatchup*
+
+    Writes 1 to memory location 0x10307538. This flag seems to be saved with and loaded from savegames. Purpose unknown. **Untested**
+
+* *-doublebuffer*
+
+    Sets startup flag 0x2. **Untested**
+
+* *-nosound*
+
+    Sets startup flag 0x2000. **Untested**
+
+* *-fps*
+
+    Sets startup flag 1. Shows an FPS counter in the game.
