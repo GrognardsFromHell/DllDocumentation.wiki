@@ -1,5 +1,28 @@
 This page documents the command line arguments present in vanilla ToEE.
 
+* *-3dsound*
+
+    Prints the list of available miles 3d sound providers to the debug output. Example output:
+
+        Miles Fast 2D Positional Audio initialized.
+        01: Aureal A3D Interactive (TM)
+        02: Aureal A3D 2.0 (TM)
+        03: DirectSound3D Software Emulation
+        04: DirectSound3D Hardware Support
+        05: DirectSound3D 7+ Software - Pan and Volume
+        06: DirectSound3D 7+ Software - Light HRTF
+        07: DirectSound3D 7+ Software - Full HRTF
+        08: Creative Labs EAX 3 (TM)
+        09: Creative Labs EAX 2 (TM)
+        10: Creative Labs EAX (TM)
+        11: RAD Game Tools RSX 3D Audio
+        12: Dolby Surround
+        13: Miles Fast 2D Positional Audio
+
+* *-3dsound:NN* or *-3dsound:SSSSS*
+
+    Allows the 3d sound provider used by the Miles sound system to be set. It either allows setting it by index or by name.
+
 * *-rng:SSSSS*
 
     Sets the random number generator used by the game. Available types: default, arcanum, mt19937ar
