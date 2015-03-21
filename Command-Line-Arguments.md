@@ -33,4 +33,4 @@ This page documents the command line arguments present in vanilla ToEE.
 
 * *-dicetestAAdBB+CC*
 
-    Runs a test of dice rolling and outputs its result to the debug output. The +CC is optional. It runs with AA dice having BB sides and adds CC after the roll. It rolls as often as it can for 10 seconds and then outputs a histogram of how often each roll-result occured.
+    Runs a test of dice rolling and outputs its result to the debug output. The +CC is optional. It runs with AA dice having BB sides and adds CC after the roll. It rolls as often as it can for 10 seconds and then outputs a histogram of how often each roll-result occured. [Example Output](https://gist.github.com/shartte/bf536ec7d08182ae9eeb)
