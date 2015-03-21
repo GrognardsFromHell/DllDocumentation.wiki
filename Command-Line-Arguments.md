@@ -109,6 +109,10 @@ The command line is converted to lower case before it is processed, which means 
 
     If NN is >= 1 and <= 34, it is written to memory location 0x102AF7C0, where it is later read from. Purpose is yet unknown. The default is 10. **Untested**
 
+* *-pathtimelimitNN*
+
+    Written to memory location 0x102AF7C4, where it is later read from. Purpose is yet unknown. The default is 250. **Untested**
+
 * *-4637*
 
     Writes 3 to memory location 0x103072E0. Purpose unknown. It does not seem to be read from. **Untested**
