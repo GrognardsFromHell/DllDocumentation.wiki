@@ -9,10 +9,14 @@ The system supports up to 5000 loaded models concurrently and stores the data in
 The system is initialized by gamelib_init directly and does not seem to be part of the game system array. Apparently the system was developed as a reusable part, since some functions are passed in as callbacks. 
 
 ```c
+// Resolves a numeric mesh id (i.e. from protos.tab) to the actual filename
 typedef int (__cdecl *AasResolveFileFn)(int meshId, char *filenameOut);
+// Runs an arbitrary piece of script code found in the animation frame events
 typedef void (__cdecl *AasRunScriptFn)(const char *script);
 
+// Config structure passed to AasInit from within gamelib_init
 struct AasConfig {
+        // These are used for translating 2d world coordinates into 3d world coordinates
 	float pixelPerWorldTile1; // = 0x41E24630
 	float pixelPerWorldTile2; // = 0x41E24630
 	AasResolveFileFn getSkaFilename; // = 0x10004230
