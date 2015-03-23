@@ -3,7 +3,7 @@ Sequence Array: 0x118A09A0 ActionSequences ActSeq_Array[32]
 
 Current sequence pointer (global): 0x1186A8F0 ActionSequences *pActSeq_Cur
 
-Callbacks 0x102CC5C8 void * pActionCallbacks[ 68,12]<b>
+Callbacks 0x102CC5C8 void * pActionCallbacks[ 68,12]<br>
 lkj
 
 ### Action Callbacks
