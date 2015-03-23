@@ -4,7 +4,7 @@ Sequence Array: 0x118A09A0 ActionSequences ActSeq_Array[32]
 Current sequence pointer (global): 0x1186A8F0 ActionSequences *pActSeq_Cur
 
 Callbacks 0x102CC5C8 void * actionFuncs[ 68,12]<br>
-(some are actua
+
 
 ### Action Callbacks
 actionFuncs+0h   add to sequnce func (arg is D20A)
