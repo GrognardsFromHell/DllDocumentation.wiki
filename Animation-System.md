@@ -29,3 +29,14 @@ struct AasConfig {
 
 void AasInit(const AasConfig *config); // @ 0x102640B0
 ```
+
+# Frame Events
+Frames in animations can be associated with events. An event has a type and a string parameter.
+
+There are three types of events.
+
+## script
+
+Executes an arbitrary fragment of Python code when the frame is reached. The python code to execute is the event parameter. All globals are available. No special locals are set for this. Instead, there is a global Python object "anim_obj", which points to the object being animated. In the DLL, this is backed by a `PyObject*` at address 0x10BCA76C. 
+
+This object is initialized in the function @ 0x100B40A0 to be a tuple containing a 64-bit integer, which is initially 0. This value is apparently overwritten with the object handle of the object being animated before the event handler is called. This happens in the function @ 0x100AEDA0.
