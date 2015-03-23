@@ -1,6 +1,7 @@
 ### Action Sequence
 
 pActionFuncs+0h   add to sequnce func (arg is D20A)
+
 pActionFuncs+8h   check action func
 pActionFuncs+Ch   check target func         if return is nonzero -> problem
 pActionFuncs+10h  ?? func (was null for the spell I checked)  is Perform func for at least one case (perform standard attack)  (maybe it's actually a to hit perform?)
