@@ -1,0 +1,7 @@
+The game objects in ToEE are based on a generic object model that uses a field list. Each field has a numeric index. Those indices are documented here. The first 40-50 fields or so are mixed up and we are still trying to figure out why.
+
+Confirmed fields:
+
+ Field Name | Index           | Remarks
+ ------------- |:-------------:| -----:
+obj_f_flags | 22 | From debug msgs
