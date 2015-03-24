@@ -1,5 +1,14 @@
 Time events seem to be a system that schedules callbacks for ToEE subsystems in a very flexible way.
 
+### Queue Types
+
+Directly above the subsystem table are these three strings:
+* Real-Time
+* Game-Time
+* Game-Time2 (Animations)
+
+Which leads me to believe that queue-type 0 to 2 correspond to these types in order.
+
 ### Subsystems
 
 Id | Name | field_14 | field_18 | Queue Type | Expired Callback | Unk Callback | field_28
