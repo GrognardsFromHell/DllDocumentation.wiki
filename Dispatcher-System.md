@@ -1,3 +1,5 @@
+TODO: Explain what the dispatcher system actually is. Is it related to the D20 rule set? What does it do?
+
 ### Dispatcher Types:
 
 0x01 - Condition OnApply
