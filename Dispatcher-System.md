@@ -1,4 +1,4 @@
-Dispatcher Types:
+### Dispatcher Types:
 
 0x01 - Condition OnApply
 0x03 - Condition Guard (checks this before applying condition)
