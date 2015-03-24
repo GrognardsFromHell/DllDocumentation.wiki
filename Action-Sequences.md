@@ -1,3 +1,5 @@
+TODO: Explain what action sequences actually do, what are they used for?
+
 ### Globals
 Sequence Array: 0x118A09A0 ActionSequences ActSeq_Array[32]
 
