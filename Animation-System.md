@@ -1,3 +1,6 @@
+
+# Overview
+
 ![](https://github.com/CircleOf8/DllDocumentation/blob/master/images/toee_anims.png)
 
 The ToEE animation system (called `aas` internally) handles 3D models and how they are animated using skeletal animation. The animation is performed on the CPU in memory and does not offload any computations to the GPU.
@@ -6,7 +9,9 @@ As is apparent in some places, the system was written in C++ and uses several cl
 
 The system supports up to 5000 loaded models concurrently and stores the data in a global array @ 0x10EFB900.
 
-# Initialization
+## AAS
+
+### Initialization
 
 The system is initialized by gamelib_init directly and does not seem to be part of the game system array. Apparently the system was developed as a reusable part, since some functions are passed in as callbacks. 
 
@@ -32,12 +37,12 @@ struct AasConfig {
 void AasInit(const AasConfig *config); // @ 0x102640B0
 ```
 
-# Frame Events
+### Frame Events
 Frames in animations can be associated with events. An event has a type and a string parameter.
 
 There are three types of events.
 
-## script
+#### script
 
 Executes an arbitrary fragment of Python code when the frame is reached. The python code to execute is the event parameter. All globals are available. No special locals are set for this. Instead, there is a global Python object "anim_obj", which points to the object being animated. In the DLL, this is backed by a `PyObject*` at address 0x10BCA76C. 
 
