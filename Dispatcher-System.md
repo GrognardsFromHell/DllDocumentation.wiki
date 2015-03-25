@@ -1,6 +1,6 @@
 The dispatcher system is in charge of handling Conditions. Things like spell effects, class/race abilities and modifiers, feats, immunities, etc.
 
-Conditions are essentially a list of callbacks which you can tack onto an object's Dispatcher.
+Conditions are essentially a list of callbacks which you can tack onto an object's Dispatcher. They can be used to perform queries, store data (e.g. animal companion proto), send signals (e.g. d20_send_signal function), remove other conditions, etc.
 
 ![](https://github.com/CircleOf8/DllDocumentation/blob/master/images/Dispatcher%20Specs.png?raw=true)
 
