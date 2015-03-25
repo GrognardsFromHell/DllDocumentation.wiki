@@ -4,4 +4,5 @@ Confirmed fields:
 
  Field Name | Index           | Remarks
  ------------- |:-------------:| -----:
+obj_f_flags | 22 | From debug msgs<br>
 obj_f_flags | 22 | From debug msgs
