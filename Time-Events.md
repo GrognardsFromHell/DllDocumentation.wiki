@@ -1,17 +1,34 @@
 Time events seem to be a system that schedules callbacks for ToEE subsystems in a very flexible way.
 
-### Queue Types
+### Clock Types
 
 Directly above the subsystem table are these three strings:
 * Real-Time
 * Game-Time
 * Game-Time2 (Animations)
 
-Which leads me to believe that queue-type 0 to 2 correspond to these types in order.
+Which leads me to believe that these are the clock types supported by the game and are referenced as clock types 0 to 2.
+
+### Time representation
+
+Time generally seems to be stored as a number of days and the current time of day in milliseconds.
+
+```c
+struct GameTime {
+  uint32_t day;
+  uint32_t timeOfDayInMs;
+};
+```
+
+| Clock Type | Time stored at |
+| --- | --- |
+| Real-Time | 0x10AA83B8 |
+| Game-Time | 0x10AA83C0 |
+| Game-Time2 (Anims) | 0x10AA83C8 |
 
 ### Subsystems
 
-Id | Name | field_14 | field_18 | Queue Type | Expired Callback | Unk Callback | field_28
+Id | Name | field_14 | field_18 | Clock Type | Expired Callback | Unk Callback | field_28
 --- | --- | --- | --- | --- | --- | --- | ---
 0 | Debug | 0 | 0x9 | 0 | 0x10061250 | 0x0 | 0
 1 | Anim | 1 | 0x1 | 2 | 0x1001b830 | 0x0 | 0
