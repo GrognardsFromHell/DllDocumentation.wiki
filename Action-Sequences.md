@@ -1,9 +1,11 @@
-TODO: Explain what action sequences actually do, what are they used for?
+Action Sequences contain a list of D20 Actions and associated information, such as spell information (SpellPacket), previous sequence, Performer ObjHandle, and so on.
+
+
 
 ### Globals
 Sequence Array: 0x118A09A0 ActionSequences ActSeq_Array[32]
 
-Current sequence pointer (global): 0x1186A8F0 ActionSequences *pActSeq_Cur
+Current sequence pointer: 0x1186A8F0 ActionSequences *pActSeq_Cur
 
 Callbacks 0x102CC5C8 void * actionFuncs[ 68,12]<br>
 
