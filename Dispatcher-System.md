@@ -16,7 +16,7 @@ DispatcherProcessor( objHndl objHndCaller, Dispatcher * dispatcher, uint32_t dis
 The IO structure is generally 
 ```c
 struct DispIO {
-  uint32_t IOType
+  uint32_t IOType // usually gets checked in the Callbacks
   uint32_t return_val
   uint32_t data[]
 }
