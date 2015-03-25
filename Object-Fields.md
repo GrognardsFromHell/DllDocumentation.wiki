@@ -4,7 +4,11 @@ Confirmed fields:
 
  Field Name | Index           | Remarks
  ------------- |:-------------:| -----:
+obj_f_location | 1 | DLL erroneously says obj_f_current_aid; field type is 4 (64bit) so it matches location (locx:locy); also from PyObj GetAttr<br>
+obj_f_offset_x | 2 | DLL erroneously says obj_f_location; field type is 0xF (float) so it matches offset_x<br>
+obj_f_offset_y | 3 | DLL erroneously says obj_f_offset_x; field type is 0xF (float) so it matches offset_y<br>
 obj_f_flags | 22 | From debug msgs; as opposed to 19 in the DLL names list <br>
+obj_f_name | 24 | From PyObject GetAttr (DLL lists this as obj_f_aid)<br>
 obj_f_speed_run | 36 | We manipulate this via script all the time for testing purposes (speedup() from batch.py)<br>
 obj_f_dispatcher | 45 | Used all over the place<br>
 obj_f_npc_pad_i_3 | 379 | This actually stores joinable NPCs' loot behavior type
