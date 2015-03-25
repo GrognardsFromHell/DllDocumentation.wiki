@@ -55,6 +55,16 @@ Executes an arbitrary fragment of Python code when the frame is reached. The pyt
 
 This object is initialized in the function @ 0x100B40A0 to be a tuple containing a 64-bit integer, which is initially 0. This value is apparently overwritten with the object handle of the object being animated before the event handler is called. This happens in the function @ 0x100AEDA0.
 
+#### action
+
+Some animations have to interact with the actual action system (i.e. attack animations) to trigger an action mid-animation. For example the attack animation for a long two-handed weapon swing should trigger hit sounds and damage calculations when the weapon hits the opponent. This could be in the middle of the animation. To accomplish this, some animations have one of the frames tagged with an event of type "action" (no parameters). This causes aas to set a flag on an optional parameter to the advance frame function. How this is evaluated is still not quite clear, but it seems reasonable that the anim-system advanced frames in AAS and after that checks the flags that have been set by aas to trigger the in-game action if necessary.
+
+#### end
+
+Seems to be triggered explicitly when the animation ends. Sets a flag outside of AAS (on an optional parameter to the frame advance function).
+
+# Animation System (anim)
+
 # Animation Goals
 
 ## List of Goals
