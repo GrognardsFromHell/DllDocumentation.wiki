@@ -135,35 +135,68 @@ The following table contains all functions that are referenced in animation goal
 
 Function | Number of Uses | Used by Animation Goals
 --- | --- | ---
-0 | 3 | ag_attempt_move, ag_run_near_tile, ag_wander
-1000c9c0 | 6 | ag_animate_loop_fire_dmg, ag_animate_reverse, ag_attempt_open_door, ag_attempt_spell, ag_open_door, ag_throw_spell_w_cast_anim_2ndary
-1000ccf0 | 1 | ag_throw_item
-1000ce10 | 2 | ag_shoot_spell, ag_use_skill_on
-1000ce60 | 10 | ag_attempt_spread_out, ag_floating, ag_move_near_tile, ag_move_straight, ag_move_to_pause, ag_move_to_tile, ag_run_near_obj, ag_run_to_tile, ag_shoot_spell, ag_throw_item
-1000cf10 | 3 | ag_follow_to_location, ag_knockback, ag_use_item_on_tile_with_skill
-1000cfe0 | 1 | ag_attempt_move
-1000d060 | 1 | ag_knock_down
-1000d150 | 17 | ag_animate_stunned, ag_attempt_move, ag_attempt_move_near_combat, ag_attempt_spread_out, ag_attempt_use_skill_on, ag_floating, ag_knock_down, ag_move_near_obj, ag_move_near_tile, ag_move_straight, ag_move_to_tile, ag_rotate, ag_run_near_obj, ag_run_to_tile, ag_shoot_spell, ag_throw_item, ag_use_container
-1000d560 | 3 | ag_attempt_spread_out, ag_move_to_tile, ag_run_to_tile
-1000db30 | 2 | ag_move_straight, ag_shoot_spell
-1000dca0 | 1 | ag_floating
-1000dd80 | 1 | ag_rotate
+10012c70 | 32 | ag_anim_fidget, ag_anim_get_up, ag_anim_idle, ag_animate, ag_animate_door_closed, ag_animate_kneel_magic_hands, ag_animate_loop, ag_attempt_attack, ag_attempt_move, ag_attempt_move_near, ag_attempt_move_straight, ag_attempt_move_straight_knockback, ag_attempt_move_straight_spell, ag_destroy_obj, ag_dying, ag_hit_by_spell, ag_hit_by_weapon, ag_knock_down, ag_move_away_from_obj, ag_move_near_obj_combat, ag_pend_closing_door, ag_please_move, ag_run_near_tile, ag_skill_conceal, ag_throw_item, ag_throw_spell_w_cast_anim_2ndary, ag_unconceal, ag_unknown, ag_use_container, ag_use_disable_device_skill_on_data, ag_use_object, ag_wander
+10262530 | 22 | ag_anim_get_up, ag_animate_door_open, ag_animate_stunned, ag_attack, ag_attempt_move, ag_attempt_move_near, ag_attempt_move_near_combat, ag_attempt_spread_out, ag_attempt_use_skill_on, ag_follow, ag_hit_by_spell, ag_knock_down, ag_move_away_from_obj, ag_move_near_obj, ag_move_near_tile, ag_move_straight, ag_move_to_pause, ag_move_to_tile, ag_run_near_obj, ag_run_to_tile, ag_shoot_spell, ag_use_container
+10015240 | 20 | ag_anim_fidget, ag_animate, ag_animate_door_open, ag_animate_kneel_magic_hands, ag_attempt_move_near, ag_attempt_move_straight_knockback, ag_attempt_spell, ag_attempt_use_pickpocket_skill_on, ag_chase, ag_destroy_obj, ag_flee, ag_follow, ag_hit_by_spell, ag_knock_down, ag_move_away_from_obj, ag_skill_conceal, ag_throw_spell_w_cast_anim_2ndary, ag_use_container, ag_use_disable_device_skill_on_data, ag_use_object
 1000e250 | 18 | ag_animate, ag_animate_kneel_magic_hands, ag_animate_stunned, ag_attack, ag_attempt_move_near, ag_attempt_move_near_combat, ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_attempt_spread_out, ag_destroy_obj, ag_move_near_obj, ag_move_near_tile, ag_move_to_tile, ag_rotate, ag_run_near_obj, ag_run_to_tile, ag_talk, ag_throw_spell
+1000d150 | 17 | ag_animate_stunned, ag_attempt_move, ag_attempt_move_near_combat, ag_attempt_spread_out, ag_attempt_use_skill_on, ag_floating, ag_knock_down, ag_move_near_obj, ag_move_near_tile, ag_move_straight, ag_move_to_tile, ag_rotate, ag_run_near_obj, ag_run_to_tile, ag_shoot_spell, ag_throw_item, ag_use_container
 1000e270 | 17 | ag_animate_kneel_magic_hands, ag_animate_stunned, ag_attack, ag_attempt_move_near, ag_attempt_move_near_combat, ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_attempt_spread_out, ag_destroy_obj, ag_move_near_obj, ag_move_near_tile, ag_move_to_tile, ag_rotate, ag_run_near_obj, ag_run_to_tile, ag_talk, ag_throw_spell
-1000e2c0 | 1 | ag_animate_kneel_magic_hands
-1000e4f0 | 3 | ag_attempt_move, ag_knock_down, ag_use_container
-1000e6f0 | 2 | ag_move_near_tile, ag_run_near_obj
-1000e8b0 | 3 | ag_animate_stunned, ag_attempt_use_skill_on, ag_move_near_obj
-1000ec10 | 1 | ag_attempt_move_near_combat
+10017460 | 15 | ag_animate_door_open, ag_animate_stunned, ag_attack, ag_attempt_move_near_combat, ag_attempt_use_pickpocket_skill_on, ag_attempt_use_skill_on, ag_chase, ag_flee, ag_follow, ag_move_near_obj, ag_rotate, ag_throw_spell_w_cast_anim, ag_use_item_on_object, ag_use_item_on_object_with_skill, ag_use_item_on_tile
+101f5850 | 15 | ag_anim_idle, ag_animate_loop_fire_dmg, ag_attack, ag_attempt_attack, ag_attempt_move, ag_attempt_move_straight_spell, ag_attempt_spell, ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_back_off_from, ag_floating, ag_move_to_pause, ag_throw_item, ag_throw_spell, ag_throw_spell_w_cast_anim_2ndary
+10011d40 | 12 | ag_attack, ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_attempt_use_pickpocket_skill_on, ag_attempt_use_skill_on, ag_flee, ag_knockback, ag_talk, ag_throw_spell, ag_use_item_on_object_with_skill, ag_use_item_on_tile, ag_use_item_on_tile_with_skill
+100185e0 | 11 | ag_anim_get_up, ag_animate, ag_attempt_move_straight_knockback, ag_dying, ag_hit_by_weapon, ag_run_near_tile, ag_skill_conceal, ag_throw_spell_w_cast_anim_2ndary, ag_unknown, ag_use_disable_device_skill_on_data, ag_use_object
+1000ce60 | 10 | ag_attempt_spread_out, ag_floating, ag_move_near_tile, ag_move_straight, ag_move_to_pause, ag_move_to_tile, ag_run_near_obj, ag_run_to_tile, ag_shoot_spell, ag_throw_item
+10017b30 | 9 | ag_animate_reverse, ag_attempt_close_door, ag_attempt_move, ag_attempt_open_door, ag_knock_down, ag_open_door, ag_throw_spell_w_cast_anim, ag_use_container, ag_use_item_on_object
+10011be0 | 7 | ag_attempt_attack, ag_attempt_move, ag_please_move, ag_skill_conceal, ag_unknown, ag_use_disable_device_skill_on_data, ag_use_object
+10018400 | 7 | ag_animate, ag_dying, ag_hit_by_weapon, ag_skill_conceal, ag_unknown, ag_use_disable_device_skill_on_data, ag_use_object
+1000c9c0 | 6 | ag_animate_loop_fire_dmg, ag_animate_reverse, ag_attempt_open_door, ag_attempt_spell, ag_open_door, ag_throw_spell_w_cast_anim_2ndary
 1000efb0 | 6 | ag_animate_reverse, ag_attempt_close_door, ag_attempt_open_door, ag_open_door, ag_throw_spell_w_cast_anim, ag_use_item_on_object
+10011600 | 6 | ag_animate_stunned, ag_attempt_use_pickpocket_skill_on, ag_chase, ag_flee, ag_run_near_obj, ag_run_to_tile
+10012a00 | 6 | ag_attempt_attack, ag_please_move, ag_skill_conceal, ag_throw_spell, ag_unknown, ag_use_disable_device_skill_on_data
+10012c80 | 6 | ag_animate_loop_fire_dmg, ag_attempt_attack, ag_attempt_spell, ag_skill_conceal, ag_throw_spell_w_cast_anim_2ndary, ag_use_object
+100125f0 | 5 | ag_attempt_spread_out, ag_move_near_tile, ag_move_to_tile, ag_run_near_obj, ag_run_to_tile
+1000f550 | 4 | ag_attempt_open_door, ag_open_door, ag_throw_spell_w_cast_anim, ag_use_item_on_object
+100102c0 | 4 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_shoot_spell, ag_throw_spell_w_cast_anim_2ndary
+0 | 3 | ag_attempt_move, ag_run_near_tile, ag_wander
+1000cf10 | 3 | ag_follow_to_location, ag_knockback, ag_use_item_on_tile_with_skill
+1000d560 | 3 | ag_attempt_spread_out, ag_move_to_tile, ag_run_to_tile
+1000e4f0 | 3 | ag_attempt_move, ag_knock_down, ag_use_container
+1000e8b0 | 3 | ag_animate_stunned, ag_attempt_use_skill_on, ag_move_near_obj
+10010250 | 3 | ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_throw_spell
+10010290 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_throw_spell_w_cast_anim_2ndary
+10011e90 | 3 | ag_animate_door_open, ag_chase, ag_follow
+100127b0 | 3 | ag_attempt_use_skill_on, ag_throw_spell_w_cast_anim, ag_use_item_on_object
+100147d0 | 3 | ag_attempt_move, ag_knock_down, ag_use_container
+10015150 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_back_off_from
+10015170 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_back_off_from
+10017100 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_throw_spell_w_cast_anim_2ndary
+10019630 | 3 | ag_attempt_move, ag_knock_down, ag_use_container
+10019920 | 3 | ag_attempt_move_straight, ag_move_near_obj_combat, ag_wander
+1000ce10 | 2 | ag_shoot_spell, ag_use_skill_on
+1000db30 | 2 | ag_move_straight, ag_shoot_spell
+1000e6f0 | 2 | ag_move_near_tile, ag_run_near_obj
 1000f000 | 2 | ag_attempt_open_door, ag_open_door
-1000f0d0 | 1 | ag_animate_reverse
 1000f140 | 2 | ag_attempt_open_door, ag_open_door
 1000f2c0 | 2 | ag_attempt_open_door, ag_open_door
 1000f350 | 2 | ag_attempt_open_door, ag_open_door
 1000f400 | 2 | ag_knock_down, ag_use_container
 1000f490 | 2 | ag_throw_spell_w_cast_anim, ag_use_item_on_object
-1000f550 | 4 | ag_attempt_open_door, ag_open_door, ag_throw_spell_w_cast_anim, ag_use_item_on_object
+10010410 | 2 | ag_attempt_spell_w_cast_anim, ag_throw_spell
+10011cf0 | 2 | ag_throw_spell_w_cast_anim, ag_use_item_on_object
+10011f20 | 2 | ag_animate_door_open, ag_follow
+10012b60 | 2 | ag_attempt_spell_w_cast_anim, ag_use_object
+10012d10 | 2 | ag_animate_loop, ag_attempt_move_straight_spell
+10012fa0 | 2 | ag_animate_loop, ag_attempt_move_straight_spell
+10019130 | 2 | ag_animate_loop, ag_attempt_move_straight_spell
+100199b0 | 2 | ag_attempt_move_straight, ag_move_near_obj_combat
+1000ccf0 | 1 | ag_throw_item
+1000cfe0 | 1 | ag_attempt_move
+1000d060 | 1 | ag_knock_down
+1000dca0 | 1 | ag_floating
+1000dd80 | 1 | ag_rotate
+1000e2c0 | 1 | ag_animate_kneel_magic_hands
+1000ec10 | 1 | ag_attempt_move_near_combat
+1000f0d0 | 1 | ag_animate_reverse
 1000f860 | 1 | ag_use_item_on_object_with_skill
 1000f9a0 | 1 | ag_use_item_on_tile
 1000fbc0 | 1 | ag_use_item_on_tile_with_skill
@@ -174,10 +207,6 @@ Function | Number of Uses | Used by Animation Goals
 1000fff0 | 1 | ag_attempt_attack
 10010160 | 1 | ag_anim_fidget
 100101d0 | 1 | ag_attempt_move_near_combat
-10010250 | 3 | ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_throw_spell
-10010290 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_throw_spell_w_cast_anim_2ndary
-100102c0 | 4 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_shoot_spell, ag_throw_spell_w_cast_anim_2ndary
-10010410 | 2 | ag_attempt_spell_w_cast_anim, ag_throw_spell
 10010500 | 1 | ag_throw_spell_w_cast_anim_2ndary
 10010520 | 1 | ag_throw_spell_w_cast_anim_2ndary
 100105f0 | 1 | ag_throw_spell_w_cast_anim_2ndary
@@ -196,51 +225,28 @@ Function | Number of Uses | Used by Animation Goals
 100112d0 | 1 | ag_talk
 100114d0 | 1 | ag_animate_door_closed
 10011530 | 1 | ag_throw_spell_friendly
-10011600 | 6 | ag_animate_stunned, ag_attempt_use_pickpocket_skill_on, ag_chase, ag_flee, ag_run_near_obj, ag_run_to_tile
 10011660 | 1 | ag_attempt_attack
 100117f0 | 1 | ag_destroy_obj
 10011880 | 1 | ag_hit_by_weapon
 10011a30 | 1 | ag_dying
-10011be0 | 7 | ag_attempt_attack, ag_attempt_move, ag_please_move, ag_skill_conceal, ag_unknown, ag_use_disable_device_skill_on_data, ag_use_object
-10011cf0 | 2 | ag_throw_spell_w_cast_anim, ag_use_item_on_object
 10011d20 | 1 | ag_pickpocket
-10011d40 | 12 | ag_attack, ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_attempt_use_pickpocket_skill_on, ag_attempt_use_skill_on, ag_flee, ag_knockback, ag_talk, ag_throw_spell, ag_use_item_on_object_with_skill, ag_use_item_on_tile, ag_use_item_on_tile_with_skill
 10011dc0 | 1 | ag_shoot_spell
 10011e70 | 1 | ag_follow_to_location
-10011e90 | 3 | ag_animate_door_open, ag_chase, ag_follow
-10011f20 | 2 | ag_animate_door_open, ag_follow
 10012040 | 1 | ag_rotate
 100121b0 | 1 | ag_unconceal
 100122a0 | 1 | ag_unconceal
-100125f0 | 5 | ag_attempt_spread_out, ag_move_near_tile, ag_move_to_tile, ag_run_near_obj, ag_run_to_tile
-100127b0 | 3 | ag_attempt_use_skill_on, ag_throw_spell_w_cast_anim, ag_use_item_on_object
-10012a00 | 6 | ag_attempt_attack, ag_please_move, ag_skill_conceal, ag_throw_spell, ag_unknown, ag_use_disable_device_skill_on_data
-10012b60 | 2 | ag_attempt_spell_w_cast_anim, ag_use_object
-10012c70 | 32 | ag_anim_fidget, ag_anim_get_up, ag_anim_idle, ag_animate, ag_animate_door_closed, ag_animate_kneel_magic_hands, ag_animate_loop, ag_attempt_attack, ag_attempt_move, ag_attempt_move_near, ag_attempt_move_straight, ag_attempt_move_straight_knockback, ag_attempt_move_straight_spell, ag_destroy_obj, ag_dying, ag_hit_by_spell, ag_hit_by_weapon, ag_knock_down, ag_move_away_from_obj, ag_move_near_obj_combat, ag_pend_closing_door, ag_please_move, ag_run_near_tile, ag_skill_conceal, ag_throw_item, ag_throw_spell_w_cast_anim_2ndary, ag_unconceal, ag_unknown, ag_use_container, ag_use_disable_device_skill_on_data, ag_use_object, ag_wander
-10012c80 | 6 | ag_animate_loop_fire_dmg, ag_attempt_attack, ag_attempt_spell, ag_skill_conceal, ag_throw_spell_w_cast_anim_2ndary, ag_use_object
-10012d10 | 2 | ag_animate_loop, ag_attempt_move_straight_spell
-10012fa0 | 2 | ag_animate_loop, ag_attempt_move_straight_spell
 100130f0 | 1 | ag_anim_get_up
 10013250 | 1 | ag_throw_item
 10013af0 | 1 | ag_throw_item
 100140c0 | 1 | ag_destroy_obj
-100147d0 | 3 | ag_attempt_move, ag_knock_down, ag_use_container
 10014f10 | 1 | ag_close_door
 10014f30 | 1 | ag_close_door
 10014ff0 | 1 | ag_close_door
 100150a0 | 1 | ag_close_door
-10015150 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_back_off_from
-10015170 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_back_off_from
-10015240 | 20 | ag_anim_fidget, ag_animate, ag_animate_door_open, ag_animate_kneel_magic_hands, ag_attempt_move_near, ag_attempt_move_straight_knockback, ag_attempt_spell, ag_attempt_use_pickpocket_skill_on, ag_chase, ag_destroy_obj, ag_flee, ag_follow, ag_hit_by_spell, ag_knock_down, ag_move_away_from_obj, ag_skill_conceal, ag_throw_spell_w_cast_anim_2ndary, ag_use_container, ag_use_disable_device_skill_on_data, ag_use_object
-10017100 | 3 | ag_animate_loop_fire_dmg, ag_attempt_spell, ag_throw_spell_w_cast_anim_2ndary
 10017170 | 1 | ag_attempt_spread_out
-10017460 | 15 | ag_animate_door_open, ag_animate_stunned, ag_attack, ag_attempt_move_near_combat, ag_attempt_use_pickpocket_skill_on, ag_attempt_use_skill_on, ag_chase, ag_flee, ag_follow, ag_move_near_obj, ag_rotate, ag_throw_spell_w_cast_anim, ag_use_item_on_object, ag_use_item_on_object_with_skill, ag_use_item_on_tile
 10017570 | 1 | ag_wander_seek_darkness
 10017810 | 1 | ag_use_picklock_skill_on
-10017b30 | 9 | ag_animate_reverse, ag_attempt_close_door, ag_attempt_move, ag_attempt_open_door, ag_knock_down, ag_open_door, ag_throw_spell_w_cast_anim, ag_use_container, ag_use_item_on_object
 10017dd0 | 1 | ag_throw_spell_w_cast_anim_2ndary
-10018400 | 7 | ag_animate, ag_dying, ag_hit_by_weapon, ag_skill_conceal, ag_unknown, ag_use_disable_device_skill_on_data, ag_use_object
-100185e0 | 11 | ag_anim_get_up, ag_animate, ag_attempt_move_straight_knockback, ag_dying, ag_hit_by_weapon, ag_run_near_tile, ag_skill_conceal, ag_throw_spell_w_cast_anim_2ndary, ag_unknown, ag_use_disable_device_skill_on_data, ag_use_object
 10018730 | 1 | ag_anim_idle
 10018810 | 1 | ag_anim_fidget
 100188f0 | 1 | ag_anim_idle
@@ -253,14 +259,10 @@ Function | Number of Uses | Used by Animation Goals
 10018ee0 | 1 | ag_please_move
 10018fa0 | 1 | ag_destroy_obj
 10019070 | 1 | ag_destroy_obj
-10019130 | 2 | ag_animate_loop, ag_attempt_move_straight_spell
 100191f0 | 1 | ag_animate_kneel_magic_hands
 10019330 | 1 | ag_animate_kneel_magic_hands
 10019470 | 1 | ag_attempt_move_straight_knockback
 10019540 | 1 | ag_run_near_tile
-10019630 | 3 | ag_attempt_move, ag_knock_down, ag_use_container
-10019920 | 3 | ag_attempt_move_straight, ag_move_near_obj_combat, ag_wander
-100199b0 | 2 | ag_attempt_move_straight, ag_move_near_obj_combat
 10019c20 | 1 | ag_wander
 10019e10 | 1 | ag_destroy_obj
 10019f00 | 1 | ag_attempt_attack
@@ -268,5 +270,3 @@ Function | Number of Uses | Used by Animation Goals
 1001a170 | 1 | ag_attempt_attack
 1001bf70 | 1 | ag_use_container
 1001c100 | 1 | ag_attack
-101f5850 | 15 | ag_anim_idle, ag_animate_loop_fire_dmg, ag_attack, ag_attempt_attack, ag_attempt_move, ag_attempt_move_straight_spell, ag_attempt_spell, ag_attempt_spell_friendly, ag_attempt_spell_w_cast_anim, ag_back_off_from, ag_floating, ag_move_to_pause, ag_throw_item, ag_throw_spell, ag_throw_spell_w_cast_anim_2ndary
-10262530 | 22 | ag_anim_get_up, ag_animate_door_open, ag_animate_stunned, ag_attack, ag_attempt_move, ag_attempt_move_near, ag_attempt_move_near_combat, ag_attempt_spread_out, ag_attempt_use_skill_on, ag_follow, ag_hit_by_spell, ag_knock_down, ag_move_away_from_obj, ag_move_near_obj, ag_move_near_tile, ag_move_straight, ag_move_to_pause, ag_move_to_tile, ag_run_near_obj, ag_run_to_tile, ag_shoot_spell, ag_use_container
