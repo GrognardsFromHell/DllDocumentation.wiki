@@ -38,7 +38,9 @@ Each event is associated with a subsystem (see table below), which defines the f
 
 Each subsystem applies only to a single clock type and any event scheduled for a subsystem will be enqueued in the queue for the specified clock type.
 
-Id | Name | field_14 | field_18 | Clock Type | Expired Callback | Unk Callback | field_28
+If the event type is associated with object handles, it will only be called upon expiry if that object handle is still valid. This restriction does not apply to the "Expire Always Callback", which will even be called if object handles are no longer valid.
+
+Id | Name | field_14 | field_18 | Clock Type | Expired Callback | Expire Always Callback | field_28
 --- | --- | --- | --- | --- | --- | --- | ---
 0 | Debug | 0 | 0x9 | 0 | 0x10061250 | 0x0 | 0
 1 | Anim | 1 | 0x1 | 2 | 0x1001b830 | 0x0 | 0
