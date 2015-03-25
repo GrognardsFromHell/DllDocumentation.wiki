@@ -3,13 +3,20 @@
 
 ![](https://github.com/CircleOf8/DllDocumentation/blob/master/images/toee_anims.png)
 
+| System | Description |
+| --- | --- |
+| anim | This is the gameplay part of the animation system. It handles animating game objects in terms of *animation goals* and can sequence multiple subgoals per object. It registers itself as a timed event to process the sequence for an object in regular intervals |
+| timeevent | Generic system for handling timed events. Is used for multiple animation tasks: animation sequence processing, fidget animations and background animations |
+| animprivate | Seems to mostly contain utility functionality for the higher level anim system |
+| aas | Handles the actual skeletal animation mostly on a SKM/SKA file basis. It's pretty decoupled from the other systems and triggers events via callbacks and setting flags. |
+
+## AAS
+
 The ToEE animation system (called `aas` internally) handles 3D models and how they are animated using skeletal animation. The animation is performed on the CPU in memory and does not offload any computations to the GPU.
 
 As is apparent in some places, the system was written in C++ and uses several classes and vtables.
 
 The system supports up to 5000 loaded models concurrently and stores the data in a global array @ 0x10EFB900.
-
-## AAS
 
 ### Initialization
 
