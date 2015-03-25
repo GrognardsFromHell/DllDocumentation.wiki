@@ -65,9 +65,9 @@ Seems to be triggered explicitly when the animation ends. Sets a flag outside of
 
 # Animation System (anim)
 
-# Animation Goals
+## Animation Goals
 
-## List of Goals
+### List of Goals
 
 IDs of the goals start at 0 for ``ag_animate``. There's one additional goal at the end, for which the name is unknown.
 
@@ -153,7 +153,7 @@ IDs of the goals start at 0 for ``ag_animate``. There's one additional goal at t
 - ag_attempt_use_pickpocket_skill_on,
 - ag_use_disable_device_skill_on_data
 
-## Animation Goal States
+### Animation Goal States
 
 The following table contains all functions that are referenced in animation goal states, in how many different animation goals they are used and what those goals are.
 
