@@ -5,4 +5,4 @@ Confirmed fields:
  Field Name | Index           | Remarks
  ------------- |:-------------:| -----:
 obj_f_flags | 22 | From debug msgs<br>
-obj_f_flags | 22 | From debug msgs
+obj_f_npc_pad_i_3 | 379 | This actually stores joinable NPCs' loot behavior type
