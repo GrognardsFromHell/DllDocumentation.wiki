@@ -13,6 +13,14 @@ The central function is the DispatcherProcessor, which is called with:<br>
 DispatcherProcessor( objHndl objHndCaller, Dispatcher * dispatcher, uint32_t dispType, uint32_t dispKey, void * dispIo )
 ```
 
+The IO structure is generally 
+```c
+struct DispIO {
+  uint32_t IOType
+  uint32_t return_val
+  uint32_t data[]
+}
+```
 ### Dispatcher Types:
 
 Num | Meaning / Context
