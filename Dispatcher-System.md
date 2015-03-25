@@ -9,8 +9,9 @@ Condition callbacks are looked up according to their Type in the proper context,
 Example: Dispatcher Type 0x10 are called from the To Hit Roll functions. Therefore, conditions that need to modify the To Hit chance need to define a callback of that type.<br>
 
 The central function is the DispatcherProcessor, which is called with:<br>
+```c
 DispatcherProcessor( objHndl objHndCaller, Dispatcher * dispatcher, uint32_t dispType, uint32_t dispKey, void * dispIo )
-
+```
 
 ### Dispatcher Types:
 
