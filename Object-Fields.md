@@ -9,6 +9,7 @@ obj_f_offset_x | 2 | DLL erroneously says obj_f_location; field type is 0xF (flo
 obj_f_offset_y | 3 | DLL erroneously says obj_f_offset_x; field type is 0xF (float) so it matches offset_y<br>
 obj_f_flags | 22 | From debug msgs; as opposed to 19 in the DLL names list <br>
 obj_f_name | 24 | From PyObject GetAttr (DLL lists this as obj_f_aid)<br>
+ | from here on seems to be true to the DLL specifications
 obj_f_hp_damage| 29 | confirmed by scripting etc.
 obj_f_speed_run | 36 | We manipulate this via script all the time for testing purposes (speedup() from batch.py)<br>
 obj_f_radius | 39 | referenced in the function from the PyObj GetAttr for 'radius'<br>
