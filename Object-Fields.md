@@ -11,7 +11,9 @@ obj_f_flags | 22 | From debug msgs; as opposed to 19 in the DLL names list <br>
 obj_f_name | 24 | From PyObject GetAttr (DLL lists this as obj_f_aid)<br>
  | |<b>from here on seems to be true to the DLL specifications</b>
 obj_f_hp_damage| 29 | confirmed by scripting etc.
+obj_f_rotation | 34 | From PyObj GetAttr rotation attrib
 obj_f_speed_run | 36 | We manipulate this via script all the time for testing purposes (speedup() from batch.py)<br>
-obj_f_radius | 39 | referenced in the function from the PyObj GetAttr for 'radius'<br>
+obj_f_radius | 39 | From the PyObj GetAttr for 'radius' (inside the function there)<br>
+obj_f_height | 40 | From PyObj GetAttr height attrib
 obj_f_dispatcher | 45 | Used all over the place<br>
 obj_f_npc_pad_i_3 | 379 | This actually stores joinable NPCs' loot behavior type
