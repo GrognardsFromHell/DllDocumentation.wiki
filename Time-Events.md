@@ -20,11 +20,11 @@ struct GameTime {
 };
 ```
 
-| Clock Type | Time stored at |
-| --- | --- |
-| Real-Time | 0x10AA83B8 |
-| Game-Time | 0x10AA83C0 |
-| Game-Time2 (Anims) | 0x10AA83C8 |
+| Clock Type | Time stored at | Remarks |
+| --- | --- | --- |
+| Real-Time | 0x10AA83B8 | Always increased every timestep. |
+| Game-Time | 0x10AA83C0 | Only advances while out of combat, [0x10AA83D8] is 0 and the dialog UI is not visible. |
+| Game-Time2 (Anims) | 0x10AA83C8 | Advances as long as the dialog UI is not visible |
 
 ### Subsystems
 
