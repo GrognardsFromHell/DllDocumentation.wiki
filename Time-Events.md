@@ -34,6 +34,27 @@ The queued events contain the ``GameTime`` when they will expire. Whenever game 
 
 Each event is associated with a subsystem (see table below), which defines the function to be called for expired events. The function is passed a pointer to the expired event as an argument so it can read it's own arguments from the event.
 
+### Event Structure
+
+When an event is added to the timer system, the following structure is used:
+
+```c
+struct TimeEvent {
+  uint32_t inDays;
+  uint32_t inMilliseconds;
+  uint32_t subsystem;
+  uint32_t padding;
+  TimeEventArg args[4];
+};
+
+struct TimeEventArgs {
+  uint32_t value0;
+  uint32_t value1;
+  uint32_t value2;
+  uint32_t value3;
+}
+```
+
 ### Subsystems
 
 Each subsystem applies only to a single clock type and any event scheduled for a subsystem will be enqueued in the queue for the specified clock type.
