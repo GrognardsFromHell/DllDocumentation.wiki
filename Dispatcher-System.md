@@ -14,13 +14,15 @@ DispatcherProcessor( objHndl objHndCaller, Dispatcher * dispatcher, uint32_t dis
 
 ### Dispatcher Types:
 
-0x01 - Condition Init
-0x03 - Condition Guard (checks this before applying condition, may prevent application; often used to prevent effect stacking)
-0x10 - To Hit
-0x12 - Before damage calculation
-0x14 - Dealing damage
-0x15 - Taking Damage
-0x1F - Radial Menu Option Builder (e.g. for class abilities, craft stuff, etc)<br>
-0x24 - Class ability check (key is class ability index starting from 4Bh); checks this when you attempt to execute the Radial menu option.<br>
-0x25 - Class ability Perform (key is class ability index starting from 4Bh)<br>
-0x26 - Class ability sthg??
+Num | Meaning / Context
+ ------------- |:--------------:
+0x01 | Condition Init
+0x03 | Condition Guard (checks this before applying condition, may prevent application; often used to prevent effect stacking)
+0x10 | To Hit
+0x12 | Before damage calculation
+0x14 | Dealing damage
+0x15 | Taking Damage
+0x1F | Radial Menu Option Builder (e.g. for class abilities, craft stuff, etc)<br>
+0x24 | Class ability check (key is class ability index starting from 4Bh); checks this when you attempt to execute the Radial menu option.<br>
+0x25 | Class ability Perform (key is class ability index starting from 4Bh)<br>
+0x26 | Class ability sthg??
