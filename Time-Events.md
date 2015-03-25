@@ -26,6 +26,14 @@ struct GameTime {
 | Game-Time | 0x10AA83C0 | Only advances while out of combat, [0x10AA83D8] is 0 and the dialog UI is not visible. |
 | Game-Time2 (Anims) | 0x10AA83C8 | Advances as long as the dialog UI is not visible |
 
+### Queues
+
+Each clock type has two queues of timed events. The events are sorted earliest to latest. The secondary queue for each type seems to be used for map initialization, but details are still not known. 
+
+The queued events contain the ``GameTime`` when they will expire. Whenever game time is advanced, each queue is checked for expired events. The system will expire at most 500 events at once before suspecting an infinite loop and breaking out of the function. Infinite loops can happen when expiring an event immediately adds another event that is also expired immediately.
+
+Each event is associated with a subsystem (see table below), which defines the function to be called for expired events. The function is passed a pointer to the expired event as an argument so it can read it's own arguments from the event.
+
 ### Subsystems
 
 Id | Name | field_14 | field_18 | Clock Type | Expired Callback | Unk Callback | field_28
