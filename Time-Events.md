@@ -36,6 +36,8 @@ Each event is associated with a subsystem (see table below), which defines the f
 
 ### Subsystems
 
+Each subsystem applies only to a single clock type and any event scheduled for a subsystem will be enqueued in the queue for the specified clock type.
+
 Id | Name | field_14 | field_18 | Clock Type | Expired Callback | Unk Callback | field_28
 --- | --- | --- | --- | --- | --- | --- | ---
 0 | Debug | 0 | 0x9 | 0 | 0x10061250 | 0x0 | 0
