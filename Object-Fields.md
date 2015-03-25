@@ -4,9 +4,9 @@ Confirmed fields:
 
  Field Name | Index           | Remarks
  ------------- |:-------------:| -----:
-obj_f_location | 1 | DLL erroneously says obj_f_current_aid; field type is 4 (64bit) so it matches location (locx:locy); also from PyObj GetAttr<br>
-obj_f_offset_x | 2 | DLL erroneously says obj_f_location; field type is 0xF (float) so it matches offset_x<br>
-obj_f_offset_y | 3 | DLL erroneously says obj_f_offset_x; field type is 0xF (float) so it matches offset_y<br>
+obj_f_location | 1 | DLL erroneously says obj_f_current_aid; field type is 4 (64bit) so it matches location (locy:locx); also from PyObj GetAttr<br>
+obj_f_offset_x | 2 | DLL erroneously says obj_f_location; field type is 0xF (float) so it matches offset_x; also from PyObj GetAttr<br>
+obj_f_offset_y | 3 | DLL erroneously says obj_f_offset_x; field type is 0xF (float) so it matches offset_y; also from PyObj GetAttr<br>
 obj_f_flags | 22 | From debug msgs; as opposed to 19 in the DLL names list <br>
 obj_f_name | 24 | From PyObject GetAttr (DLL lists this as obj_f_aid)<br>
  | |<b>from here on seems to be true to the DLL specifications</b>
