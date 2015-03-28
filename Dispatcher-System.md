@@ -35,6 +35,7 @@ Num | Meaning / Context
 0x24 | Class ability check (key is class ability index starting from 4Bh); checks this when you attempt to execute the Radial menu option.<br>
 0x25 | Class ability Perform (key is class ability index starting from 4Bh)<br>
 0x26 | Class ability sthg??
+0x30 | Just before running spell OnBeginRound for spells on target
 
 ### D20 Queries
 
