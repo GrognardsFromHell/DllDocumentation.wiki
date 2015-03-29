@@ -7,6 +7,24 @@ Confirmed fields:
 obj_f_location | 1 | DLL erroneously says obj_f_current_aid; field type is 4 (64bit) so it matches location (locy:locx); also from PyObj GetAttr<br>
 obj_f_offset_x | 2 | DLL erroneously says obj_f_location; field type is 0xF (float) so it matches offset_x; also from PyObj GetAttr<br>
 obj_f_offset_y | 3 | DLL erroneously says obj_f_offset_x; field type is 0xF (float) so it matches offset_y; also from PyObj GetAttr<br>
+obj_f_2D_shadow_art | 4 | From WorldBuilder
+obj_f_blit_flags | 5 | From WorldBuilder
+obj_f_blit_color| 6 | From WorldBuilder
+obj_f_transparency | 7 | From WorldBuilder
+obj_f_model_scale | 8 | From WorldBuilder
+obj_f_light_flags| 9 | From WorldBuilder
+obj_f_light_material| 10 | From WorldBuilder
+obj_f_light_color| 11 | From WorldBuilder
+obj_f_light_radius| 12 | From WorldBuilder
+obj_f_light_angle_start| 13 | From WorldBuilder
+obj_f_light_angle_end| 14 | From WorldBuilder
+obj_f_light_type| 15 | From WorldBuilder
+obj_f_light_facing_X| 16 | From WorldBuilder
+obj_f_light_facing_Y| 17 | From WorldBuilder
+obj_f_light_facing_Z| 18 | From WorldBuilder
+obj_f_light_offset_X| 19 | From WorldBuilder
+obj_f_light_offset_Y| 20 | From WorldBuilder
+obj_f_light_offset_Z| 21 | From WorldBuilder
 obj_f_flags | 22 | From debug msgs; as opposed to 19 in the DLL names list
 obj_f_spell_flags | 23 | From .data:102AD760 thru .data:102AD768
 obj_f_name | 24 | From PyObject GetAttr <br>(was obj_f_aid by the DLL)
