@@ -26,7 +26,7 @@ struct DispIO {
 Num | Meaning / Context
  ------------- |:--------------:
 0x01 | Condition Init
-0x02 | Condition Remove
+0x02 | Condition Remove<br> Runs off of `.text:100E2240 ; int __cdecl ConditionRemoveDispatch(Dispatcher *, CondNode *)`
 0x03 | Condition Guard <br>Runs this dispatcher type before applying a new condition. May prevent application; often used to prevent effect stacking; also used for overrides / cancellations and such)
 0x04 | Condition Remove - Secondary<br> Runs only after executing the type 2 callbacks for the condition
 0x10 | To Hit
