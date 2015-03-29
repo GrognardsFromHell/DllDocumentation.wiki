@@ -25,10 +25,10 @@ struct DispIO {
 
 Num | Meaning / Context| Found in function...
  ------------- |:--------------:|:--------------:
-0x01 | Condition Init | `.text:100E22D0 ; int __cdecl ConditionAddDispatch(Dispatcher *pDispatcher, CondNode **ppCondNode, CondStruct *pCond_Struct, int arg1, int arg2, int arg3, int arg4)`
-0x02 | Condition Remove|`.text:100E2240 ; int __cdecl ConditionRemoveDispatch(Dispatcher *, CondNode *)`
-0x03 | Condition Guard <br>Runs this dispatcher type before applying a new condition. <br>May prevent application; often used to prevent effect stacking.<br>Also used for overrides / cancellations and such.| `.text:100E22D0 ConditionAddDispatch`
-0x04 | Condition Remove - Secondary<br> Runs only after executing the type 2 callbacks for the condition| `.text:100E2240 ConditionRemoveDispatch`
+0x01 | Condition Init | `0x100E22D0 ConditionAddDispatch`
+0x02 | Condition Remove|`0x100E2240 ConditionRemoveDispatch`
+0x03 | Condition Guard <br>Runs this dispatcher type before applying a new condition. <br>May prevent application; often used to prevent effect stacking.<br>Also used for overrides / cancellations and such.| `0x100E22D0 ConditionAddDispatch`
+0x04 | Condition Remove - Secondary<br> Runs only after executing the type 2 callbacks for the condition| `0x100E2240 ConditionRemoveDispatch`
 0x10 | To Hit
 0x12 | Before damage calculation
 0x14 | Dealing damage
