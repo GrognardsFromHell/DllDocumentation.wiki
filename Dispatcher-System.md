@@ -27,7 +27,7 @@ Num | Meaning / Context
  ------------- |:--------------:
 0x01 | Condition Init
 0x02 | Condition Remove
-0x03 | Condition Guard (checks this before applying condition, may prevent application; often used to prevent effect stacking)
+0x03 | Condition Guard (runs this dispatcher type before applying a new condition. May prevent application; often used to prevent effect stacking; also used for overrides / cancellations and such)
 0x10 | To Hit
 0x12 | Before damage calculation
 0x14 | Dealing damage
