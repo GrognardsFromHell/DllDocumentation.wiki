@@ -23,8 +23,8 @@ struct DispIO {
 ```
 ### Dispatcher Types:
 
-Num | Meaning / Context
- ------------- |:--------------:
+Num | Meaning / Context| Found in function...
+ ------------- |:--------------:|:--------------:
 0x01 | Condition Init
 0x02 | Condition Remove<br> Runs off of<br> `.text:100E2240 ; int __cdecl ConditionRemoveDispatch(Dispatcher *, CondNode *)`
 0x03 | Condition Guard <br>Runs this dispatcher type before applying a new condition. May prevent application; often used to prevent effect stacking; also used for overrides / cancellations and such)
