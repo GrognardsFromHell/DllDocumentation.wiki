@@ -26,6 +26,7 @@ struct DispIO {
 Num | Meaning / Context
  ------------- |:--------------:
 0x01 | Condition Init
+0x02 | Condition Remove
 0x03 | Condition Guard (checks this before applying condition, may prevent application; often used to prevent effect stacking)
 0x10 | To Hit
 0x12 | Before damage calculation
