@@ -10,7 +10,7 @@ obj_f_offset_y | 3 | DLL erroneously says obj_f_offset_x; field type is 0xF (flo
 obj_f_flags | 22 | From debug msgs; as opposed to 19 in the DLL names list
 obj_f_spell_flags | 23 | From .data:102AD760 thru .data:102AD768
 obj_f_name | 24 | From PyObject GetAttr (DLL lists this as obj_f_aid)
-obj_f_description | 25 | Deduced from Agetian's WorldBuilder in conjunction with the above
+obj_f_description | 25 | Deduced from Agetian's WorldBuilder in conjunction with the above<br> (was obj_f_destroyed_aid according to the DLL)
  | |<b>from here on seems to be true to the DLL specifications</b>
 obj_f_size | 26 | From .data:102AD7A8 <br> From here on it seems the fields are correct
 obj_f_hp_damage| 29 | confirmed by scripting etc.
