@@ -51,6 +51,8 @@ Optional, and unknown purpose.
 ```c
 struct FogCol {
   int unk1;
-  int unk2;
+  float unk2;
 };
 ```
+
+The first value seems to be unused entirely, while the second seems to be used somewhere deep within the townmap UI.
