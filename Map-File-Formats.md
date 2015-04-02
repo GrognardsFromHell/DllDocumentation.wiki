@@ -3,7 +3,7 @@
 Found in the map directory. Has the following structure:
 
 ```c
-struct {
+struct MapProperties {
   int artId; // Lookup key for art/ground/ground.mes
   int unused; // Mostly 0, sometimes garbage (cccccccc, stack pointers)
   uint64_t limitX; // Seems to be number of tiles on X axis. Always 960
