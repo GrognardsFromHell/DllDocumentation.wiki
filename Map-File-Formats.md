@@ -26,4 +26,4 @@ Example (for Hommlet):
 506
 ```
 
-Measured in tiles. It is stored in memory location 0x10AA9590 as a 64-bit integer (upper 32-bit are X, lower 32-bit are Y).
+Measured in tiles. It is stored in memory location 0x10AA9590 as a 64-bit integer (lower 32-bit are X, upper 32-bit are Y).
