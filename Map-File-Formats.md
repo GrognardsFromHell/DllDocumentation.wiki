@@ -27,3 +27,16 @@ Example (for Hommlet):
 ```
 
 Measured in tiles. It is stored in memory location 0x10AA9590 as a 64-bit integer (lower 32-bit are X, upper 32-bit are Y).
+
+# Global Lighting (global.lit)
+
+Seems optional.
+
+```c
+struct GlobalLighting {
+  bool enabled; // 32-bit repr
+  D3DLIGHT8 light; // Describes the light.
+};
+```
+
+[Description of D3DLIGHT8](https://msdn.microsoft.com/en-us/library/ms886261.aspx)
