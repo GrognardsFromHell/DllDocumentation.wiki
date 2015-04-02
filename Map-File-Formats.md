@@ -11,6 +11,8 @@ struct MapProperties {
 };
 ```
 
+The art id of the current map is stored at 0x1080FA58.
+
 # Map Start Location (startloc.txt)
 
 This file is actually optional. It may have been used for the start location within the editor only.
