@@ -38,5 +38,6 @@ struct GlobalLighting {
   D3DLIGHT8 light; // Describes the light.
 };
 ```
+TODO: This does not seem to be entirely correct, since it's only reading 0x30 bytes.
 
 [Description of D3DLIGHT8](https://msdn.microsoft.com/en-us/library/ms886261.aspx)
