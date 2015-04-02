@@ -4,12 +4,10 @@ Found in the map directory. Has the following structure:
 
 ```c
 struct {
-  int field0;
-  int field4;
-  int field8;
-  int fieldc;
-  int field10;
-  int field14;
+  int artId;
+  int unused;
+  uint64_t limitX;
+  uint64_t limitY;
 };
 ```
 
