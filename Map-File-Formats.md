@@ -5,9 +5,9 @@ Found in the map directory. Has the following structure:
 ```c
 struct {
   int artId; // Lookup key for art/ground/ground.mes
-  int unused;
-  uint64_t limitX; // Seems to be number of tiles on X axis
-  uint64_t limitY; // Seems to be number of tiles on Y axis
+  int unused; // Mostly 0, sometimes garbage (cccccccc, stack pointers)
+  uint64_t limitX; // Seems to be number of tiles on X axis. Always 960
+  uint64_t limitY; // Seems to be number of tiles on Y axis. Always 960
 };
 ```
 
