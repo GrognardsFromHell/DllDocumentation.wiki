@@ -4,10 +4,10 @@ Found in the map directory. Has the following structure:
 
 ```c
 struct {
-  int artId;
+  int artId; // Lookup key for art/ground/ground.mes
   int unused;
-  uint64_t limitX;
-  uint64_t limitY;
+  uint64_t limitX; // Seems to be number of tiles on X axis
+  uint64_t limitY; // Seems to be number of tiles on Y axis
 };
 ```
 
