@@ -139,3 +139,14 @@ _Speculation: etd means explored tile data_
 The number of files is capped and cannot change, since the in-memory reprsentation is not in dynamic memory. The data is stored 1:1 at 0x11E61560. First byte seems to be a flag that if true, sets all data to 0xFF (possible meaning it all has been explored).
 
 _Speculation: Given one bit storage per sampling point (explored/unexplored) the files could contain 512x512 bits of data in total._
+
+# Map Extension File (mapinfo.txt)
+
+Optional file present in the map folder. Supports one command per line, the following commands are possible:
+
+Command | Used in Vanilla | Effect
+--- | ---
+SoundScheme: X,Y | Yes | Unknown
+Reverb: X,Y,Z | Yes | Unknown
+LightScheme | No | Unknown
+ground | No | Unknown
