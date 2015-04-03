@@ -1,10 +1,10 @@
 This page lists the file formats related to save games in ToEE.
 
-= Archive Files
+# Archive Files
 
 Once the savegame is written, it gets archived into two files: *.tfai and *.tfaf. tfai is in an index file while tfaf contains the actual data files.
 
-== TFAI format
+## TFAI format
 
 To read or write an index file, continuously read 32-bit integers which specify the type of the entry. The following types are supported:
 
@@ -15,7 +15,7 @@ Type | Description
 2 | End of Directory This entry has no body.
 3 | End of Index. This entry has no body.
 
-=== File Entries
+### File Entries
 
 A file entry (type 0) consist of:
 ```c
@@ -26,7 +26,7 @@ struct FileEntry {
 }
 ```
 
-=== Directory entry
+### Directory entry
 
 A directory entry (type 1) consists of:
 ```c
@@ -38,3 +38,6 @@ struct FileEntry {
 
 All following entries in the index file are within that directory, until an entry of type 2 is encountered to denote the end of the directory.
 
+## TFAF Format
+
+The tfaf file just contains all data for FileEntries found in the TFAI file (in order). So in order to extract the files, one has to read the archive index in order and whenever a file entry is encountered, the number of bytes specified in the size field has to be read from the data file.
