@@ -59,8 +59,6 @@ The first value seems to be unused entirely, while the second seems to be used s
 
 # Path Nodes (pathnodes.pnd)
 
-# Path Nodes
-
 Stored on a per-map basis in pathnode.pnd. Actually seems to be optional.
 
 The file has the following structure (with no padding):
