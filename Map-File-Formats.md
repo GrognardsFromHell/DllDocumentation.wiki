@@ -122,3 +122,20 @@ repeat count times:
   repeat neighbourCount times:
     000000 DWORD neighbourId
 ```
+
+# Fog Records
+
+This data stores what areas of the map have already been uncovered by the player so fog of war becomes persistent.
+
+It's stored in four files for each map in the savegame directory:
+
+* etd000000
+* etd000001
+* etd001000
+* etd001001
+
+_Speculation: etd means explored tile data_
+
+The number of files is capped and cannot change, since the in-memory reprsentation is not in dynamic memory. The data is stored 1:1 at 0x11E61560. First byte seems to be a flag that if true, sets all data to 0xFF (possible meaning it all has been explored).
+
+_Speculation: Given one bit storage per sampling point (explored/unexplored) the files could contain 512x512 bits of data in total._
