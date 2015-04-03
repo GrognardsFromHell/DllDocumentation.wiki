@@ -8,7 +8,30 @@ The file itself is pretty self-explanatory.
 
 ## In-Memory Representation
 
+Memory address 0x10AA9540 has a pointer to 200 elements of MapListEntry.
+Memory address 0x10AA95A0 holds the current number of loaded maps in the array above.
+
 ```c
+/*
+  For any type other than NONE, there is only one map that can have that type.
+  The last map id with that type is stored in the array @ 0x10AA95B4. 
+  Map ID for MT_START is set to 1 automatically if it's zero. But MT_START is no 
+  longer used due to the vignettes.
+*/
+enum MapType {
+  MT_NONE = 0, // Means normal maps
+  MT_START, // Arcanum leftover
+  MT_SHOPPING, // Is used for the main menu background
+  MT_TUTORIAL // Tutorial entry point
+};
+
+enum MapFlag {
+  MF_DAYNIGHT_XFER = 1,
+  MF_OUTDOOR = 2,
+  MF_UNFOGGED = 4,
+  MF_BEDREST = 8
+};
+
 struct MapListEntry {
   int id; // The key of the mes line
   int flags; // See MapFlag
