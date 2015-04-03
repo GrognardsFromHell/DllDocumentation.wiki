@@ -8,6 +8,7 @@ The file itself is pretty self-explanatory.
 
 ## In-Memory Representation
 
+```c
 struct MapListEntry {
   int id; // The key of the mes line
   int flags; // See MapFlag
@@ -19,6 +20,7 @@ struct MapListEntry {
   int64_t startTileX; // The two numbers directly following the name
   int64_t startTileY;
 };
+```
 
 # Map Properties (map.prp)
 
