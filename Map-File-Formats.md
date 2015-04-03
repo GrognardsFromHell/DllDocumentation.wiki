@@ -150,3 +150,36 @@ SoundScheme: X,Y | Yes | Unknown
 Reverb: X,Y,Z | Yes | Unknown
 LightScheme: X | No | Sets the lighting scheme to the specified number (1 or 2) from `rules\Lighting Schemes.mes`. This effectively specifies if there is daytime dependent ambient lighting (1) or not (2).
 ground: X | No | Seems to overwrite the art id found in map.prp with X.
+
+## MSS Room Types
+
+The following room types (see reverb command above) are supported by MSS:
+
+Name | Number
+--- | ---
+GENERIC | 0
+PADDEDCELL | 1
+ROOM | 2
+BATHROOM | 3
+LIVINGROOM | 4
+STONEROOM | 5
+AUDITORIUM | 6
+CONCERTHALL | 7
+CAVE | 8
+ARENA | 9
+HANGAR | 10
+CARPETEDHALLWAY | 11
+HALLWAY | 12
+STONECORRIDOR | 13
+ALLEY | 14
+FOREST | 15
+CITY | 16
+MOUNTAINS | 17
+QUARRY | 18
+PLAIN | 19
+PARKINGLOT | 20
+SEWERPIPE | 21
+UNDERWATER | 22
+DRUGGED | 23
+DIZZY | 24
+PSYCHOTIC | 25
