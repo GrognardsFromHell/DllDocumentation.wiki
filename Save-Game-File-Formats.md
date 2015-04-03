@@ -15,5 +15,26 @@ Type | Description
 2 | End of Directory This entry has no body.
 3 | End of Index. This entry has no body.
 
+=== File Entries
+
+A file entry (type 0) consist of:
 ```c
+struct FileEntry {
+  int length_of_name;
+  char name[length_of_name]; // not null-terminated
+  int size; // in bytes
+}
 ```
+
+=== Directory entry
+
+A directory entry (type 1) consists of:
+```c
+struct FileEntry {
+  int length_of_name;
+  char name[length_of_name]; // not null-terminated
+}
+```
+
+All following entries in the index file are within that directory, until an entry of type 2 is encountered to denote the end of the directory.
+
