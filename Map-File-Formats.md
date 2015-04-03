@@ -183,3 +183,10 @@ UNDERWATER | 22
 DRUGGED | 23
 DIZZY | 24
 PSYCHOTIC | 25
+
+# Map Limits (rules\maplimits.mes)
+
+The map id (i.e. 5001) is used to look a line in this file. The line has the following format:
+
+    {5001}{8180,-8708,-8180,-18172}
+
