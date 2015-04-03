@@ -1,3 +1,25 @@
+# Map List (rules/maplist.mes)
+
+Contains a list of all the maps that are defined in the module.
+
+At most 200 maps are supported. This is a limit imposed by the in-memory representation of this file.
+
+The file itself is pretty self-explanatory. 
+
+## In-Memory Representation
+
+struct MapListEntry {
+  int id; // The key of the mes line
+  int flags; // See MapFlag
+  char name[256]; // Directory name, really
+  int worldmap; // Default is -1, one map has 0, but seems to never be used
+  int area;
+  int movie;
+  int padding; 
+  int64_t startTileX; // The two numbers directly following the name
+  int64_t startTileY;
+};
+
 # Map Properties (map.prp)
 
 Found in the map directory. Has the following structure:
