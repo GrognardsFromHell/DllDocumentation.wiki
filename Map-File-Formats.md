@@ -145,7 +145,7 @@ _Speculation: Given one bit storage per sampling point (explored/unexplored) the
 Optional file present in the map folder. Supports one command per line, the following commands are possible:
 
 Command | Used in Vanilla | Effect
---- | ---
+--- | --- | ---
 SoundScheme: X,Y | Yes | Unknown
 Reverb: X,Y,Z | Yes | Unknown
 LightScheme | No | Unknown
