@@ -190,3 +190,4 @@ The map id (i.e. 5001) is used to look a line in this file. The line has the fol
 
     {5001}{8180,-8708,-8180,-18172}
 
+If no line can be found, 9000,0,-9000,-18000 is assumed.
