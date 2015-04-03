@@ -147,7 +147,7 @@ Optional file present in the map folder. Supports one command per line, the foll
 Command | Used in Vanilla | Effect
 --- | --- | ---
 SoundScheme: X,Y | Yes | Unknown
-Reverb: X,Y,Z | Yes | Unknown
+Reverb: X,Y,Z | Yes | X is the MSS room type to be applied (see table below). Y and Z are unknown.
 LightScheme: X | No | Sets the lighting scheme to the specified number (1 or 2) from `rules\Lighting Schemes.mes`. This effectively specifies if there is daytime dependent ambient lighting (1) or not (2).
 ground: X | No | Seems to overwrite the art id found in map.prp with X.
 
