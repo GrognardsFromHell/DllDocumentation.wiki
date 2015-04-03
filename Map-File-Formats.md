@@ -123,7 +123,7 @@ repeat count times:
     000000 DWORD neighbourId
 ```
 
-# Fog Records
+# Explored Tile Data (etd00y00x)
 
 This data stores what areas of the map have already been uncovered by the player so fog of war becomes persistent.
 
