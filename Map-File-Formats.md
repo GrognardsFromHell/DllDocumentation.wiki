@@ -148,5 +148,5 @@ Command | Used in Vanilla | Effect
 --- | --- | ---
 SoundScheme: X,Y | Yes | Unknown
 Reverb: X,Y,Z | Yes | Unknown
-LightScheme | No | Unknown
-ground | No | Unknown
+LightScheme: X | No | Unknown
+ground: X | No | Seems to overwrite the art id found in map.prp with X.
