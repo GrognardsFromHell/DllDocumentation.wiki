@@ -1,4 +1,33 @@
-# Sector Lights
+# Sector Files (*.sec)
+
+Sector files contain information about a 64x64 tile area of the game map and are stored in the map directory.
+
+The filenames are the decimal representation of the sector location, which is computed in the following way:
+
+    ((tileY / 64) << 26) | ((tileX / 64) & 0x3FFFFF);
+
+
+## Sector Lights
+
+Sector files start with sector lighting information:
+
+    DWORD lightCount
+
+See below for how sector lights are structured. They directly follow the light count.
+
+## Tiles
+
+After the light information 16 bytes per tile in the sector follow (4096 tiles total).
+
+TODO: Document the per-tile data structure.
+
+## Rooflist
+
+After the tile information follows something called a "rooflist", which seems to be an Arcanum leftover. ToEE just skips right past it.
+
+It reads a 32-bit integer from the sector. If it's 1, it then continues to skip 256 32-bit integers.
+
+# Sector Lights Format
 
 A light in the sector file has the following basic structure:
 
