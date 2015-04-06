@@ -17,7 +17,7 @@ struct ExploredSectorData {
 
 A sector is 64x64 tiles. Each tile is 3x3 subtiles and each subtile needs 1 bit of storage. That's how we arrive at a total size of 4608 for the bitfield data.
 
-Also interesting to know: If allExplored is 1, ToEE does not save or load the bitfield. It only saves the allExplored flag and upon loading the ESD file it will automatically fill the exploredSubTiles bitmap in memory with 0xFF.
+Also interesting to know: If allExplored is 1, ToEE does not save or load the bitfield. It only saves the allExplored flag in this case.
 
 The functions for handling ESD data are:
 
