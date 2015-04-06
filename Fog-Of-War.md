@@ -22,6 +22,7 @@ Also interesting to know: If allExplored is 1, ToEE does not save or load the bi
 The functions for handling ESD data are:
 
 ```c 
+// Returns true if successful.
 // Will also write allExplored=1 if sector is all explored (it does the check)
 bool __cdecl fog_esd_save(uint64_t sectorLoc, ExploredSectorData *fogSec); // @ 1006FB50
 
