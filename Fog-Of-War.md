@@ -19,3 +19,8 @@ A sector is 64x64 tiles. Each tile is 3x3 subtiles and each subtile needs 1 bit 
 
 Also interesting to know: If allExplored is 1, ToEE does not save or load the bitfield. It only saves the allExplored flag and upon loading the ESD file it will automatically fill the exploredSubTiles bitmap in memory with 0xFF.
 
+The functions for handling ESD data are:
+
+```c 
+bool __cdecl fog_esd_write(uint64_t sectorLoc, explored_sector_data *fogSec); // @ 1006FB50
+```
