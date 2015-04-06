@@ -26,6 +26,15 @@ The functions for handling ESD data are:
 // Will also write allExplored=1 if sector is all explored (it does the check)
 bool __cdecl fog_esd_save(uint64_t sectorLoc, ExploredSectorData *fogSec); // @ 1006FB50
 
-// Returns 2 when all explored, 1 if file is missing, 0 on success,
-int __cdecl fog_esd_load(uint64_t sectorLoc, ExploredSectorData *fogSec); // @ 1006FAA0
+// Indicates the result of loading the ESD
+enum class EsdLoadResult : uin32_t {
+  // Sector ESD exists and is not fully explored
+  PartialExplored = 0,
+  // Sector ESD does not exist -> must be unexplored
+  Unexplored = 1,
+  // Sector ESD exists but is marked as all-explored
+  Explored = 2
+};
+
+EsdLoadResult __cdecl fog_esd_load(uint64_t sectorLoc, ExploredSectorData *fogSec); // @ 1006FAA0
 ```
