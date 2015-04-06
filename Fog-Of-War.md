@@ -1,4 +1,4 @@
-= Explored Sector Data (esd*)
+# Explored Sector Data (esd*)
 
 Stored for each sector in the savegame directory. i.e.: `esd402653192`
 
