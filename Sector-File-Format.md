@@ -19,6 +19,8 @@ See below for how sector lights are structured. They directly follow the light c
 
 After the light information 16 bytes per tile in the sector follow (4096 tiles total).
 
+In terms of floating point distances (or offsets as they are called) each tile is sqrt(800)xsqrt(800).
+
 TODO: Document the per-tile data structure.
 
 ## Rooflist
