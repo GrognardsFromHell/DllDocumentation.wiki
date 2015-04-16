@@ -156,3 +156,19 @@ The command line is converted to lower case before it is processed, which means 
 * *-fps*
 
     Sets startup flag 1. Shows an FPS counter in the game.
+
+* *tigdebug=file*
+
+    Enables the ToEE debug log and writes it to debug.txt in the game folder. Does *not* work if tigdebug is preceded by a dash.
+    
+* *tigdebug=debug*
+
+    Same as above, but writes debug messages using the Windows API function OutputDebugString.
+
+* *tigdebug=console*
+
+    Same as above, but opens a DOS-like console window and outputs all debug messages into it.
+
+* *tigdebug=mono*
+
+    Writes to some obscure memory address. Probably a DOS based debugger or similar.
