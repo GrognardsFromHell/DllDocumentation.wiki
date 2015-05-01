@@ -44,4 +44,24 @@ The tfaf file just contains all data for FileEntries found in the TFAI file (in 
 
 ## GSI Format
 
-The gsi filename contains the user specified name of the save game. It seems to be a short index file that describes the save game and is used by the load game and save game UIs to displays the list of save slots without having to open the _actual_ save archive. Format is currently unknown.
+The gsi filename contains the user specified name of the save game. It seems to be a short index file that describes the save game and is used by the load game and save game UIs to displays the list of save slots without having to open the _actual_ save archive.
+
+The format can be described by 010 Editor template:
+
+```
+int version; // Always 0
+int moduleNameLen;
+char moduleName[moduleNameLen];
+int leaderNameLen;
+char leaderName[leaderNameLen];
+int mapNumber;
+int gameTimeDays;
+int gameTimeMilliseconds;
+int leaderPortraitId;
+int leaderLevel;
+int leaderTileLocX;
+int leaderTileLocY;
+int storyState;
+int displayNameLen;
+char displayName[displayNameLen];
+```
