@@ -1,6 +1,8 @@
-The dispatcher system is in charge of handling Conditions. Things like spell effects, class/race abilities and modifiers, feats, immunities, etc.
+The dispatcher system is the game's gameplay event system. It is driven by Conditions, which encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc.
 
 Conditions are essentially a list of callbacks which you can tack onto an object's Dispatcher. They can be used to perform queries, store data (e.g. animal companion proto), send signals (e.g. d20_send_signal function), remove other conditions, etc.
+
+TODO: translate my weird names to standard event system parlance. Until then, this diagram should explain everything.
 
 ![](https://github.com/CircleOf8/DllDocumentation/blob/master/images/Dispatcher%20Specs.png?raw=true)
 
