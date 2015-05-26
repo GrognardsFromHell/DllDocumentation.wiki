@@ -38,5 +38,5 @@ obj_f_radius | 39 | From the PyObj GetAttr for 'radius' (inside the function the
 obj_f_height | 40 | From PyObj GetAttr height attrib
 obj_f_dispatcher | 45 | Used all over the place<br>
 obj_f_critter_pad_i_4 | 320 | is actually a hashcode of the LevelupTab entry name (see 0x1003ACC0 ParseProtoLevelupScheme)
-obj_f_critter_pad_i_5 | 321 | sub_100F37C0
+obj_f_critter_pad_i_5 | 321 | sub_100F37C0, set at sub_100F3870 (contains last class code Idx in the LevelupTab spec)
 obj_f_npc_pad_i_3 | 379 | This actually stores joinable NPCs' loot behavior type
