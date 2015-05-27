@@ -1,5 +1,7 @@
 Feat property bit meaning: (table at 0x102BFD78)
+
 fds|fds
+---:|:---
 0x00000001 | can gain multiple times
 |0x00000002 - Not implemented (cannot select)
 	0x00000004 - Race Automatic Feat
