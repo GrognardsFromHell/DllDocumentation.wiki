@@ -1,4 +1,4 @@
-Feat property bit meaning: (table at 0x102BFD78)
+## Feat property bit meaning: (table at 0x102BFD78)
 
 fds|fds
 :---|:---
@@ -22,6 +22,8 @@ fds|fds
 	0x00020000 | Wizard Feat (crafting, metamagic etc.)
 	0x00040000 | Rogue 10th lvl Feat
 
-Feat prereq table (0x102C07A0) (Co8 / Moebius hacked in some feat properties here in some inaccessible spots...)
-Each row (16 ints) belongs to a feat.
+## Feat prereq table 
+(0x102C07A0) (Co8 / Moebius hacked in some feat properties here in some inaccessible spots...)
+
+Each row (16 ints) belongs to a feat.<br>
 Feat prereq row holds up to 8 prereq specifications - a prereq specification is 2 ints, 1st is prereq type and 2nd is prereq arg. See _FeatPrereqsCheck in feat.cpp for meaning.
