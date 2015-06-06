@@ -302,7 +302,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102edb80 | 0x0 | 0x100ecf30
 ImmunityTrigger | DK_IMMUNITY_13 | 0xd | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x0 | 0x238 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x238 | 0x100ed650
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100f9dc0
 TYPE_9 | 0x91 | 0x0 | 0x0 | 0x100ed030
 
@@ -2574,7 +2574,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ec6c0 | 0x0 | 0x100ecf30
 ImmunityTrigger | DK_IMMUNITY_16 | 0x10 | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x3 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x3 | 0x0 | 0x100ed650
 
 
 ## Monster DR All
@@ -2783,7 +2783,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebdf0 | 0x0 | 0x100ecf30
 ImmunityTrigger | DK_IMMUNITY_16 | 0x10 | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 ConditionAddPre | &mdash; | 0x102e5c28 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Poison | 0x0 | 0x0 | 0x100c7180
 ConditionAddPre | &mdash; | 0x102e51d8 | 0x0 | 0x100ecf30
@@ -2886,7 +2886,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102efaf0 | 0x0 | 0x100ecf30
 ImmunityTrigger | DK_IMMUNITY_RACIAL | 0xe | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x1 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x1 | 0x0 | 0x100ed650
 ConditionAddPre | &mdash; | 0x102e5c28 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Poison | 0x0 | 0x0 | 0x100c7180
 ConditionAddPre | &mdash; | 0x102e51d8 | 0x0 | 0x100ecf30
@@ -2920,7 +2920,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ec3b0 | 0x0 | 0x100ecf30
 ImmunityTrigger | DK_IMMUNITY_16 | 0x10 | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x1 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x1 | 0x0 | 0x100ed650
 ConditionAddPre | &mdash; | 0x102e5c28 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Poison | 0x0 | 0x0 | 0x100c7180
 ConditionAddPre | &mdash; | 0x102e51d8 | 0x0 | 0x100ecf30
@@ -3050,7 +3050,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ImmunityTrigger | DK_IMMUNITY_16 | 0x10 | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x2 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x2 | 0x0 | 0x100ed650
 
 
 ## Monster Splitting
@@ -3138,7 +3138,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ef9a8 | 0x0 | 0x100ecf30
 ImmunityTrigger | DK_IMMUNITY_RACIAL | 0xe | 0x0 | 0x100ed5a0
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 ConditionAddPre | &mdash; | 0x102e5c28 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Poison | 0x0 | 0x0 | 0x100c7180
 ConditionAddPre | &mdash; | 0x102e51d8 | 0x0 | 0x100ecf30
@@ -6117,7 +6117,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d42d8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x32 | 0x0 | 0x100dc100
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x32 | 0x0 | 0x100d7620
@@ -7812,7 +7812,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cdd50
 BeginRound | &mdash; | 0x76 | 0x0 | 0x100dc100
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 ToHitBonus2 | &mdash; | 0x4 | 0x12b | 0x100c4b30
 SaveThrowLevel | &mdash; | 0x4 | 0x12b | 0x100c5380
 SkillLevel | &mdash; | 0x4 | 0x12b | 0x100c4e50
@@ -8534,7 +8534,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x95 | 0x0 | 0x100dc100
 GetAC | &mdash; | 0xb | 0xce | 0x100c4440
 SaveThrowLevel | &mdash; | 0x2 | 0xce | 0x100c5490
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 TakingDamage | &mdash; | 0x95 | 0x0 | 0x100c8d60
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -8768,7 +8768,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAddPre | &mdash; | 0x102dc260 | 0x0 | 0x100c7e20
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 TYPE_63 | &mdash; | 0x102dc260 | 0x0 | 0x100c8f90
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dc260 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x10262530
@@ -9217,7 +9217,7 @@ BeginRound | &mdash; | 0xad | 0x0 | 0x100dc100
 GetAC | &mdash; | 0xb | 0xcf | 0x100c4440
 SaveThrowLevel | &mdash; | 0x2 | 0xcf | 0x100c5490
 TakingDamage | &mdash; | 0xad | 0x0 | 0x100c9580
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -9311,7 +9311,7 @@ BeginRound | &mdash; | 0xfc | 0x0 | 0x100dc100
 GetAC | &mdash; | 0xb | 0x108 | 0x100c4440
 SaveThrowLevel | &mdash; | 0x2 | 0x108 | 0x100c5490
 TakingDamage | &mdash; | 0xad | 0x0 | 0x100d2ca0
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xfc | 0x0 | 0x100d7620
@@ -10210,7 +10210,7 @@ BeginRound | &mdash; | 0xd5 | 0x0 | 0x100dc100
 D20Query | DK_QUE_Critter_Has_Spell_Resistance | 0x0 | 0x0 | 0x100ca9f0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 SpellResistanceMod | &mdash; | 0x13b8 | 0x0 | 0x100caa30
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ede16
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ede16
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xd5 | 0x0 | 0x100d7620
@@ -10362,7 +10362,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfdb0
 BeginRound | &mdash; | 0xdc | 0x0 | 0x100dc100
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_64 | &mdash; | 0x0 | 0x0 | 0x100ed650
+SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 ToHitBonusBase | &mdash; | 0x0 | 0x65 | 0x100cadd0
 TYPE_18 | &mdash; | 0x0 | 0x65 | 0x100cad50
 TYPE_23 | &mdash; | 0x0 | 0x0 | 0x100cae70
