@@ -63,7 +63,7 @@ D20Signal | DK_SIG_Pack | 0x0 | 0x0 | 0x100ef9d0
 D20Signal | DK_SIG_Unpack | 0x0 | 0x0 | 0x100efb20
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x34 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x74 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x74 | 0x0 | 0x100edf10
 
 
 ## Alertness
@@ -360,7 +360,7 @@ D20Query | DK_QUE_Barbarian_Fatigued | 0x0 | 0x0 | 0x100c7180
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 ConditionRemove | &mdash; | 0x1 | 0x0 | 0x100ed3a0
 ConditionRemove2 | &mdash; | 0x0 | 0x0 | 0x100eae60
-TYPE_65 | &mdash; | 0x92 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x92 | 0x0 | 0x100edf10
 
 
 ## Barbarian_Rage
@@ -404,7 +404,7 @@ D20Query | DK_QUE_CannotCast | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Barbarian_Raged | 0x0 | 0x0 | 0x100c7180
 ConditionRemove2 | &mdash; | 0x1 | 0x0 | 0x100eacb0
 ConditionRemove | &mdash; | 0x1 | 0x0 | 0x100ed3a0
-TYPE_65 | &mdash; | 0x0 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x0 | 0x0 | 0x100edf10
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100eace0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 
@@ -478,7 +478,7 @@ TYPE_17 | &mdash; | 0x2 | 0x0 | 0x100efca0
 GetAC | &mdash; | 0xbd | 0x0 | 0x100ed2f0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x4c | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x5d | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x5d | 0x0 | 0x100edf10
 
 
 ## Boots of speed
@@ -683,7 +683,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x10262530
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100e8560
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x49 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x62 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x62 | 0x0 | 0x100edf10
 
 
 ## Cleave
@@ -764,7 +764,7 @@ Tooltip | &mdash; | 0x53 | 0x0 | 0x100ed150
 ConditionAdd | &mdash; | 0x1 | 0x1028c79c | 0x100ed360
 ConditionAddFromD20StatusInit | &mdash; | 0x1 | 0x1028c79c | 0x100ed360
 ConditionRemove | &mdash; | 0x1 | 0x0 | 0x100ed3a0
-TYPE_65 | &mdash; | 0x4 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x4 | 0x0 | 0x100edf10
 
 
 ## Composite Bow
@@ -793,7 +793,7 @@ BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed290
 D20Signal | DK_SIG_Bardic_Music_Completed | 0x0 | 0x0 | 0x100ed030
 CountersongSaveThrow | &mdash; | 0x0 | 0x0 | 0x100ea760
 Tooltip | &mdash; | 0x13b3 | 0x0 | 0x100ea6e0
-TYPE_65 | &mdash; | 0x4e | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x4e | 0x0 | 0x100edf10
 
 
 ## Couraged_Aura
@@ -809,7 +809,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100eb0a0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 BeginRound | &mdash; | 0x4 | 0x0 | 0x100ed290
 SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100eb100
-TYPE_65 | &mdash; | 0x1 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x1 | 0x0 | 0x100edf10
 D20Signal | DK_SIG_Pack | 0x0 | 0x0 | 0x100ef9d0
 D20Signal | DK_SIG_Unpack | 0x0 | 0x0 | 0x100efb20
 
@@ -923,7 +923,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x10262530
 D20Query | DK_QUE_Critter_Is_Cursed | 0x0 | 0x0 | 0x100c7180
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x33 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x6a | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x6a | 0x0 | 0x100edf10
 
 
 ## Dagger of Venom
@@ -971,7 +971,7 @@ AbilityScoreLevel | &mdash; | 0x0 | 0x0 | 0x100ea270
 TYPE_59 | &mdash; | 0x0 | 0x0 | 0x100ea2d0
 TYPE_9 | 0x91 | 0x0 | 0x0 | 0x100ea450
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ea4b0
-TYPE_65 | &mdash; | 0x90 | 0x0 | 0x100ec7e0
+EffectTooltip | &mdash; | 0x90 | 0x0 | 0x100ec7e0
 
 
 ## Damaged
@@ -1170,7 +1170,7 @@ D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 ConditionAdd | &mdash; | 0x1 | 0x1028c68c | 0x100ed360
 ConditionAddFromD20StatusInit | &mdash; | 0x1 | 0x1028c68c | 0x100ed360
 ConditionRemove | &mdash; | 0x1 | 0x0 | 0x100ed3a0
-TYPE_65 | &mdash; | 0x15 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x15 | 0x0 | 0x100edf10
 
 
 ## Disabled
@@ -1189,7 +1189,7 @@ D20Signal | DK_SIG_Sequence | 0x0 | 0x0 | 0x100e8340
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x27 | 0x0 | 0x100ed150
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
-TYPE_65 | &mdash; | 0xaa | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xaa | 0x0 | 0x100edf10
 
 
 ## Diseased
@@ -1208,7 +1208,7 @@ D20Query | DK_QUE_Critter_Is_Diseased | 0x0 | 0x0 | 0x10262530
 Tooltip | &mdash; | 0x35 | 0x0 | 0x100ed150
 AbilityScoreLevel | DK_STAT_STRENGTH | 0x35 | 0x0 | 0x100e92e0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x6e | 0x0 | 0x100ec770
+EffectTooltip | &mdash; | 0x6e | 0x0 | 0x100ec770
 
 
 ## Dismiss
@@ -1345,7 +1345,7 @@ D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 D20Signal | DK_SIG_HealSkill | 0x0 | 0x0 | 0x100e81a0
 Tooltip | &mdash; | 0x1b | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Combat_End | 0x0 | 0x0 | 0x100e8010
-TYPE_65 | &mdash; | 0xa9 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xa9 | 0x0 | 0x100edf10
 
 
 ## Elemental Gem
@@ -1425,7 +1425,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ec3a0
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ec330
 SkillLevel | &mdash; | 0x143 | 0x0 | 0x100ec2d0
 Tooltip | &mdash; | 0x0 | 0x0 | 0x100ec430
-TYPE_65 | &mdash; | 0x0 | 0x0 | 0x100ec530
+EffectTooltip | &mdash; | 0x0 | 0x0 | 0x100ec530
 
 
 ## Encumbered Heavy
@@ -1450,7 +1450,7 @@ SkillLevel | DK_SKILL_Jump | 0x6 | 0x141 | 0x100eba70
 SkillLevel | DK_SKILL_Move_Silently | 0x6 | 0x141 | 0x100eba70
 SkillLevel | DK_SKILL_Sleight_of_Hand | 0x6 | 0x141 | 0x100eba70
 SkillLevel | DK_SKILL_Tumble | 0x6 | 0x141 | 0x100eba70
-TYPE_65 | &mdash; | 0xb2 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xb2 | 0x0 | 0x100edf10
 
 
 ## Encumbered Medium
@@ -1475,7 +1475,7 @@ SkillLevel | DK_SKILL_Jump | 0x3 | 0x140 | 0x100eba70
 SkillLevel | DK_SKILL_Move_Silently | 0x3 | 0x140 | 0x100eba70
 SkillLevel | DK_SKILL_Sleight_of_Hand | 0x3 | 0x140 | 0x100eba70
 SkillLevel | DK_SKILL_Tumble | 0x3 | 0x140 | 0x100eba70
-TYPE_65 | &mdash; | 0xb1 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xb1 | 0x0 | 0x100edf10
 
 
 ## Encumbered Overburdened
@@ -1500,7 +1500,7 @@ SkillLevel | DK_SKILL_Jump | 0x6 | 0x144 | 0x100eba70
 SkillLevel | DK_SKILL_Move_Silently | 0x6 | 0x144 | 0x100eba70
 SkillLevel | DK_SKILL_Sleight_of_Hand | 0x6 | 0x144 | 0x100eba70
 SkillLevel | DK_SKILL_Tumble | 0x6 | 0x144 | 0x100eba70
-TYPE_65 | &mdash; | 0xb3 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xb3 | 0x0 | 0x100edf10
 
 
 ## Evasion
@@ -1566,7 +1566,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100eb7c0
 ConditionAddPre | &mdash; | 0x102e73a8 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_IsFallenPaladin | 0x0 | 0x0 | 0x100c7180
 D20Signal | DK_SIG_Atone_Fallen_Paladin | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0xaf | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xaf | 0x0 | 0x100edf10
 
 
 ## Familiar Hp Bonus
@@ -1756,7 +1756,7 @@ D20Query | DK_QUE_SneakAttack | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Flatfooted | 0x0 | 0x0 | 0x100c7180
 Tooltip | &mdash; | 0x30 | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0xad | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xad | 0x0 | 0x100edf10
 
 
 ## Flurry Of Blows
@@ -1935,7 +1935,7 @@ D20Signal | DK_SIG_BreakFree | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x58 | 0x0 | 0x100ed150
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100c6fa0
-TYPE_65 | &mdash; | 0xae | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xae | 0x0 | 0x100edf10
 
 
 ## Great_Cleave
@@ -2021,7 +2021,7 @@ TakingDamage | &mdash; | 0xc | 0x0 | 0x100ea960
 ConditionRemove | &mdash; | 0x2 | 0x0 | 0x100ed3a0
 ConditionRemove2 | &mdash; | 0x2 | 0x1028c74c | 0x100ed360
 D20Query | DK_QUE_Has_Temporary_Hit_Points | 0x0 | 0x0 | 0x100c7180
-TYPE_65 | &mdash; | 0x5 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x5 | 0x0 | 0x100edf10
 
 
 ## Halfelf
@@ -2117,7 +2117,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100e8650
 D20Query | DK_QUE_CoupDeGrace | 0x0 | 0x0 | 0x100e8610
 Tooltip | &mdash; | 0x28 | 0x0 | 0x100e8680
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x7c | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x7c | 0x0 | 0x100edf10
 
 
 ## HoldingCharge
@@ -2133,7 +2133,7 @@ D20Signal | DK_SIG_Sequence | 0x0 | 0x0 | 0x100e9b20
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c7180
 D20Signal | DK_SIG_TouchAttack | 0x0 | 0x0 | 0x100e9ac0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100edf10
 
 
 ## Holy Water
@@ -2282,7 +2282,7 @@ ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ea5f0
 TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ea630
 SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100ea670
 Tooltip | &mdash; | 0x50 | 0x0 | 0x100ea6e0
-TYPE_65 | &mdash; | 0x4 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x4 | 0x0 | 0x100edf10
 ConditionRemove | &mdash; | 0x2 | 0x0 | 0x100ed3a0
 
 
@@ -3191,7 +3191,7 @@ TYPE_9 | 0x92 | 0x0 | 0x0 | 0x100eb310
 Tooltip | &mdash; | 0x35 | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Remove_Disease | 0x0 | 0x0 | 0x100ed030
 D20Query | DK_QUE_Critter_Is_Diseased | 0x0 | 0x0 | 0x100c7180
-TYPE_65 | &mdash; | 0x6e | 0x0 | 0x100ec770
+EffectTooltip | &mdash; | 0x6e | 0x0 | 0x100ec770
 
 
 ## Nature Sense
@@ -3319,7 +3319,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100e8650
 D20Query | DK_QUE_CoupDeGrace | 0x0 | 0x0 | 0x100e8610
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x95 | 0x0 | 0x100e8680
-TYPE_65 | &mdash; | 0x78 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x78 | 0x0 | 0x100edf10
 
 
 ## Paralyzed - Ability Score
@@ -3339,7 +3339,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100e8650
 D20Query | DK_QUE_CoupDeGrace | 0x0 | 0x0 | 0x100e8610
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x95 | 0x0 | 0x100e8680
-TYPE_65 | &mdash; | 0xa7 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xa7 | 0x0 | 0x100edf10
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100ec8c0
 
 
@@ -3359,7 +3359,7 @@ MaxHP | &mdash; | 0x10b | 0x0 | 0x100ef820
 TYPE_61 | &mdash; | 0x10b | 0x0 | 0x100ef8b0
 D20Signal | DK_SIG_Experience_Awarded | 0x0 | 0x0 | 0x100eb760
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x94 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x94 | 0x0 | 0x100edf10
 
 
 ## Persuasive
@@ -3404,7 +3404,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100e9e50
 D20Query | DK_QUE_Critter_Is_Poisoned | 0x0 | 0x0 | 0x100c7180
 Tooltip | &mdash; | 0x37 | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x82 | 0x0 | 0x100ec850
+EffectTooltip | &mdash; | 0x82 | 0x0 | 0x100ec850
 
 
 ## Power Attack
@@ -3440,7 +3440,7 @@ D20Signal | DK_SIG_Standing_Up | 0x0 | 0x0 | 0x100ed030
 D20Query | DK_QUE_Prone | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 Tooltip | &mdash; | 0x3f | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0xb0 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xb0 | 0x0 | 0x100edf10
 
 
 ## Proof Against Detection Location
@@ -3497,7 +3497,7 @@ ConditionAdd | &mdash; | 0x0 | 0x102733c8 | 0x100ed360
 ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x102733c8 | 0x100ed360
 ConditionRemove | &mdash; | 0x0 | 0x0 | 0x100ed3a0
 ConditionRemove2 | &mdash; | 0x0 | 0x102733b0 | 0x100ed360
-TYPE_65 | &mdash; | 0x4f | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x4f | 0x0 | 0x100edf10
 
 
 ## Purity Of Body
@@ -3845,7 +3845,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_CoupDeGrace | 0x0 | 0x0 | 0x100c7180
 Tooltip | &mdash; | 0x2f | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x87 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x87 | 0x0 | 0x100edf10
 
 
 ## Smite Evil
@@ -3878,7 +3878,7 @@ ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100eafd0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x13b9 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x7 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x7 | 0x0 | 0x100edf10
 
 
 ## Sneak_Attack
@@ -3943,7 +3943,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ed460
 SpellResistanceMod | &mdash; | 0x13b8 | 0x0 | 0x100ed4c0
 D20Query | DK_QUE_Critter_Has_Spell_Resistance | 0x0 | 0x0 | 0x100ed480
 Tooltip | &mdash; | 0x13b8 | 0x0 | 0x100ed500
-TYPE_65 | &mdash; | 0x3c | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x3c | 0x0 | 0x100edf10
 
 
 ## Spell-Poisoned
@@ -3962,8 +3962,8 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100e9310
 D20Query | DK_QUE_Critter_Is_Poisoned | 0x0 | 0x0 | 0x100c7180
 Tooltip | &mdash; | 0x37 | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x82 | 0x0 | 0x100edf10
-TYPE_65 | &mdash; | 0x82 | 0x0 | 0x100ec850
+EffectTooltip | &mdash; | 0x82 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x82 | 0x0 | 0x100ec850
 
 
 ## Staff Of Striking
@@ -4038,7 +4038,7 @@ ConditionAdd | &mdash; | 0x0 | 0x10273374 | 0x100ed360
 ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x10273374 | 0x100ed360
 ConditionRemove | &mdash; | 0x0 | 0x0 | 0x100ed3a0
 ConditionRemove2 | &mdash; | 0x0 | 0x1027335c | 0x100ed360
-TYPE_65 | &mdash; | 0x50 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x50 | 0x0 | 0x100edf10
 
 
 ## Stunned
@@ -4060,7 +4060,7 @@ Tooltip | &mdash; | 0x59 | 0x0 | 0x100ed150
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_SneakAttack | 0x0 | 0x0 | 0x100c7180
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0xac | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xac | 0x0 | 0x100edf10
 
 
 ## StunningFist_Attacking
@@ -4124,7 +4124,7 @@ ConditionAddPre | &mdash; | 0x102e5718 | 0x0 | 0x100ecfa0
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100ed050
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x31 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0xab | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xab | 0x0 | 0x100edf10
 
 
 ## Sword of Life Stealing
@@ -4160,7 +4160,7 @@ SaveThrowLevel | &mdash; | 0x10a | 0x0 | 0x100ef6e0
 MaxHP | &mdash; | 0x10a | 0x0 | 0x100ef820
 TYPE_61 | &mdash; | 0x10a | 0x0 | 0x100ef8b0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
-TYPE_65 | &mdash; | 0x93 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x93 | 0x0 | 0x100edf10
 
 
 ## Temp_Ability_Loss
@@ -4177,7 +4177,7 @@ AbilityScoreLevel | &mdash; | 0x0 | 0x0 | 0x100ea270
 TYPE_59 | &mdash; | 0x0 | 0x0 | 0x100ea2d0
 TYPE_9 | 0x91 | 0x0 | 0x0 | 0x100ea3f0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ea4b0
-TYPE_65 | &mdash; | 0x90 | 0x0 | 0x100ec7e0
+EffectTooltip | &mdash; | 0x90 | 0x0 | 0x100ec7e0
 
 
 ## Temporary_Hit_Points
@@ -4267,7 +4267,7 @@ BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed030
 ConditionAddPre | &mdash; | 0x102e5cf8 | 0x0 | 0x100ecf30
 GetAC | &mdash; | 0x0 | 0x0 | 0x100e9ce0
 D20Query | DK_QUE_FightingDefensively | 0x0 | 0x0 | 0x100c7180
-TYPE_65 | &mdash; | 0x4d | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0x4d | 0x0 | 0x100edf10
 
 
 ## Toughness
@@ -4427,7 +4427,7 @@ D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x26 | 0x0 | 0x100ed150
 D20Signal | DK_SIG_Combat_End | 0x0 | 0x0 | 0x100e8010
 ConditionRemove2 | &mdash; | 0x0 | 0x0 | 0x100e8090
-TYPE_65 | &mdash; | 0xa8 | 0x0 | 0x100edf10
+EffectTooltip | &mdash; | 0xa8 | 0x0 | 0x100edf10
 
 
 ## Unholy Water
@@ -4937,7 +4937,7 @@ D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0x3 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0x3 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x3 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x8 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8 | 0x0 | 0x100c3dd0
 
 
 ## sp-Animal Friendship
@@ -5056,7 +5056,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x8 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x8 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x5c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x5c | 0x0 | 0x100c3dd0
 
 
 ## sp-Barkskin
@@ -5076,7 +5076,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x9 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x9 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x9 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x9 | 0x0 | 0x100c3dd0
 
 
 ## sp-Bestow Curse Ability
@@ -5097,7 +5097,7 @@ AbilityScoreLevel | &mdash; | 0x0 | 0xf3 | 0x100c6230
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 Tooltip | &mdash; | 0x33 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x6a | 0x0 | 0x100c3f20
+EffectTooltip | &mdash; | 0x6a | 0x0 | 0x100c3f20
 
 
 ## sp-Bestow Curse Actions
@@ -5119,7 +5119,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 Tooltip | &mdash; | 0x33 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x6a | 0xc4 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x6a | 0xc4 | 0x100c3dd0
 
 
 ## sp-Bestow Curse Rolls
@@ -5143,7 +5143,7 @@ SkillLevel | &mdash; | 0x4 | 0xf3 | 0x100c61a0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 Tooltip | &mdash; | 0x33 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x6a | 0xc5 | 0x100c3e70
+EffectTooltip | &mdash; | 0x6a | 0xc5 | 0x100c3e70
 
 
 ## sp-Bless
@@ -5168,7 +5168,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xd | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xd | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa | 0x0 | 0x100c3dd0
 
 
 ## sp-Blindness
@@ -5202,7 +5202,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4c | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x5d | 0x4c | 0x100c3e70
+EffectTooltip | &mdash; | 0x5d | 0x4c | 0x100c3e70
 
 
 ## sp-Blink
@@ -5230,7 +5230,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xf | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xf | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x6e | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0xb | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xb | 0x0 | 0x100c3dd0
 
 
 ## sp-Blur
@@ -5252,7 +5252,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x10 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x10 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xc | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xc | 0x0 | 0x100c3dd0
 
 
 ## sp-Break Enchantment
@@ -5289,7 +5289,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x12 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x12 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xd | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xd | 0x0 | 0x100c3dd0
 
 
 ## sp-Call Lightning
@@ -5314,7 +5314,7 @@ D20Signal | DK_SIG_Killed | 0x13 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x13 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x6c | 0x13 | 0x100c6490
 RadialMenuEntry | &mdash; | 0x13 | 0x0 | 0x100c6530
-TYPE_65 | &mdash; | 0x57 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x57 | 0x0 | 0x100c3dd0
 
 
 ## sp-Call Lightning Storm
@@ -5339,7 +5339,7 @@ D20Signal | DK_SIG_Killed | 0x13 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x13 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x6c | 0x13 | 0x100c6490
 RadialMenuEntry | &mdash; | 0x13 | 0x0 | 0x100c65b0
-TYPE_65 | &mdash; | 0x5a | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x5a | 0x0 | 0x100c3dd0
 
 
 ## sp-Calm Animals
@@ -5397,7 +5397,7 @@ D20Signal | DK_SIG_Action_Recipient | 0x15 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x15 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x15 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x69 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x5e | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x5e | 0x0 | 0x100c3dd0
 
 
 ## sp-Cats Grace
@@ -5417,7 +5417,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x16 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x16 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xe | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xe | 0x0 | 0x100c3dd0
 
 
 ## sp-Cause Fear
@@ -5443,7 +5443,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x17 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x17 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x34 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x75 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x75 | 0x0 | 0x100c3dd0
 
 
 ## sp-Chaos Hammer
@@ -5470,7 +5470,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x18 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x18 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x41 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0xa6 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa6 | 0x0 | 0x100c3dd0
 
 
 ## sp-Charm Monster
@@ -5497,7 +5497,7 @@ D20Signal | DK_SIG_Spell_End | 0x0 | 0x0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x19 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x19 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Spell_End | 0x19 | 0x102d24c8 | 0x100d75d0
-TYPE_65 | &mdash; | 0x5f | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x5f | 0x0 | 0x100c3dd0
 
 
 ## sp-Charm Person
@@ -5524,7 +5524,7 @@ D20Signal | DK_SIG_Spell_End | 0x0 | 0x0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x1a | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x1a | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Spell_End | 0x1a | 0x102d2638 | 0x100d75d0
-TYPE_65 | &mdash; | 0x61 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x61 | 0x0 | 0x100c3dd0
 
 
 ## sp-Charm Person or Animal
@@ -5551,7 +5551,7 @@ D20Signal | DK_SIG_Spell_End | 0x0 | 0x0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x1b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x1b | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Spell_End | 0x1b | 0x102d27a8 | 0x100d75d0
-TYPE_65 | &mdash; | 0x60 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x60 | 0x0 | 0x100c3dd0
 
 
 ## sp-Chill Metal
@@ -5573,7 +5573,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x1c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x1c | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa5 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa5 | 0x0 | 0x100c3dd0
 
 
 ## sp-Chill Touch
@@ -5600,7 +5600,7 @@ D20Signal | DK_SIG_TouchAttackAdded | 0x1d | 0x0 | 0x100dbe40
 D20Signal | DK_SIG_Spell_End | 0x1d | 0x102d2b38 | 0x100d75d0
 Tooltip | &mdash; | 0x46 | 0x1d | 0x100c3390
 RadialMenuEntry | &mdash; | 0x1d | 0x0 | 0x100c3450
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 
 
 ## sp-Clairaudience Clairvoyance
@@ -5623,7 +5623,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x1e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x1e | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x56 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x56 | 0x0 | 0x100c3dd0
 
 
 ## sp-Cloudkill
@@ -5692,7 +5692,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x21 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x21 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4c | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x64 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x64 | 0x0 | 0x100c3dd0
 
 
 ## sp-Color Spray Stun
@@ -5717,7 +5717,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x22 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x22 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x59 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x65 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x65 | 0x0 | 0x100c3dd0
 
 
 ## sp-Color Spray Unconscious
@@ -5745,7 +5745,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x23 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x23 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x26 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x66 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x66 | 0x0 | 0x100c3dd0
 
 
 ## sp-Command
@@ -5767,7 +5767,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x24 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x24 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa3 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa3 | 0x0 | 0x100c3dd0
 
 
 ## sp-Concentrating
@@ -5817,7 +5817,7 @@ D20Signal | DK_SIG_Spell_End | 0x0 | 0x0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x25 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x25 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x71 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x68 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x68 | 0x0 | 0x100c3dd0
 
 
 ## sp-Consecrate
@@ -5968,7 +5968,7 @@ D20Signal | DK_SIG_Spell_End | 0x2e | 0x102d3948 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x2e | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x63 | 0x0 | 0x100ed150
 RadialMenuEntry | &mdash; | 0x2e | 0x0 | 0x100c6fa0
-TYPE_65 | &mdash; | 0x69 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x69 | 0x0 | 0x100c3dd0
 
 
 ## sp-Control Plants Entangle Pre
@@ -6027,7 +6027,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x2f | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x2f | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x10 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x10 | 0x0 | 0x100c3dd0
 
 
 ## sp-Daze
@@ -6052,7 +6052,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x30 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x30 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x48 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x6b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x6b | 0x0 | 0x100c3dd0
 
 
 ## sp-Deafness
@@ -6078,7 +6078,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x33 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x33 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4d | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0xa2 | 0x4d | 0x100c3e70
+EffectTooltip | &mdash; | 0xa2 | 0x4d | 0x100c3e70
 
 
 ## sp-Death Knell
@@ -6101,7 +6101,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x31 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x31 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x11 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x11 | 0x0 | 0x100c3dd0
 
 
 ## sp-Death Ward
@@ -6122,7 +6122,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x32 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x32 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x12 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x12 | 0x0 | 0x100c3dd0
 
 
 ## sp-Delay Poison
@@ -6142,7 +6142,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x34 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x34 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x13 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x13 | 0x0 | 0x100c3dd0
 
 
 ## sp-Desecrate
@@ -6182,7 +6182,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0x36 | 0x102d47d0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x36 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x6d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x6d | 0x0 | 0x100c3dd0
 
 
 ## sp-Desecrate Hit Undead
@@ -6207,7 +6207,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0x37 | 0x0 | 0x100c71c0
 D20Signal | DK_SIG_Spell_End | 0x37 | 0x102d47d0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x37 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x6c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x6c | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Chaos
@@ -6231,7 +6231,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x38 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x38 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x38 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x38 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x14 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x14 | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Evil
@@ -6255,7 +6255,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x39 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x39 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x39 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x39 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x15 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x15 | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Good
@@ -6279,7 +6279,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x3a | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x3a | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x3a | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3a | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x15 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x15 | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Law
@@ -6303,7 +6303,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x3b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x3b | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x3b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3b | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x16 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x16 | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Magic
@@ -6327,7 +6327,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x3c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x3c | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x3c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3c | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x17 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x17 | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Secret Doors
@@ -6350,7 +6350,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x3d | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x3d | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x3d | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3d | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x18 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x18 | 0x0 | 0x100c3dd0
 
 
 ## sp-Detect Undead
@@ -6374,7 +6374,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x3e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x3e | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x3e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3e | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x19 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x19 | 0x0 | 0x100c3dd0
 
 
 ## sp-Dimensional Anchor
@@ -6394,7 +6394,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x3f | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x3f | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa1 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa1 | 0x0 | 0x100c3dd0
 
 
 ## sp-Discern Lies
@@ -6414,7 +6414,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x40 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x40 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x1a | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x1a | 0x0 | 0x100c3dd0
 
 
 ## sp-Dispel Air
@@ -6441,7 +6441,7 @@ D20Signal | DK_SIG_Killed | 0x41 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x41 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x41 | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0x41 | 0x100c3390
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 RadialMenuEntry | &mdash; | 0x41 | 0x0 | 0x100c3450
 
 
@@ -6468,7 +6468,7 @@ D20Signal | DK_SIG_Spell_Cast | 0x0 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x45 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x45 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x45 | 0x0 | 0x100dbe40
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 Tooltip | &mdash; | 0x46 | 0x45 | 0x100c3390
 RadialMenuEntry | &mdash; | 0x45 | 0x0 | 0x100c3450
 
@@ -6497,7 +6497,7 @@ D20Signal | DK_SIG_Killed | 0x42 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x42 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x42 | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0x42 | 0x100c3390
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 RadialMenuEntry | &mdash; | 0x42 | 0x0 | 0x100c3450
 
 
@@ -6524,7 +6524,7 @@ D20Signal | DK_SIG_Spell_Cast | 0x0 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x46 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x46 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x46 | 0x0 | 0x100dbe40
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 Tooltip | &mdash; | 0x46 | 0x46 | 0x100c3390
 RadialMenuEntry | &mdash; | 0x46 | 0x0 | 0x100c3450
 
@@ -6553,7 +6553,7 @@ D20Signal | DK_SIG_Killed | 0x43 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x43 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x43 | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0x43 | 0x100c3390
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 RadialMenuEntry | &mdash; | 0x43 | 0x0 | 0x100c3450
 
 
@@ -6580,7 +6580,7 @@ D20Signal | DK_SIG_Spell_Cast | 0x0 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x47 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x47 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x47 | 0x0 | 0x100dbe40
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 Tooltip | &mdash; | 0x46 | 0x47 | 0x100c3390
 RadialMenuEntry | &mdash; | 0x47 | 0x0 | 0x100c3450
 
@@ -6608,7 +6608,7 @@ D20Signal | DK_SIG_Spell_Cast | 0x0 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x48 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x48 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x48 | 0x0 | 0x100dbe40
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 Tooltip | &mdash; | 0x46 | 0x48 | 0x100c3390
 RadialMenuEntry | &mdash; | 0x48 | 0x0 | 0x100c3450
 
@@ -6654,7 +6654,7 @@ D20Signal | DK_SIG_Killed | 0x44 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x44 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x44 | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0x44 | 0x100c3390
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 RadialMenuEntry | &mdash; | 0x44 | 0x0 | 0x100c3450
 
 
@@ -6675,7 +6675,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4a | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x4a | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x1b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x1b | 0x0 | 0x100c3dd0
 
 
 ## sp-Divine Favor
@@ -6697,7 +6697,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x4b | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x1c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x1c | 0x0 | 0x100c3dd0
 
 
 ## sp-Divine Power
@@ -6719,7 +6719,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x4c | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x1d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x1d | 0x0 | 0x100c3dd0
 
 
 ## sp-Dominate Animal
@@ -6742,7 +6742,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4d | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x4d | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa0 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa0 | 0x0 | 0x100c3dd0
 
 
 ## sp-Dominate Person
@@ -6765,7 +6765,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x4e | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa0 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa0 | 0x0 | 0x100c3dd0
 
 
 ## sp-Doom
@@ -6790,7 +6790,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4f | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x4f | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x6f | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x6f | 0x0 | 0x100c3dd0
 
 
 ## sp-Dust of Disappearance
@@ -6829,7 +6829,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x50 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x50 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xe | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xe | 0x0 | 0x100c3dd0
 
 
 ## sp-Emotion Despair
@@ -6859,7 +6859,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x51 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x51 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x51 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x51 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x70 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x70 | 0x0 | 0x100c3dd0
 
 
 ## sp-Emotion Fear
@@ -6884,7 +6884,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x52 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x52 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x52 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x52 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x74 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x74 | 0x0 | 0x100c3dd0
 
 
 ## sp-Emotion Friendship
@@ -6909,7 +6909,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x53 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x53 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x53 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x53 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x71 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x71 | 0x0 | 0x100c3dd0
 
 
 ## sp-Emotion Hate
@@ -6934,7 +6934,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x54 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x54 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x54 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x54 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x72 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x72 | 0x0 | 0x100c3dd0
 
 
 ## sp-Emotion Hope
@@ -6964,7 +6964,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x55 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x55 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x55 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x55 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x1e | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x1e | 0x0 | 0x100c3dd0
 
 
 ## sp-Emotion Rage
@@ -6993,7 +6993,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x56 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x56 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x56 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x56 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x73 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x73 | 0x0 | 0x100c3dd0
 
 
 ## sp-Endurance
@@ -7011,7 +7011,7 @@ BeginRound | &mdash; | 0x57 | 0x0 | 0x100dc100
 AbilityScoreLevel | &mdash; | 0x2 | 0xba | 0x100c5c30
 D20Signal | DK_SIG_Killed | 0x57 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x57 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x1f | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x1f | 0x0 | 0x100c3dd0
 
 
 ## sp-Endure Elements
@@ -7036,7 +7036,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x58 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x58 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x5c | 0x58 | 0x100c3630
-TYPE_65 | &mdash; | 0x20 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x20 | 0x0 | 0x100c3dd0
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7860
 
 
@@ -7066,7 +7066,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x59 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x59 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x21 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x21 | 0x0 | 0x100c3dd0
 
 
 ## sp-Entangle
@@ -7140,7 +7140,7 @@ D20Signal | DK_SIG_Spell_End | 0x5b | 0x102d77a0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x5b | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x63 | 0x0 | 0x100ed150
 RadialMenuEntry | &mdash; | 0x5b | 0x0 | 0x100c6fa0
-TYPE_65 | &mdash; | 0x69 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x69 | 0x0 | 0x100c3dd0
 
 
 ## sp-Entropic Shield
@@ -7162,7 +7162,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x5d | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x5d | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x22 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x22 | 0x0 | 0x100c3dd0
 
 
 ## sp-Expeditious Retreat
@@ -7184,7 +7184,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x5e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x5e | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x23 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x23 | 0x0 | 0x100c3dd0
 
 
 ## sp-Faerie Fire
@@ -7229,7 +7229,7 @@ D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0x60 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0x60 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x60 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x60 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x49 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x49 | 0x0 | 0x100c3dd0
 
 
 ## sp-Fear
@@ -7255,7 +7255,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x61 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x61 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x34 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x74 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x74 | 0x0 | 0x100c3dd0
 
 
 ## sp-Feeblemind
@@ -7280,7 +7280,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x62 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x62 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x76 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x76 | 0x0 | 0x100c3dd0
 
 
 ## sp-Find Traps
@@ -7301,7 +7301,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x63 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x63 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x24 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x24 | 0x0 | 0x100c3dd0
 
 
 ## sp-Fire Shield
@@ -7326,7 +7326,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x64 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x64 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x5f | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x25 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x25 | 0x0 | 0x100c3dd0
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7180
 
 
@@ -7349,7 +7349,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x65 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x65 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x48 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x9f | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x9f | 0x0 | 0x100c3dd0
 
 
 ## sp-Fog Cloud
@@ -7391,7 +7391,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0x67 | 0x102d84b8 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x67 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x58 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x58 | 0x0 | 0x100c3dd0
 
 
 ## sp-Foxs Cunning
@@ -7411,7 +7411,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x68 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x68 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xe | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xe | 0x0 | 0x100c3dd0
 
 
 ## sp-Freedom of Movement
@@ -7431,7 +7431,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x69 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x69 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x26 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x26 | 0x0 | 0x100c3dd0
 
 
 ## sp-Frog Tongue
@@ -7555,7 +7555,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x6a | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x6a | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x27 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x27 | 0x0 | 0x100c3dd0
 
 
 ## sp-Ghoul Touch
@@ -7581,7 +7581,7 @@ D20Signal | DK_SIG_Killed | 0x6b | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x6b | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0x6b | 0x100c3390
 RadialMenuEntry | &mdash; | 0x6b | 0x0 | 0x100c3450
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 
 
 ## sp-Ghoul Touch Paralyzed
@@ -7604,7 +7604,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x6c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x6c | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x78 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x78 | 0x0 | 0x100c3dd0
 
 
 ## sp-Ghoul Touch Stench
@@ -7651,7 +7651,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0x6e | 0x102d8e58 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x6e | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x61 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x8d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8d | 0x0 | 0x100c3dd0
 
 
 ## sp-Glibness
@@ -7722,7 +7722,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4c | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x7a | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x7a | 0x0 | 0x100c3dd0
 
 
 ## sp-Goodberry
@@ -7796,7 +7796,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Combat_Critter_Moved | 0x0 | 0x0 | 0x100c8270
 D20Signal | DK_SIG_Spell_End | 0x75 | 0x102d9540 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x75 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x9e | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x9e | 0x0 | 0x100c3dd0
 
 
 ## sp-Greater Heroism
@@ -7820,7 +7820,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x76 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x76 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x3d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3d | 0x0 | 0x100c3dd0
 
 
 ## sp-Greater Magic Fang
@@ -7842,7 +7842,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x77 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x77 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x28 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x28 | 0x0 | 0x100c3dd0
 
 
 ## sp-Greater Magic Weapon
@@ -7866,7 +7866,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x78 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x78 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x29 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x29 | 0x0 | 0x100c3dd0
 
 
 ## sp-Guidance
@@ -7891,7 +7891,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x79 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x79 | 0x0 | 0x100cbab0
 RadialMenuEntry | &mdash; | 0x79 | 0x0 | 0x100c8340
-TYPE_65 | &mdash; | 0x2a | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2a | 0x0 | 0x100c3dd0
 
 
 ## sp-Gust of Wind
@@ -7938,7 +7938,7 @@ D20Signal | DK_SIG_Action_Recipient | 0x7c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Spell_End | 0x0 | 0x0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0x7c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x7c | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x7b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x7b | 0x0 | 0x100c3dd0
 
 
 ## sp-Harm
@@ -7978,7 +7978,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x7b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x7b | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x2b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2b | 0x0 | 0x100c3dd0
 
 
 ## sp-Heal
@@ -8013,7 +8013,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x7f | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x7f | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xa4 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xa4 | 0x0 | 0x100c3dd0
 
 
 ## sp-Heroism
@@ -8035,7 +8035,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x80 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x80 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x3d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3d | 0x0 | 0x100c3dd0
 
 
 ## sp-Hold Animal
@@ -8063,7 +8063,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x81 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x81 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x7c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x7c | 0x0 | 0x100c3dd0
 
 
 ## sp-Hold Monster
@@ -8091,7 +8091,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x82 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x82 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x7d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x7d | 0x0 | 0x100c3dd0
 
 
 ## sp-Hold Person
@@ -8119,7 +8119,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x83 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x83 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x7e | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x7e | 0x0 | 0x100c3dd0
 
 
 ## sp-Hold Portal
@@ -8165,7 +8165,7 @@ D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0x0 | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0x0 | 0x100c3390
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100c3450
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 
 
 ## sp-Holy Smite
@@ -8194,7 +8194,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4c | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x7f | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x7f | 0x0 | 0x100c3dd0
 
 
 ## sp-Ice Storm
@@ -8259,7 +8259,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x8f | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x8f | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x2c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2c | 0x0 | 0x100c3dd0
 
 
 ## sp-Invisibility
@@ -8283,7 +8283,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Sequence | 0x88 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x88 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x88 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x30 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x30 | 0x0 | 0x100c3dd0
 
 
 ## sp-Invisibility Purge
@@ -8389,7 +8389,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Sequence | 0x8d | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x8d | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x8d | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x30 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x30 | 0x0 | 0x100c3dd0
 
 
 ## sp-Invisibility to Undead
@@ -8413,7 +8413,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Sequence | 0x8e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x8e | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x8e | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x30 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x30 | 0x0 | 0x100c3dd0
 
 
 ## sp-Keen Edge
@@ -8469,7 +8469,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x92 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x92 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x23 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x23 | 0x0 | 0x100c3dd0
 
 
 ## sp-Mage Armor
@@ -8491,7 +8491,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x93 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x93 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x31 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x31 | 0x0 | 0x100c3dd0
 
 
 ## sp-Magic Circle Inward
@@ -8517,7 +8517,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x94 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x94 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x5b | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x41 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x41 | 0x0 | 0x100c3dd0
 
 
 ## sp-Magic Circle Outward
@@ -8540,7 +8540,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x95 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x95 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x41 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x41 | 0x0 | 0x100c3dd0
 
 
 ## sp-Magic Fang
@@ -8562,7 +8562,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x96 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x96 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x32 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x32 | 0x0 | 0x100c3dd0
 
 
 ## sp-Magic Missile
@@ -8619,7 +8619,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x99 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x99 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x33 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x33 | 0x0 | 0x100c3dd0
 
 
 ## sp-Magic Weapon
@@ -8640,7 +8640,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x9a | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x9a | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x34 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x34 | 0x0 | 0x100c3dd0
 
 
 ## sp-Meld Into Stone
@@ -8669,7 +8669,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0x9b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0x9b | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0x9b | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x9b | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x53 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x53 | 0x0 | 0x100c3dd0
 
 
 ## sp-Melfs Acid Arrow
@@ -8689,7 +8689,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x9c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0x9c | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x80 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x80 | 0x0 | 0x100c3dd0
 
 
 ## sp-Mind Fog
@@ -8731,7 +8731,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xa0 | 0x102dc370 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xa0 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x68 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x68 | 0x0 | 0x100c3dd0
 
 
 ## sp-Minor Globe of Invulnerability
@@ -8754,7 +8754,7 @@ D20Signal | DK_SIG_Dismiss_Spells | 0x1 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7180
-TYPE_65 | &mdash; | 0x52 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x52 | 0x0 | 0x100c3dd0
 
 
 ## sp-Minor Globe of Invulnerability Hit
@@ -8803,7 +8803,7 @@ D20Signal | DK_SIG_Spell_Mirror_Image_Struck | 0xa1 | 0x0 | 0x100dd3f0
 D20Signal | DK_SIG_Killed | 0xa1 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xa1 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x6d | 0x0 | 0x100c90a0
-TYPE_65 | &mdash; | 0x35 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x35 | 0x0 | 0x100c3dd0
 
 
 ## sp-Mordenkainens Faithful Hound
@@ -8843,7 +8843,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xa3 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xa3 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x36 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x36 | 0x0 | 0x100c3dd0
 
 
 ## sp-Neutralize Poison
@@ -8904,7 +8904,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xa6 | 0x102dc7b8 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xa6 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x58 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x58 | 0x0 | 0x100c3dd0
 
 
 ## sp-Orders Wrath
@@ -8957,7 +8957,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xa8 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xa8 | 0x0 | 0x100cbab0
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7180
-TYPE_65 | &mdash; | 0x51 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x51 | 0x0 | 0x100c3dd0
 
 
 ## sp-Owls Wisdom
@@ -8977,7 +8977,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xa9 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xa9 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0xe | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xe | 0x0 | 0x100c3dd0
 
 
 ## sp-Potion of Enlarge
@@ -8998,7 +8998,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xf7 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xf7 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x21 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x21 | 0x0 | 0x100c3dd0
 
 
 ## sp-Potion of Haste
@@ -9023,7 +9023,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xf8 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xf8 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x2b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2b | 0x0 | 0x100c3dd0
 
 
 ## sp-Potion of charisma
@@ -9169,7 +9169,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xaa | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xaa | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x37 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x37 | 0x0 | 0x100c3dd0
 
 
 ## sp-Produce Flame
@@ -9198,7 +9198,7 @@ D20Signal | DK_SIG_Killed | 0xab | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0xab | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0xab | 0x100c3390
 RadialMenuEntry | &mdash; | 0xab | 0x0 | 0x100c3450
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 
 
 ## sp-Protection From Alignment
@@ -9223,7 +9223,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xad | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xad | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x38 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x38 | 0x0 | 0x100c3dd0
 
 
 ## sp-Protection From Arrows
@@ -9246,7 +9246,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xac | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xac | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4b | 0xac | 0x100c3630
-TYPE_65 | &mdash; | 0x39 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x39 | 0x0 | 0x100c3dd0
 
 
 ## sp-Protection From Elements
@@ -9270,7 +9270,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xae | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xae | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x5e | 0xae | 0x100c3630
-TYPE_65 | &mdash; | 0x3a | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3a | 0x0 | 0x100c3dd0
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7860
 
 
@@ -9345,7 +9345,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0xaf | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0xaf | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xaf | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x7f | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x0 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x0 | 0x0 | 0x100c3dd0
 
 
 ## sp-Raise Dead
@@ -9379,7 +9379,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xb1 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xb1 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x83 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x83 | 0x0 | 0x100c3dd0
 
 
 ## sp-Reduce
@@ -9408,7 +9408,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xb3 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xb3 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x84 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x84 | 0x0 | 0x100c3dd0
 
 
 ## sp-Reduce Animal
@@ -9613,7 +9613,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xbd | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xbd | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x5d | 0xbd | 0x100c3630
-TYPE_65 | &mdash; | 0x3b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3b | 0x0 | 0x100c3dd0
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7860
 
 
@@ -9634,7 +9634,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xbc | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xbc | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x3c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3c | 0x0 | 0x100c3dd0
 
 
 ## sp-Restoration
@@ -9694,7 +9694,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xbf | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xbf | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x3d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3d | 0x0 | 0x100c3dd0
 
 
 ## sp-Ring of Freedom of Movement
@@ -9714,7 +9714,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Magical_Item_Deactivate | 0x0 | 0x0 | 0x100c35f0
 D20Signal | DK_SIG_Killed | 0xf6 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xf6 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x26 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x26 | 0x0 | 0x100c3dd0
 
 
 ## sp-Sanctuary
@@ -9739,7 +9739,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Sequence | 0xc0 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xc0 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xc0 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x3e | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3e | 0x0 | 0x100c3dd0
 
 
 ## sp-Sanctuary Save Failed
@@ -9795,7 +9795,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xc3 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xc3 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x3f | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3f | 0x0 | 0x100c3dd0
 
 
 ## sp-Shield
@@ -9819,7 +9819,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xc4 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xc4 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x41 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x41 | 0x0 | 0x100c3dd0
 
 
 ## sp-Shield of Faith
@@ -9839,7 +9839,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xc5 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xc5 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x40 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x40 | 0x0 | 0x100c3dd0
 
 
 ## sp-Shillelagh
@@ -9858,7 +9858,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xc6 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xc6 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x42 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x42 | 0x0 | 0x100c3dd0
 
 
 ## sp-Shocking Grasp
@@ -9884,7 +9884,7 @@ D20Signal | DK_SIG_Killed | 0xc7 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_TouchAttackAdded | 0xc7 | 0x0 | 0x100dbe40
 Tooltip | &mdash; | 0x46 | 0xc7 | 0x100c3390
 RadialMenuEntry | &mdash; | 0xc7 | 0x0 | 0x100c3450
-TYPE_65 | &mdash; | 0x2 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x2 | 0x0 | 0x100c3dd0
 
 
 ## sp-Shout
@@ -9952,7 +9952,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xca | 0x102de8f0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xca | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x74 | 0xca | 0x100ed150
-TYPE_65 | &mdash; | 0x85 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x85 | 0x0 | 0x100c3dd0
 
 
 ## sp-Sleep
@@ -9974,7 +9974,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100dda90
 D20Signal | DK_SIG_Killed | 0xcb | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xcb | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x87 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x87 | 0x0 | 0x100c3dd0
 
 
 ## sp-Sleet Storm
@@ -10017,7 +10017,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xcd | 0x102dec18 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xcd | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x88 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x88 | 0x0 | 0x100c3dd0
 
 
 ## sp-Slippery Mind
@@ -10057,7 +10057,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xce | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xce | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x89 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x89 | 0x0 | 0x100c3dd0
 
 
 ## sp-Soften Earth and Stone
@@ -10168,7 +10168,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xd3 | 0x102df120 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xd3 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x8a | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8a | 0x0 | 0x100c3dd0
 
 
 ## sp-Sound Burst
@@ -10192,7 +10192,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xd4 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xd4 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x59 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0xac | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0xac | 0x0 | 0x100c3dd0
 
 
 ## sp-Spell Resistance
@@ -10216,7 +10216,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xd5 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xd5 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x13b8 | 0x0 | 0x100d2e90
-TYPE_65 | &mdash; | 0x3c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x3c | 0x0 | 0x100c3dd0
 
 
 ## sp-Spike Growth
@@ -10281,7 +10281,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Combat_Critter_Moved | 0x0 | 0x0 | 0x100caa70
 D20Signal | DK_SIG_Spell_End | 0xd7 | 0x102df5e8 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xd7 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x8b | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8b | 0x0 | 0x100c3dd0
 
 
 ## sp-Spike Stones
@@ -10345,7 +10345,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Combat_Critter_Moved | 0x0 | 0x0 | 0x100cac00
 D20Signal | DK_SIG_Spell_End | 0xda | 0x102df900 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xda | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x8c | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8c | 0x0 | 0x100c3dd0
 
 
 ## sp-Spiritual Weapon
@@ -10415,7 +10415,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xde | 0x102dfd60 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xde | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x61 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x8d | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8d | 0x0 | 0x100c3dd0
 
 
 ## sp-Stinking Cloud Hit Pre
@@ -10456,7 +10456,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe0 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe0 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x4b | 0xe0 | 0x100c3630
-TYPE_65 | &mdash; | 0x43 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x43 | 0x0 | 0x100c3dd0
 
 
 ## sp-Suggestion
@@ -10484,7 +10484,7 @@ D20Signal | DK_SIG_Action_Recipient | 0xe1 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Spell_End | 0x0 | 0x0 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xe1 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe1 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x95 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x95 | 0x0 | 0x100c3dd0
 
 
 ## sp-Summon Swarm
@@ -10550,7 +10550,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe3 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe3 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x8e | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x8e | 0x0 | 0x100c3dd0
 
 
 ## sp-Tree Shape
@@ -10577,7 +10577,7 @@ D20Signal | DK_SIG_Concentration_Broken | 0xe4 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Concentration_Broken | 0xe4 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0xe4 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe4 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x44 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x44 | 0x0 | 0x100c3dd0
 
 
 ## sp-True Seeing
@@ -10598,7 +10598,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe5 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe5 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x45 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x45 | 0x0 | 0x100c3dd0
 
 
 ## sp-True Strike
@@ -10619,7 +10619,7 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe6 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe6 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x46 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x46 | 0x0 | 0x100c3dd0
 
 
 ## sp-Unholy Blight
@@ -10646,7 +10646,7 @@ D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe7 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe7 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x61 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x98 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x98 | 0x0 | 0x100c3dd0
 
 
 ## sp-Vampiric Touch
@@ -10674,7 +10674,7 @@ D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0xe8 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x46 | 0xe8 | 0x100c3390
 Tooltip | &mdash; | 0x4a | 0x0 | 0x100e9150
 RadialMenuEntry | &mdash; | 0xe8 | 0x0 | 0x100c3450
-TYPE_65 | &mdash; | 0x47 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x47 | 0x0 | 0x100c3dd0
 
 
 ## sp-Virtue
@@ -10695,7 +10695,7 @@ D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0xe9 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0xe9 | 0x0 | 0x100cbab0
 D20Signal | DK_SIG_Killed | 0xe9 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xe9 | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x48 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x48 | 0x0 | 0x100c3dd0
 
 
 ## sp-Vrock Screech
@@ -10742,7 +10742,7 @@ TurnBasedStatusInit | &mdash; | 0xf5 | 0x0 | 0x100cb910
 D20Signal | DK_SIG_Killed | 0xf5 | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Killed | 0xf5 | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x37 | 0x0 | 0x100ed150
-TYPE_65 | &mdash; | 0x82 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x82 | 0x0 | 0x100c3dd0
 
 
 ## sp-Web
@@ -10819,7 +10819,7 @@ D20Signal | DK_SIG_Spell_End | 0xeb | 0x102e0c70 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xeb | 0x0 | 0x100cbab0
 Tooltip | &mdash; | 0x65 | 0x0 | 0x100ed150
 RadialMenuEntry | &mdash; | 0xeb | 0x0 | 0x100cb4f0
-TYPE_65 | &mdash; | 0x91 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x91 | 0x0 | 0x100c3dd0
 
 
 ## sp-Wind Wall
@@ -10861,6 +10861,6 @@ D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0xee | 0x102e1070 | 0x100d75d0
 D20Signal | DK_SIG_Killed | 0xee | 0x0 | 0x100cbab0
-TYPE_65 | &mdash; | 0x59 | 0x0 | 0x100c3dd0
+EffectTooltip | &mdash; | 0x59 | 0x0 | 0x100c3dd0
 
 
