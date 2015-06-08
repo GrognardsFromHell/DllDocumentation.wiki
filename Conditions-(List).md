@@ -88,7 +88,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x10104990
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x10104a20
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x10104a20
 
 
 ## Amulet of Natural Armor
@@ -169,7 +169,7 @@ D20Query | DK_QUE_Armor_Get_Max_DEX_Bonus | 0x0 | 0x0 | 0x100fff90
 D20Query | DK_QUE_Armor_Get_Max_Speed | 0x0 | 0x0 | 0x100fffd0
 GetAC | &mdash; | 0x0 | 0x0 | 0x101001d0
 GetAC | &mdash; | 0x0 | 0x0 | 0x10100720
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x10100130
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x10100130
 SkillLevel | DK_SKILL_Balance | 0x0 | 0x0 | 0x101005b0
 SkillLevel | DK_SKILL_Climb | 0x0 | 0x0 | 0x101005b0
 SkillLevel | DK_SKILL_Escape_Artist | 0x0 | 0x0 | 0x101005b0
@@ -336,7 +336,7 @@ SaveThrowLevel | DK_SAVE_REFLEX | 0x7 | 0x0 | 0x100fe0c0
 SaveThrowLevel | DK_SAVE_WILL | 0x7 | 0x0 | 0x100fe0c0
 GetAC | &mdash; | 0x7 | 0x0 | 0x100feac0
 GetAC | 0x8 | 0x7 | 0x0 | 0x100feb30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100feba0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100feba0
 
 
 ## Barbarian_Fatigued
@@ -472,7 +472,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed290
 SkillLevel | &mdash; | 0x0 | 0x4 | 0x100efcf0
 SkillLevel | &mdash; | 0x1 | 0x4 | 0x100efcf0
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x100efd60
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x100efd60
 TYPE_43 | &mdash; | 0x32 | 0xbd | 0x100efda0
 TYPE_17 | &mdash; | 0x2 | 0x0 | 0x100efca0
 GetAC | &mdash; | 0xbd | 0x0 | 0x100ed2f0
@@ -499,8 +499,8 @@ SaveThrowLevel | &mdash; | 0x1 | 0x0 | 0x10102140
 TYPE_52 | &mdash; | 0x0 | 0x0 | 0x10102190
 GetAC | &mdash; | 0x0 | 0x0 | 0x101021c0
 ToHitBonus2 | &mdash; | 0x1 | 0x0 | 0x10102200
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x10102240
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x10102280
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x10102240
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x10102280
 Tooltip | &mdash; | 0x43 | 0x0 | 0x101022f0
 
 
@@ -513,7 +513,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x10104bf0
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x10104b30
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x10104b30
 
 
 ## Brawl Opponent
@@ -524,7 +524,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100ec1e0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100ec1e0
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100ec170
 D20Signal | DK_SIG_EndTurn | 0x0 | 0x0 | 0x100ec1c0
 D20Signal | DK_SIG_Combat_End | 0x0 | 0x0 | 0x100ed030
@@ -776,7 +776,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x10104700
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x101047c0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x101047c0
 
 
 ## Countersong
@@ -939,8 +939,8 @@ ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 ConditionRemove | &mdash; | 0x0 | 0x0 | 0x100f7790
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10101960
 TYPE_37 | 0x74 | 0x0 | 0x0 | 0x101018f0
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x10101840
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x10101840
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x10101a20
 
 
@@ -952,8 +952,8 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ffe90
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ffe90
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 
 
 ## Damage_Ability_Loss
@@ -1015,7 +1015,7 @@ ConditionAddPre | &mdash; | 0x102ed828 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f8f70
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100f9040
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f90c0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f90c0
 D20Signal | DK_SIG_DealNormalDamage | 0x0 | 0x0 | 0x100f9120
 
 
@@ -1031,7 +1031,7 @@ ConditionAddPre | &mdash; | 0x102ed790 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f8da0
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100f8e70
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f8ed0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f8ed0
 D20Signal | DK_SIG_DealNormalDamage | 0x0 | 0x0 | 0x100f8f40
 
 
@@ -1061,7 +1061,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102edf10 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x1 | 0x0 | 0x100ed110
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100fab50
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100fab50
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed110
 
 
@@ -1115,8 +1115,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102b0fd8 | 0x0 | 0x100ecf30
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x1004b750
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x1004b780
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ed030
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x1004b780
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ed030
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed030
 ConditionAdd | &mdash; | 0x0 | 0x1027345c | 0x100ed360
@@ -1315,8 +1315,8 @@ SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100fda70
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100fd930
 GetAC | &mdash; | 0x0 | 0x0 | 0x100fd9a0
 SkillLevel | DK_SKILL_Appraise | 0x2 | 0x0 | 0x100fda20
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdca0
-TYPE_41 | &mdash; | 0x14 | 0x8b | 0x100efec0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdca0
+GetMoveSpeed | &mdash; | 0x14 | 0x8b | 0x100efec0
 TYPE_42 | &mdash; | 0x0 | 0x0 | 0x100f78d0
 D20Query | DK_QUE_FavoredClass | 0xb | 0x0 | 0x100fdd00
 
@@ -1373,7 +1373,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x101015d0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x101015d0
 
 
 ## Elemental Resistance per round
@@ -1387,7 +1387,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x0 | 0x10101c90
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 BeginRound | &mdash; | 0x0 | 0x0 | 0x10101c90
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x10101cc0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x10101cc0
 
 
 ## Elf
@@ -1408,7 +1408,7 @@ SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100fdaf0
 SkillLevel | DK_SKILL_Listen | 0x2 | 0x0 | 0x100fd9f0
 SkillLevel | DK_SKILL_Search | 0x2 | 0x0 | 0x100fd9f0
 SkillLevel | DK_SKILL_Spot | 0x2 | 0x0 | 0x100fd9f0
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdcd0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdcd0
 D20Query | DK_QUE_FavoredClass | 0x11 | 0x0 | 0x100fdd00
 
 
@@ -1440,7 +1440,7 @@ D20Query | DK_QUE_Critter_Is_Encumbered_Heavy | 0x0 | 0x141 | 0x100eca30
 D20Signal | DK_SIG_Inventory_Update | 0x0 | 0x0 | 0x100ecb20
 D20Signal | DK_SIG_Update_Encumbrance | 0x0 | 0x0 | 0x100ecb20
 MaxDexAcBonus | &mdash; | 0x3 | 0x141 | 0x100eba40
-TYPE_41 | &mdash; | 0x0 | 0x141 | 0x100ebaa0
+GetMoveSpeed | &mdash; | 0x0 | 0x141 | 0x100ebaa0
 Tooltip | &mdash; | 0xad | 0x0 | 0x100ed150
 SkillLevel | DK_SKILL_Balance | 0x6 | 0x141 | 0x100eba70
 SkillLevel | DK_SKILL_Climb | 0x6 | 0x141 | 0x100eba70
@@ -1465,7 +1465,7 @@ D20Query | DK_QUE_Critter_Is_Encumbered_Medium | 0x0 | 0x140 | 0x100eca30
 D20Signal | DK_SIG_Inventory_Update | 0x0 | 0x0 | 0x100ecb20
 D20Signal | DK_SIG_Update_Encumbrance | 0x0 | 0x0 | 0x100ecb20
 MaxDexAcBonus | &mdash; | 0x3 | 0x140 | 0x100eba40
-TYPE_41 | &mdash; | 0x0 | 0x140 | 0x100ebaa0
+GetMoveSpeed | &mdash; | 0x0 | 0x140 | 0x100ebaa0
 Tooltip | &mdash; | 0xac | 0x0 | 0x100ed150
 SkillLevel | DK_SKILL_Balance | 0x3 | 0x140 | 0x100eba70
 SkillLevel | DK_SKILL_Climb | 0x3 | 0x140 | 0x100eba70
@@ -1490,7 +1490,7 @@ D20Query | DK_QUE_Critter_Is_Encumbered_Overburdened | 0x0 | 0x144 | 0x100eca30
 D20Signal | DK_SIG_Inventory_Update | 0x0 | 0x0 | 0x100ecb20
 D20Signal | DK_SIG_Update_Encumbrance | 0x0 | 0x0 | 0x100ecb20
 MaxDexAcBonus | &mdash; | 0x3 | 0x144 | 0x100eba40
-TYPE_41 | &mdash; | 0x0 | 0x144 | 0x100ebaa0
+GetMoveSpeed | &mdash; | 0x0 | 0x144 | 0x100ebaa0
 Tooltip | &mdash; | 0xba | 0x0 | 0x100ed150
 SkillLevel | DK_SKILL_Balance | 0x6 | 0x144 | 0x100eba70
 SkillLevel | DK_SKILL_Climb | 0x6 | 0x144 | 0x100eba70
@@ -1643,7 +1643,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102edd70 | 0x0 | 0x100ecf30
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fa510
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fa510
 
 
 ## Favored_Enemy
@@ -1657,7 +1657,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fa660
 ConditionAddPre | &mdash; | 0x102ede00 | 0x0 | 0x100ecf30
 SkillLevel | &mdash; | 0x0 | 0x0 | 0x100fa690
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100fa780
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100fa780
 
 
 ## Feat Expertise
@@ -1795,10 +1795,10 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x10104190
-TYPE_18 | &mdash; | 0x28 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x10104190
+DealingDamage | &mdash; | 0x28 | 0x0 | 0x100edfb0
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x10104290
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x10104330
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x10104330
 BeginRound | &mdash; | 0x1 | 0x0 | 0x100ed110
 
 
@@ -1830,10 +1830,10 @@ ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ee280
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ee590
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ee6a0
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ee610
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ee760
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ee760
 TYPE_23 | &mdash; | 0x0 | 0x0 | 0x100eeb10
-TYPE_24 | &mdash; | 0x0 | 0x0 | 0x100eeb60
-TYPE_27 | &mdash; | 0x0 | 0x0 | 0x100eebb0
+CriticalHit | &mdash; | 0x0 | 0x0 | 0x100eeb60
+InitiativeMod | &mdash; | 0x0 | 0x0 | 0x100eebb0
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100eebf0
 SkillLevel | &mdash; | 0x0 | 0x0 | 0x100eed20
 SkillLevel | DK_SKILL_Sleight_of_Hand | 0x0 | 0x0 | 0x100eeee0
@@ -1883,7 +1883,7 @@ GetAC | &mdash; | 0x0 | 0x0 | 0x100fd9a0
 SkillLevel | DK_SKILL_Hide | 0x0 | 0x0 | 0x100fd8d0
 SkillLevel | DK_SKILL_Listen | 0x2 | 0x0 | 0x100fd9f0
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100fdba0
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdca0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdca0
 D20Query | DK_QUE_FavoredClass | 0x8 | 0x0 | 0x100fdd00
 
 
@@ -1929,8 +1929,8 @@ D20Query | DK_QUE_Helpless | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_CannotCast | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_Critter_Is_Grappling | 0x0 | 0x0 | 0x100c7180
-TYPE_40 | &mdash; | 0x0 | 0xe8 | 0x100cb890
-TYPE_41 | &mdash; | 0x0 | 0xe8 | 0x100cb890
+GetMoveSpeedBase | &mdash; | 0x0 | 0xe8 | 0x100cb890
+GetMoveSpeed | &mdash; | 0x0 | 0xe8 | 0x100cb890
 D20Signal | DK_SIG_BreakFree | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x58 | 0x0 | 0x100ed150
@@ -2017,7 +2017,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ea880
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ea8e0
 SaveThrowLevel | DK_SAVE_FORTITUDE | 0x0 | 0x0 | 0x100ea920
 Tooltip | &mdash; | 0x52 | 0x0 | 0x100ea6e0
-TakingDamage | &mdash; | 0xc | 0x0 | 0x100ea960
+TakingDamage2 | &mdash; | 0xc | 0x0 | 0x100ea960
 ConditionRemove | &mdash; | 0x2 | 0x0 | 0x100ed3a0
 ConditionRemove2 | &mdash; | 0x2 | 0x1028c74c | 0x100ed360
 D20Query | DK_QUE_Has_Temporary_Hit_Points | 0x0 | 0x0 | 0x100c7180
@@ -2040,7 +2040,7 @@ SkillLevel | DK_SKILL_Search | 0x1 | 0x0 | 0x100fd9f0
 SkillLevel | DK_SKILL_Spot | 0x1 | 0x0 | 0x100fd9f0
 SkillLevel | DK_SKILL_Diplomacy | 0x2 | 0x0 | 0x100fd9f0
 SkillLevel | DK_SKILL_Gather_Information | 0x2 | 0x0 | 0x100fd9f0
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdcd0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdcd0
 D20Query | DK_QUE_FavoredClass | 0x0 | 0x0 | 0x100fdd40
 
 
@@ -2062,7 +2062,7 @@ SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100fdc00
 SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100fdc30
 SkillLevel | DK_SKILL_Move_Silently | 0x2 | 0x0 | 0x100fd9f0
 SkillLevel | DK_SKILL_Listen | 0x2 | 0x0 | 0x100fd9f0
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdca0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdca0
 D20Query | DK_QUE_FavoredClass | 0xf | 0x0 | 0x100fdd00
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100fdc70
 
@@ -2082,7 +2082,7 @@ AbilityScoreLevel | DK_STAT_CHARISMA | 0xfffffffe | 0x0 | 0x100fd850
 StatBaseGet | DK_STAT_STRENGTH | 0x2 | 0x0 | 0x100fd850
 StatBaseGet | DK_STAT_INTELLIGENCE | 0xfffffffe | 0x0 | 0x100fd850
 StatBaseGet | DK_STAT_CHARISMA | 0xfffffffe | 0x0 | 0x100fd850
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdcd0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdcd0
 D20Query | DK_QUE_FavoredClass | 0x7 | 0x0 | 0x100fdd00
 
 
@@ -2146,7 +2146,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 TYPE_55 | &mdash; | 0x102902a4 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
-TYPE_18 | &mdash; | 0x1 | 0x0 | 0x101045b0
+DealingDamage | &mdash; | 0x1 | 0x0 | 0x101045b0
 
 
 ## Human
@@ -2158,7 +2158,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ef310 | 0x0 | 0x100ecf30
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100fdcd0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100fdcd0
 D20Query | DK_QUE_FavoredClass | 0x0 | 0x0 | 0x100fdd40
 
 
@@ -2208,7 +2208,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ecd70 | 0x0 | 0x100ecf30
-TYPE_27 | &mdash; | 0x0 | 0x0 | 0x100f83d0
+InitiativeMod | &mdash; | 0x0 | 0x0 | 0x100f83d0
 
 
 ## Improved_Trip
@@ -2279,7 +2279,7 @@ ConditionAddPre | &mdash; | 0x102e6260 | 0x0 | 0x100ea510
 BeginRound | &mdash; | 0x0 | 0x1 | 0x100ea560
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ea5c0
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ea5f0
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ea630
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ea630
 SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x100ea670
 Tooltip | &mdash; | 0x50 | 0x0 | 0x100ea6e0
 EffectTooltip | &mdash; | 0x4 | 0x0 | 0x100edf10
@@ -2381,7 +2381,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102edec8 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100faac0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100faac0
 
 
 ## Killed By Death Effect
@@ -2535,7 +2535,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb620 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f67d0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f67d0
 
 
 ## Monster Bonus Damage
@@ -2547,7 +2547,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb6c0 | 0x0 | 0x100ecf30
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f6960
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f6960
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
 
@@ -2561,7 +2561,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb960 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f70a0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f70a0
 
 
 ## Monster Confusion Immunity
@@ -2585,8 +2585,8 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x1 | 0x0 | 0x100f7800
-TYPE_18 | &mdash; | 0x1 | 0x0 | 0x100f7840
+TakingDamage2 | &mdash; | 0x1 | 0x0 | 0x100f7800
+DealingDamage | &mdash; | 0x1 | 0x0 | 0x100f7840
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2598,7 +2598,7 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x100 | 0x0 | 0x100f7800
+TakingDamage2 | &mdash; | 0x100 | 0x0 | 0x100f7800
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2610,8 +2610,8 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x1000 | 0x0 | 0x100f7800
-TYPE_18 | &mdash; | 0x1000 | 0x0 | 0x100f7840
+TakingDamage2 | &mdash; | 0x1000 | 0x0 | 0x100f7800
+DealingDamage | &mdash; | 0x1000 | 0x0 | 0x100f7840
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2623,8 +2623,8 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x1008 | 0x0 | 0x100f7800
-TYPE_18 | &mdash; | 0x1008 | 0x0 | 0x100f7840
+TakingDamage2 | &mdash; | 0x1008 | 0x0 | 0x100f7800
+DealingDamage | &mdash; | 0x1008 | 0x0 | 0x100f7840
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2636,8 +2636,8 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x8 | 0x0 | 0x100f7800
-TYPE_18 | &mdash; | 0x8 | 0x0 | 0x100f7840
+TakingDamage2 | &mdash; | 0x8 | 0x0 | 0x100f7800
+DealingDamage | &mdash; | 0x8 | 0x0 | 0x100f7840
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2649,8 +2649,8 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x4 | 0x0 | 0x100f7800
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100f7840
+TakingDamage2 | &mdash; | 0x4 | 0x0 | 0x100f7800
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100f7840
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2662,8 +2662,8 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x2 | 0x0 | 0x100f7800
-TYPE_18 | &mdash; | 0x2 | 0x0 | 0x100f7840
+TakingDamage2 | &mdash; | 0x2 | 0x0 | 0x100f7800
+DealingDamage | &mdash; | 0x2 | 0x0 | 0x100f7840
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2675,7 +2675,7 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x400 | 0x0 | 0x100f7800
+TakingDamage2 | &mdash; | 0x400 | 0x0 | 0x100f7800
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2688,7 +2688,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb668 | 0x0 | 0x100ecf30
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f6930
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f6930
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
 
@@ -2701,7 +2701,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eba88 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f7220
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7220
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100f72b0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 
@@ -2715,7 +2715,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eba88 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f7260
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7260
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100f72b0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
@@ -2742,7 +2742,7 @@ Arguments: 6
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb7f0 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f6a70
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f6a70
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100f6c80
 D20Signal | DK_SIG_Pack | 0x2 | 0x0 | 0x100ef9d0
 D20Signal | DK_SIG_Unpack | 0x2 | 0x0 | 0x100efb20
@@ -2759,7 +2759,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f7910
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7910
 
 
 ## Monster Incorporeal
@@ -2770,7 +2770,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f7a20
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7a20
 
 
 ## Monster Juggernaut
@@ -2792,10 +2792,10 @@ ConditionAddPre | &mdash; | 0x102e6ee0 | 0x0 | 0x100ecf30
 ConditionAddPre | &mdash; | 0x102e6f78 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Death_Touch | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Is_Immune_Critical_Hits | 0x0 | 0x0 | 0x100c7180
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100edee0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100edee0
 ConditionAddPre | &mdash; | 0x102e5f28 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Energy_Drain | 0x0 | 0x0 | 0x100c7180
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f7670
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7670
 D20Query | DK_QUE_Critter_Has_No_Con_Score | 0x0 | 0x0 | 0x100c7180
 
 
@@ -2807,7 +2807,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f77b0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f77b0
 
 
 ## Monster Melee Disease
@@ -2819,7 +2819,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb8b0 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x102e6ee0 | 0x0 | 0x100f7030
+DealingDamage2 | &mdash; | 0x102e6ee0 | 0x0 | 0x100f7030
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efe50
 
 
@@ -2832,7 +2832,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb9a8 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f7110
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7110
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
 
@@ -2846,7 +2846,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eba18 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f71d0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f71d0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
 
@@ -2860,7 +2860,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb908 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x102e5c28 | 0x0 | 0x100f7030
+DealingDamage2 | &mdash; | 0x102e5c28 | 0x0 | 0x100f7030
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efe50
 
 
@@ -2872,7 +2872,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f7a40
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f7a40
 D20Query | DK_QUE_Play_Critical_Hit_Anim | 0x0 | 0x0 | 0x100f7a70
 
 
@@ -2906,7 +2906,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebcf8 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f7490
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f7490
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7180
 
 
@@ -2949,7 +2949,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebb78 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f72e0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f72e0
 BeginRound | &mdash; | 0x1 | 0x0 | 0x100f7350
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
@@ -2964,7 +2964,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebb78 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f72e0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f72e0
 BeginRound | &mdash; | 0x2 | 0x0 | 0x100f7350
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
@@ -2979,7 +2979,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebb78 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f72e0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f72e0
 BeginRound | &mdash; | 0x5 | 0x0 | 0x100f7350
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x0 | 0x0 | 0x100efdf0
 D20Query | DK_SIG_Verify_Obj_Conditions | 0x1 | 0x0 | 0x100efdf0
@@ -2994,7 +2994,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebcf8 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100f73e0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f73e0
 D20Query | DK_QUE_AI_Fireball_OK | 0x0 | 0x0 | 0x100c7180
 
 
@@ -3007,7 +3007,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ebff8 | 0x0 | 0x100ecf30
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f76c0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f76c0
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100f7790
 
 
@@ -3020,7 +3020,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ec668 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100edee0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100edee0
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100f7b30
 
 
@@ -3085,7 +3085,7 @@ Arguments: 6
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102eb730 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100f69a0
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100f69a0
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100f6ab0
 D20Signal | DK_SIG_Pack | 0x2 | 0x0 | 0x100ef9d0
 D20Signal | DK_SIG_Unpack | 0x2 | 0x0 | 0x100efb20
@@ -3103,7 +3103,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ec620 | 0x0 | 0x100ecf30
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100edee0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100edee0
 
 
 ## Monster Subtype Fire
@@ -3114,7 +3114,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TakingDamage | &mdash; | 0xa | 0x8 | 0x100fde00
+TakingDamage2 | &mdash; | 0xa | 0x8 | 0x100fde00
 
 
 ## Monster Superior Two Weapon Fighting
@@ -3146,7 +3146,7 @@ ConditionAddPre | &mdash; | 0x102e6820 | 0x0 | 0x100ecf30
 ConditionAddPre | &mdash; | 0x102e6ee0 | 0x0 | 0x100ecf30
 ConditionAddPre | &mdash; | 0x102e6f78 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Critical_Hits | 0x0 | 0x0 | 0x100c7180
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100edee0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100edee0
 ConditionAddPre | &mdash; | 0x102e5f28 | 0x0 | 0x100ecf30
 D20Query | DK_QUE_Critter_Is_Immune_Energy_Drain | 0x0 | 0x0 | 0x100c7180
 D20Signal | DK_SIG_HP_Changed | 0x0 | 0x0 | 0x100fddb0
@@ -3385,7 +3385,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ecf88 | 0x0 | 0x100ecf30
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100fad20
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100fad90
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100fad90
 
 
 ## Poisoned
@@ -3419,7 +3419,7 @@ ConditionAddPre | &mdash; | 0x102ecfe0 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f8410
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100f84c0
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f8540
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f8540
 D20Signal | DK_SIG_SetPowerAttack | 0x0 | 0x0 | 0x100f8660
 
 
@@ -3489,7 +3489,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102b1350 | 0x0 | 0x100ecf30
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ed030
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ed030
 SaveThrowLevel | &mdash; | 0x0 | 0x0 | 0x1004bb40
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed030
@@ -3646,8 +3646,8 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_24 | &mdash; | 0x0 | 0x0 | 0x10104fa0
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+CriticalHit | &mdash; | 0x0 | 0x0 | 0x10104fa0
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 
 
 ## Rogue
@@ -3873,7 +3873,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102e6c70 | 0x0 | 0x100ecf30
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100eaf10
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100eaf10
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100eafd0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed030
@@ -3890,7 +3890,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ed278 | 0x0 | 0x100ecf60
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f9a10
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f9a10
 
 
 ## Sorcerer
@@ -3977,8 +3977,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x0 | 0x100ed130
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10101660
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x10101760
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x10101760
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 
 
 ## Stealthy
@@ -4072,7 +4072,7 @@ Arguments: 1
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102e4e90 | 0x0 | 0x100ecf30
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x100e8420
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x100e8420
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x13b7 | 0x0 | 0x100ed150
@@ -4137,10 +4137,10 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ffdf0
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ffe90
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ffe90
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 D20Query | DK_QUE_Masterwork | 0x0 | 0x0 | 0x10102760
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x10102800
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x10102800
 
 
 ## Temp Negative Level
@@ -4191,7 +4191,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 D20Query | DK_QUE_Has_Temporary_Hit_Points | 0x0 | 0x0 | 0x100c7180
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x10262530
 BeginRound | &mdash; | 0xc | 0x1 | 0x100ec9b0
-TakingDamage | &mdash; | 0xc | 0x0 | 0x100e8fd0
+TakingDamage2 | &mdash; | 0xc | 0x0 | 0x100e8fd0
 D20Signal | DK_SIG_Spell_End | 0xc | 0x102d03b8 | 0x100e9680
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 Tooltip | &mdash; | 0x4a | 0x0 | 0x100e9150
@@ -4440,7 +4440,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 TYPE_55 | &mdash; | 0x102902a4 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
-TYPE_18 | &mdash; | 0x1 | 0x0 | 0x10104660
+DealingDamage | &mdash; | 0x1 | 0x0 | 0x10104660
 
 
 ## Useable Item X Times Per Day
@@ -4500,12 +4500,12 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x101024a0
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x101024a0
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x101023f0
 TYPE_55 | &mdash; | 0x10290714 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
-TYPE_20 | &mdash; | 0x10290704 | 0x0 | 0x10101450
+DealingDamage2 | &mdash; | 0x10290704 | 0x0 | 0x10101450
 TYPE_67 | &mdash; | 0x3 | 0x0 | 0x100edf40
 
 
@@ -4517,10 +4517,10 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ffc30
-TYPE_18 | &mdash; | 0x24 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ffc30
+DealingDamage | &mdash; | 0x24 | 0x0 | 0x100edfb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
-TYPE_20 | &mdash; | 0x1029060c | 0x0 | 0x10101450
+DealingDamage2 | &mdash; | 0x1029060c | 0x0 | 0x10101450
 ConditionAddFromD20StatusInit | &mdash; | 0x111 | 0x1 | 0x100ef540
 SkillLevel | &mdash; | 0x111 | 0x1 | 0x100ef640
 ToHitBonus2 | &mdash; | 0x111 | 0x1 | 0x100ef780
@@ -4540,8 +4540,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x0 | 0x10262530
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x10101a40
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x10101ad0
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x10101ad0
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 GetAC | &mdash; | 0x0 | 0x0 | 0x10101b60
 D20Query | DK_QUE_Masterwork | 0x0 | 0x0 | 0x10102760
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10101be0
@@ -4557,7 +4557,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_20 | &mdash; | 0x0 | 0x0 | 0x10102550
+DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x10102550
 
 
 ## Weapon Enhancement Bonus
@@ -4569,8 +4569,8 @@ Arguments: 5
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ToHitBonus2 | &mdash; | 0x0 | 0x0 | 0x100ffdf0
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ffe90
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ffe90
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 D20Query | DK_QUE_Item_Has_Enhancement_Bonus | 0x0 | 0x0 | 0x100ff6f0
 D20Query | DK_QUE_Masterwork | 0x0 | 0x0 | 0x10102760
 TYPE_67 | &mdash; | 0x1 | 0x0 | 0x100edf40
@@ -4585,8 +4585,8 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0xa | 0x0 | 0x100ff7f0
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0xa | 0x0 | 0x100ff7f0
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10102650
 TYPE_37 | 0x7a | 0x0 | 0x0 | 0x101027c0
@@ -4601,8 +4601,8 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0xa | 0x0 | 0x100ff730
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0xa | 0x0 | 0x100ff730
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 TYPE_55 | &mdash; | 0x10290784 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
 TYPE_67 | &mdash; | 0x6 | 0x0 | 0x100edf40
@@ -4616,11 +4616,11 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0xa | 0x0 | 0x100ff7f0
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0xa | 0x0 | 0x100ff7f0
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 TYPE_55 | &mdash; | 0x10290784 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
-TYPE_20 | &mdash; | 0x102906dc | 0x0 | 0x101014c0
+DealingDamage2 | &mdash; | 0x102906dc | 0x0 | 0x101014c0
 TYPE_67 | &mdash; | 0x6 | 0x0 | 0x100edf40
 
 
@@ -4632,8 +4632,8 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x8 | 0x0 | 0x100ff730
-TYPE_18 | &mdash; | 0x1004 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x8 | 0x0 | 0x100ff730
+DealingDamage | &mdash; | 0x1004 | 0x0 | 0x100edfb0
 TYPE_55 | &mdash; | 0x10290764 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
 TYPE_67 | &mdash; | 0x5 | 0x0 | 0x100edf40
@@ -4647,10 +4647,10 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ffa50
-TYPE_18 | &mdash; | 0xc | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ffa50
+DealingDamage | &mdash; | 0xc | 0x0 | 0x100edfb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
-TYPE_20 | &mdash; | 0x10290674 | 0x0 | 0x10101450
+DealingDamage2 | &mdash; | 0x10290674 | 0x0 | 0x10101450
 ConditionAddFromD20StatusInit | &mdash; | 0x111 | 0x8 | 0x100ef540
 SkillLevel | &mdash; | 0x111 | 0x8 | 0x100ef640
 ToHitBonus2 | &mdash; | 0x111 | 0x8 | 0x100ef780
@@ -4668,11 +4668,11 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x8 | 0x0 | 0x100ff7f0
-TYPE_18 | &mdash; | 0x1000 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x8 | 0x0 | 0x100ff7f0
+DealingDamage | &mdash; | 0x1000 | 0x0 | 0x100edfb0
 TYPE_55 | &mdash; | 0x10290764 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
-TYPE_20 | &mdash; | 0x102906b8 | 0x0 | 0x101014c0
+DealingDamage2 | &mdash; | 0x102906b8 | 0x0 | 0x101014c0
 TYPE_67 | &mdash; | 0x5 | 0x0 | 0x100edf40
 
 
@@ -4698,10 +4698,10 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ffb40
-TYPE_18 | &mdash; | 0x44 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ffb40
+DealingDamage | &mdash; | 0x44 | 0x0 | 0x100edfb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
-TYPE_20 | &mdash; | 0x10290630 | 0x0 | 0x10101450
+DealingDamage2 | &mdash; | 0x10290630 | 0x0 | 0x10101450
 ConditionAddFromD20StatusInit | &mdash; | 0x111 | 0x2 | 0x100ef540
 SkillLevel | &mdash; | 0x111 | 0x2 | 0x100ef640
 ToHitBonus2 | &mdash; | 0x111 | 0x2 | 0x100ef780
@@ -4742,7 +4742,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x9 | 0x0 | 0x100ff730
+DealingDamage | &mdash; | 0x9 | 0x0 | 0x100ff730
 TYPE_55 | &mdash; | 0x10290744 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
 TYPE_67 | &mdash; | 0x9 | 0x0 | 0x100edf40
@@ -4756,11 +4756,11 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x9 | 0x0 | 0x100ff7f0
-TYPE_18 | &mdash; | 0x4 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x9 | 0x0 | 0x100ff7f0
+DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 TYPE_55 | &mdash; | 0x10290744 | 0x0 | 0x10101310
 TYPE_56 | &mdash; | 0x1 | 0x0 | 0x101013d0
-TYPE_20 | &mdash; | 0x10290690 | 0x0 | 0x101014c0
+DealingDamage2 | &mdash; | 0x10290690 | 0x0 | 0x101014c0
 TYPE_67 | &mdash; | 0x9 | 0x0 | 0x100edf40
 
 
@@ -4772,7 +4772,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x6 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x6 | 0x0 | 0x100edfb0
 
 
 ## Weapon Unholy
@@ -4783,10 +4783,10 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100ff960
-TYPE_18 | &mdash; | 0x14 | 0x0 | 0x100edfb0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100ff960
+DealingDamage | &mdash; | 0x14 | 0x0 | 0x100edfb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
-TYPE_20 | &mdash; | 0x10290650 | 0x0 | 0x10101450
+DealingDamage2 | &mdash; | 0x10290650 | 0x0 | 0x10101450
 ConditionAddFromD20StatusInit | &mdash; | 0x111 | 0x4 | 0x100ef540
 SkillLevel | &mdash; | 0x111 | 0x4 | 0x100ef640
 ToHitBonus2 | &mdash; | 0x111 | 0x4 | 0x100ef780
@@ -4829,7 +4829,7 @@ Arguments: 2
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ed520 | 0x0 | 0x100ecf60
-TYPE_18 | &mdash; | 0x0 | 0x0 | 0x100f82a0
+DealingDamage | &mdash; | 0x0 | 0x0 | 0x100f82a0
 
 
 ## Whirlwind_Attack
@@ -4984,7 +4984,7 @@ AbilityScoreLevel | &mdash; | 0x0 | 0x8 | 0x100c60e0
 AbilityScoreLevel | &mdash; | 0x2 | 0x4 | 0x100c60e0
 AbilityScoreLevel | &mdash; | 0x1 | 0x2 | 0x100c60e0
 SaveThrowLevel | &mdash; | 0x4 | 0x112 | 0x100c5490
-TYPE_19 | &mdash; | 0xa | 0x4 | 0x100c6020
+TakingDamage | &mdash; | 0xa | 0x4 | 0x100c6020
 TYPE_60 | &mdash; | 0x0 | 0x112 | 0x100c5ee0
 TYPE_71 | &mdash; | 0x0 | 0x112 | 0x100c6140
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -5192,7 +5192,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc2e0
 BeginRound | &mdash; | 0xbd | 0x0 | 0x100dc100
 SkillLevel | &mdash; | 0x0 | 0x4 | 0x100efcf0
 SkillLevel | &mdash; | 0x1 | 0x4 | 0x100efcf0
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x100efd60
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x100efd60
 TYPE_43 | &mdash; | 0x32 | 0xbd | 0x100efda0
 TYPE_17 | &mdash; | 0x2 | 0x0 | 0x100efca0
 GetAC | &mdash; | 0xbd | 0x0 | 0x100ed2f0
@@ -5221,7 +5221,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x10262530
 BeginRound | &mdash; | 0xf | 0x0 | 0x100dc100
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x100c6280
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x100c6280
 TYPE_34 | &mdash; | 0x0 | 0xfe | 0x100c62d0
 TYPE_43 | &mdash; | 0x14 | 0x0 | 0x100c62a0
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
@@ -5462,7 +5462,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc500
 BeginRound | &mdash; | 0x18 | 0x0 | 0x100dc100
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100c6690
 ToHitBonus2 | &mdash; | 0x2 | 0x11a | 0x100c40a0
-TYPE_18 | &mdash; | 0x2 | 0x11a | 0x100c40f0
+DealingDamage | &mdash; | 0x2 | 0x11a | 0x100c40f0
 SaveThrowLevel | &mdash; | 0x2 | 0x11a | 0x100c4140
 GetAC | &mdash; | 0x2 | 0x11a | 0x100c4190
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -5568,7 +5568,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x1c | 0x0 | 0x100dc100
 BeginRound | &mdash; | 0x1c | 0x0 | 0x100c6790
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c66d0
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c66d0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x1c | 0x0 | 0x100d7620
@@ -5683,7 +5683,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x21 | 0x0 | 0x100dc100
 SkillLevel | &mdash; | 0x0 | 0x4 | 0x100efcf0
 SkillLevel | &mdash; | 0x1 | 0x4 | 0x100efcf0
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x100efd60
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x100efd60
 TYPE_43 | &mdash; | 0x32 | 0xbd | 0x100efda0
 TYPE_17 | &mdash; | 0x2 | 0x0 | 0x100efca0
 GetAC | &mdash; | 0xbd | 0x0 | 0x100ed2f0
@@ -5782,7 +5782,7 @@ ConditionAddPre | &mdash; | 0x102d02c0 | 0x0 | 0x100ecfa0
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Concentrating | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d02c0 | 0x0 | 0x100c43d0
-TakingDamage | &mdash; | 0x2 | 0x0 | 0x100d31f0
+TakingDamage2 | &mdash; | 0x2 | 0x0 | 0x100d31f0
 D20Signal | DK_SIG_Sequence | 0x2 | 0x0 | 0x100d3100
 D20Signal | DK_SIG_Action_Recipient | 0x2 | 0x0 | 0x100d32b0
 D20Signal | DK_SIG_Remove_Concentration | 0x2 | 0x0 | 0x100cbab0
@@ -5870,7 +5870,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d3838 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ToHitBonus2 | &mdash; | 0x1 | 0xec | 0x100c6f10
-TYPE_18 | &mdash; | 0x1 | 0xec | 0x100c6f40
+DealingDamage | &mdash; | 0x1 | 0xec | 0x100c6f40
 SaveThrowLevel | &mdash; | 0x1 | 0xec | 0x100c6ee0
 TYPE_54 | &mdash; | 0x28 | 0x0 | 0x100d3850
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -5959,7 +5959,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_Is_BreakFree_Possible | 0x0 | 0x0 | 0x100c7180
 ToHitBonus2 | &mdash; | 0x2 | 0xe4 | 0x100c6200
 AbilityScoreLevel | &mdash; | 0x1 | 0xe4 | 0x100c7890
-TYPE_41 | &mdash; | 0x0 | 0xe4 | 0x100c7080
+GetMoveSpeed | &mdash; | 0x0 | 0xe4 | 0x100c7080
 TYPE_54 | &mdash; | 0x2e | 0x0 | 0x100d3de0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -5984,7 +5984,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d3cd0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x2d | 0x0 | 0x100d3a20
-TYPE_41 | &mdash; | 0x0 | 0xe4 | 0x100c7040
+GetMoveSpeed | &mdash; | 0x0 | 0xe4 | 0x100c7040
 TYPE_54 | &mdash; | 0x2d | 0x0 | 0x100d3de0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -6071,7 +6071,7 @@ D20Query | DK_QUE_SpellInterrupted | 0x0 | 0x0 | 0x100c5d90
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cce30
-TYPE_27 | &mdash; | 0x4 | 0xbe | 0x100c5b00
+InitiativeMod | &mdash; | 0x4 | 0xbe | 0x100c5b00
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -6199,7 +6199,7 @@ D20Query | DK_QUE_Critter_Has_Condition | 0x102d4998 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x1 | 0x2 | 0x100c71f0
 ToHitBonus2 | &mdash; | 0x1 | 0xeb | 0x100c7330
-TYPE_18 | &mdash; | 0x1 | 0xeb | 0x100c7360
+DealingDamage | &mdash; | 0x1 | 0xeb | 0x100c7360
 SaveThrowLevel | &mdash; | 0x1 | 0xeb | 0x100c7300
 TYPE_54 | &mdash; | 0x37 | 0x0 | 0x100d4050
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -6692,7 +6692,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd0e0
 BeginRound | &mdash; | 0x4b | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x0 | 0xaa | 0x100c4a90
-TYPE_18 | &mdash; | 0x0 | 0xaa | 0x100c4af0
+DealingDamage | &mdash; | 0x0 | 0xaa | 0x100c4af0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x4b | 0x0 | 0x100d7620
@@ -6782,7 +6782,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd370
 BeginRound | &mdash; | 0x4f | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x2 | 0xa9 | 0x100c4b30
-TYPE_18 | &mdash; | 0x2 | 0xa9 | 0x100c4d00
+DealingDamage | &mdash; | 0x2 | 0xa9 | 0x100c4d00
 SkillLevel | &mdash; | 0x2 | 0xa9 | 0x100c4e50
 TYPE_42 | &mdash; | 0x2 | 0xa9 | 0x100c5020
 SaveThrowLevel | &mdash; | 0x2 | 0xa9 | 0x100c4140
@@ -6848,7 +6848,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x51 | 0x0 | 0x100cd390
 BeginRound | &mdash; | 0x51 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x2 | 0x103 | 0x100c4b30
-TYPE_18 | &mdash; | 0x2 | 0x103 | 0x100c4d00
+DealingDamage | &mdash; | 0x2 | 0x103 | 0x100c4d00
 SkillLevel | &mdash; | 0x2 | 0x103 | 0x100c4e50
 TYPE_42 | &mdash; | 0x2 | 0x103 | 0x100c5020
 SaveThrowLevel | &mdash; | 0x2 | 0x103 | 0x100c5380
@@ -6953,7 +6953,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x55 | 0x0 | 0x100cd390
 BeginRound | &mdash; | 0x55 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x2 | 0x104 | 0x100c4b30
-TYPE_18 | &mdash; | 0x2 | 0x104 | 0x100c4d00
+DealingDamage | &mdash; | 0x2 | 0x104 | 0x100c4d00
 SkillLevel | &mdash; | 0x2 | 0x104 | 0x100c4e50
 TYPE_42 | &mdash; | 0x2 | 0x104 | 0x100c5020
 SaveThrowLevel | &mdash; | 0x2 | 0x104 | 0x100c5380
@@ -7030,7 +7030,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd4b0
 BeginRound | &mdash; | 0x58 | 0x0 | 0x100dc100
 BeginRound | &mdash; | 0x58 | 0x0 | 0x100c7510
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c7530
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c7530
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x58 | 0x0 | 0x100d7620
@@ -7104,7 +7104,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d7a70 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x5c | 0x0 | 0x100d4440
-TYPE_41 | &mdash; | 0x0 | 0xe4 | 0x100c7040
+GetMoveSpeed | &mdash; | 0x0 | 0xe4 | 0x100c7040
 TYPE_54 | &mdash; | 0x5c | 0x0 | 0x100d45e0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -7131,7 +7131,7 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_Is_BreakFree_Possible | 0x0 | 0x0 | 0x100c7180
 ToHitBonus2 | &mdash; | 0x2 | 0xe4 | 0x100c6200
 AbilityScoreLevel | &mdash; | 0x1 | 0xe4 | 0x100c7890
-TYPE_40 | &mdash; | 0x0 | 0xe4 | 0x100c78d0
+GetMoveSpeedBase | &mdash; | 0x0 | 0xe4 | 0x100c78d0
 TYPE_54 | &mdash; | 0x5b | 0x0 | 0x100d45e0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -7178,7 +7178,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 BeginRound | &mdash; | 0x5e | 0x0 | 0x100dc100
-TYPE_41 | &mdash; | 0x1e | 0x11b | 0x100c8b00
+GetMoveSpeed | &mdash; | 0x1e | 0x11b | 0x100c8b00
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -7318,8 +7318,8 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 BeginRound | &mdash; | 0x64 | 0x0 | 0x100dc100
 TYPE_49 | &mdash; | 0x0 | 0x0 | 0x100c7b70
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c7bd0
-TakingDamage | &mdash; | 0x64 | 0x0 | 0x100c7c40
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c7bd0
+TakingDamage2 | &mdash; | 0x64 | 0x0 | 0x100c7c40
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -7516,8 +7516,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e16e0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_40 | &mdash; | 0x0 | 0xe8 | 0x100cb890
-TYPE_41 | &mdash; | 0x0 | 0xe8 | 0x100cb890
+GetMoveSpeedBase | &mdash; | 0x0 | 0xe8 | 0x100cb890
+GetMoveSpeed | &mdash; | 0x0 | 0xe8 | 0x100cb890
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_HP_Changed | 0xf3 | 0x0 | 0x100de090
@@ -7546,9 +7546,9 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd8f0
 BeginRound | &mdash; | 0x6a | 0x0 | 0x100dc100
-TYPE_19 | &mdash; | 0xa | 0x4 | 0x100c7fb0
+TakingDamage | &mdash; | 0xa | 0x4 | 0x100c7fb0
 GetAC | &mdash; | 0x0 | 0x0 | 0x100c7ec0
-TYPE_40 | &mdash; | 0xa | 0xe5 | 0x100c7e70
+GetMoveSpeedBase | &mdash; | 0xa | 0xe5 | 0x100c7e70
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Combat_End | 0x0 | 0x0 | 0x100de560
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -7643,7 +7643,7 @@ ConditionAddPre | &mdash; | 0x102d8f28 | 0x0 | 0x100c7e20
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d03b0
 TYPE_54 | &mdash; | 0x6e | 0x0 | 0x100c7fe0
 ToHitBonus2 | &mdash; | 0x2 | 0x100 | 0x100c58a0
-TYPE_18 | &mdash; | 0x2 | 0x100 | 0x100c5990
+DealingDamage | &mdash; | 0x2 | 0x100 | 0x100c5990
 SkillLevel | &mdash; | 0x2 | 0x100 | 0x100c5a30
 TYPE_42 | &mdash; | 0x2 | 0x100 | 0x100c5a30
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -7713,7 +7713,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc2e0
 BeginRound | &mdash; | 0xe | 0x0 | 0x100dc100
 SkillLevel | &mdash; | 0x0 | 0x4 | 0x100efcf0
 SkillLevel | &mdash; | 0x1 | 0x4 | 0x100efcf0
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x100efd60
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x100efd60
 TYPE_43 | &mdash; | 0x32 | 0xbd | 0x100efda0
 TYPE_17 | &mdash; | 0x2 | 0x0 | 0x100efca0
 GetAC | &mdash; | 0xbd | 0x0 | 0x100ed2f0
@@ -7789,7 +7789,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d9638 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100c8270
-TYPE_40 | &mdash; | 0x0 | 0xea | 0x100cabc0
+GetMoveSpeedBase | &mdash; | 0x0 | 0xea | 0x100cabc0
 TYPE_54 | &mdash; | 0x75 | 0x0 | 0x100d4c90
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -7836,8 +7836,8 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x77 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x0 | 0xd2 | 0x100c4850
-TYPE_18 | &mdash; | 0x0 | 0xd2 | 0x100c4970
-TYPE_18 | &mdash; | 0x0 | 0xd2 | 0x100c5b50
+DealingDamage | &mdash; | 0x0 | 0xd2 | 0x100c4970
+DealingDamage | &mdash; | 0x0 | 0xd2 | 0x100c5b50
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x77 | 0x0 | 0x100d7620
@@ -7860,8 +7860,8 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbb30
 BeginRound | &mdash; | 0x78 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x0 | 0xd4 | 0x100c4850
-TYPE_18 | &mdash; | 0x0 | 0xd4 | 0x100c4970
-TYPE_18 | &mdash; | 0x0 | 0xd4 | 0x100c5b50
+DealingDamage | &mdash; | 0x0 | 0xd4 | 0x100c4970
+DealingDamage | &mdash; | 0x0 | 0xd4 | 0x100c5b50
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x78 | 0x0 | 0x100d7620
@@ -7930,7 +7930,7 @@ D20Query | DK_QUE_Critter_Is_Held | 0x0 | 0x0 | 0x100c4300
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd920
 BeginRound | &mdash; | 0x7c | 0x0 | 0x100dc100
-TakingDamage | &mdash; | 0x7c | 0x0 | 0x100d7620
+TakingDamage2 | &mdash; | 0x7c | 0x0 | 0x100d7620
 D20Signal | DK_SIG_Critter_Killed | 0x0 | 0x0 | 0x100dc920
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -7972,8 +7972,8 @@ SaveThrowLevel | &mdash; | 0x1 | 0xae | 0x100c8780
 TYPE_52 | &mdash; | 0x0 | 0x0 | 0x100c87c0
 GetAC | &mdash; | 0x8 | 0xae | 0x100c4440
 ToHitBonus2 | &mdash; | 0x1 | 0xae | 0x100c58a0
-TYPE_40 | &mdash; | 0x0 | 0xae | 0x100c86f0
-TYPE_41 | &mdash; | 0x0 | 0xae | 0x10262530
+GetMoveSpeedBase | &mdash; | 0x0 | 0xae | 0x100c86f0
+GetMoveSpeed | &mdash; | 0x0 | 0xae | 0x10262530
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x7b | 0x0 | 0x100d7620
@@ -8008,7 +8008,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x7f | 0x0 | 0x100dc100
 TurnBasedStatusInit | &mdash; | 0x7f | 0x0 | 0x100c88a0
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c87e0
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c87e0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x7f | 0x0 | 0x100d7620
@@ -8185,7 +8185,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc2e0
 BeginRound | &mdash; | 0xe | 0x0 | 0x100dc100
 SkillLevel | &mdash; | 0x0 | 0x4 | 0x100efcf0
 SkillLevel | &mdash; | 0x1 | 0x4 | 0x100efcf0
-TYPE_41 | &mdash; | 0x0 | 0x0 | 0x100efd60
+GetMoveSpeed | &mdash; | 0x0 | 0x0 | 0x100efd60
 TYPE_43 | &mdash; | 0x32 | 0xbd | 0x100efda0
 TYPE_17 | &mdash; | 0x2 | 0x0 | 0x100efca0
 GetAC | &mdash; | 0xbd | 0x0 | 0x100ed2f0
@@ -8232,7 +8232,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100c89c0
 TYPE_54 | &mdash; | 0x87 | 0x0 | 0x100d4e60
 SkillLevel | &mdash; | 0x4 | 0x11f | 0x100c8530
-TYPE_40 | &mdash; | 0x0 | 0x11f | 0x100cabc0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x11f | 0x100cabc0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Spell_End | 0x87 | 0x102da9d8 | 0x100d75d0
@@ -8463,7 +8463,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x92 | 0x0 | 0x100dc100
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
-TYPE_40 | &mdash; | 0xa | 0x129 | 0x100c8b00
+GetMoveSpeedBase | &mdash; | 0xa | 0x129 | 0x100c8b00
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -8535,7 +8535,7 @@ BeginRound | &mdash; | 0x95 | 0x0 | 0x100dc100
 GetAC | &mdash; | 0xb | 0xce | 0x100c4440
 SaveThrowLevel | &mdash; | 0x2 | 0xce | 0x100c5490
 SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
-TakingDamage | &mdash; | 0x95 | 0x0 | 0x100c8d60
+TakingDamage2 | &mdash; | 0x95 | 0x0 | 0x100c8d60
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x95 | 0x0 | 0x100d7620
@@ -8556,8 +8556,8 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x96 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x1 | 0xd1 | 0x100c4850
-TYPE_18 | &mdash; | 0x1 | 0xd1 | 0x100c4970
-TYPE_18 | &mdash; | 0x1 | 0xd1 | 0x100c5b50
+DealingDamage | &mdash; | 0x1 | 0xd1 | 0x100c4970
+DealingDamage | &mdash; | 0x1 | 0xd1 | 0x100c5b50
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x96 | 0x0 | 0x100d7620
@@ -8593,8 +8593,8 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x98 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x1 | 0xed | 0x100c4850
-TYPE_18 | &mdash; | 0x1 | 0xed | 0x100c4970
-TYPE_18 | &mdash; | 0x1 | 0xed | 0x100c5b50
+DealingDamage | &mdash; | 0x1 | 0xed | 0x100c4970
+DealingDamage | &mdash; | 0x1 | 0xed | 0x100c5b50
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x98 | 0x0 | 0x100d7620
@@ -8662,7 +8662,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ce8d0
 BeginRound | &mdash; | 0x9b | 0x0 | 0x100dc100
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100ed050
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c8f40
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c8f40
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Concentration_Broken | 0x9b | 0x0 | 0x100d7620
@@ -8819,7 +8819,7 @@ D20Query | DK_QUE_Critter_Can_See_Invisible | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ced20
 BeginRound | &mdash; | 0xa2 | 0x0 | 0x100dc100
-TYPE_40 | &mdash; | 0x0 | 0x65 | 0x100c7e70
+GetMoveSpeedBase | &mdash; | 0x0 | 0x65 | 0x100c7e70
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xa2 | 0x0 | 0x100d7620
@@ -8949,7 +8949,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 BeginRound | &mdash; | 0xa8 | 0x0 | 0x100dc100
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100ed050
 D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c9220
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c9220
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Combat_End | 0x0 | 0x0 | 0x100de560
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -9017,8 +9017,8 @@ BeginRound | &mdash; | 0xf8 | 0x0 | 0x100dc100
 TYPE_52 | &mdash; | 0x0 | 0x0 | 0x100c87c0
 GetAC | &mdash; | 0x8 | 0xae | 0x100c4440
 ToHitBonus2 | &mdash; | 0x1 | 0xae | 0x100c58a0
-TYPE_40 | &mdash; | 0x0 | 0xae | 0x100c86f0
-TYPE_41 | &mdash; | 0x0 | 0xae | 0x10262530
+GetMoveSpeedBase | &mdash; | 0x0 | 0xae | 0x100c86f0
+GetMoveSpeed | &mdash; | 0x0 | 0xae | 0x10262530
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xf8 | 0x0 | 0x100d7620
@@ -9106,7 +9106,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d2a90
-TakingDamage | &mdash; | 0x0 | 0x0 | 0x100d2bd0
+TakingDamage2 | &mdash; | 0x0 | 0x0 | 0x100d2bd0
 BeginRound | &mdash; | 0x1 | 0x0 | 0x100ed290
 ConditionRemove | &mdash; | 0x0 | 0x0 | 0x100d2c80
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -9162,7 +9162,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xaa | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x1 | 0x0 | 0x100c9280
-TYPE_18 | &mdash; | 0x1 | 0x0 | 0x100c92d0
+DealingDamage | &mdash; | 0x1 | 0x0 | 0x100c92d0
 SaveThrowLevel | &mdash; | 0x1 | 0x0 | 0x100c9320
 SkillLevel | &mdash; | 0x1 | 0x0 | 0x100c9370
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -9216,7 +9216,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 BeginRound | &mdash; | 0xad | 0x0 | 0x100dc100
 GetAC | &mdash; | 0xb | 0xcf | 0x100c4440
 SaveThrowLevel | &mdash; | 0x2 | 0xcf | 0x100c5490
-TakingDamage | &mdash; | 0xad | 0x0 | 0x100c9580
+TakingDamage2 | &mdash; | 0xad | 0x0 | 0x100c9580
 SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -9239,7 +9239,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 BeginRound | &mdash; | 0xac | 0x0 | 0x100dc100
-TYPE_19 | &mdash; | 0xa | 0x4 | 0x100dd4d0
+TakingDamage | &mdash; | 0xa | 0x4 | 0x100dd4d0
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -9264,7 +9264,7 @@ D20Query | DK_QUE_Critter_Has_Protection_From_Elements | 0x0 | 0x0 | 0x100c7820
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ceef0
 BeginRound | &mdash; | 0xae | 0x0 | 0x100dc100
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100dd6b0
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100dd6b0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xae | 0x0 | 0x100d7620
@@ -9310,7 +9310,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xfc | 0x0 | 0x100dc100
 GetAC | &mdash; | 0xb | 0x108 | 0x100c4440
 SaveThrowLevel | &mdash; | 0x2 | 0x108 | 0x100c5490
-TakingDamage | &mdash; | 0xad | 0x0 | 0x100d2ca0
+TakingDamage2 | &mdash; | 0xad | 0x0 | 0x100d2ca0
 SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -9607,7 +9607,7 @@ D20Query | DK_QUE_Critter_Has_Resist_Elements | 0x0 | 0x0 | 0x100c7820
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cf460
 BeginRound | &mdash; | 0xbd | 0x0 | 0x100dc100
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100c9aa0
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100c9aa0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xbd | 0x0 | 0x100d7620
@@ -9686,7 +9686,7 @@ ToHitBonus2 | &mdash; | 0x0 | 0xff | 0x100c60b0
 GetAC | &mdash; | 0x2 | 0xff | 0x100c6050
 AbilityScoreLevel | &mdash; | 0x0 | 0xff | 0x100ca440
 AbilityScoreLevel | &mdash; | 0x2 | 0xff | 0x100ca440
-TYPE_19 | &mdash; | 0x5 | 0x0 | 0x100ca3f0
+TakingDamage | &mdash; | 0x5 | 0x0 | 0x100ca3f0
 TYPE_60 | &mdash; | 0x0 | 0xff | 0x100ca2b0
 TYPE_71 | &mdash; | 0x0 | 0xff | 0x100c6140
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
@@ -9813,7 +9813,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
 BeginRound | &mdash; | 0xc4 | 0x0 | 0x100dc100
 GetAC | &mdash; | 0x1d | 0xfd | 0x100c4440
-TYPE_19 | &mdash; | 0x0 | 0x0 | 0x100ca4a0
+TakingDamage | &mdash; | 0x0 | 0x0 | 0x100ca4a0
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -9903,7 +9903,7 @@ D20Query | DK_QUE_SpellInterrupted | 0x0 | 0x0 | 0x100c5d90
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cce30
 BeginRound | &mdash; | 0x33 | 0x0 | 0x100dc100
-TYPE_27 | &mdash; | 0x4 | 0xbe | 0x100c5b00
+InitiativeMod | &mdash; | 0x4 | 0xbe | 0x100c5b00
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0x33 | 0x0 | 0x100d7620
@@ -10011,7 +10011,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 D20Query | DK_QUE_Critter_Has_Condition | 0x102ded00 | 0x0 | 0x100c43d0
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfa40
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100ca620
-TYPE_40 | &mdash; | 0x0 | 0x101 | 0x100ca5e0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x101 | 0x100ca5e0
 TYPE_54 | &mdash; | 0xcd | 0x0 | 0x100d5d90
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -10049,7 +10049,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfaf0
 BeginRound | &mdash; | 0xce | 0x0 | 0x100dc100
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100ca740
-TYPE_40 | &mdash; | 0x0 | 0xad | 0x100cabc0
+GetMoveSpeedBase | &mdash; | 0x0 | 0xad | 0x100cabc0
 GetAC | &mdash; | 0x0 | 0xad | 0x100c4440
 ToHitBonus2 | &mdash; | 0x1 | 0xad | 0x100c58a0
 SaveThrowLevel | &mdash; | 0x1 | 0xad | 0x100c5a80
@@ -10092,7 +10092,7 @@ ConditionAddPre | &mdash; | 0x102def08 | 0x0 | 0x100c7e20
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102def08 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100cabc0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100cabc0
 TYPE_54 | &mdash; | 0xd0 | 0x0 | 0x100d5f60
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ca7a0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -10158,11 +10158,11 @@ D20Query | DK_QUE_Critter_Has_Condition | 0x102df208 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ca8a0
 TurnBasedStatusInit | &mdash; | 0x0 | 0x0 | 0x100c4420
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100ca8c0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100ca8c0
 TYPE_34 | &mdash; | 0x0 | 0x0 | 0x100ca920
 ToHitBonus2 | &mdash; | 0x2 | 0x102 | 0x100c58a0
-TYPE_18 | &mdash; | 0x2 | 0x102 | 0x100c5990
-TYPE_19 | &mdash; | 0x0 | 0x102 | 0x100ca9a0
+DealingDamage | &mdash; | 0x2 | 0x102 | 0x100c5990
+TakingDamage | &mdash; | 0x0 | 0x102 | 0x100ca9a0
 TYPE_54 | &mdash; | 0xd3 | 0x0 | 0x100d6110
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -10253,7 +10253,7 @@ ConditionAddPre | &mdash; | 0x102df808 | 0x0 | 0x100c7e20
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102df808 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_41 | &mdash; | 0x102df808 | 0x0 | 0x100cabe0
+GetMoveSpeed | &mdash; | 0x102df808 | 0x0 | 0x100cabe0
 TYPE_54 | &mdash; | 0xd8 | 0x0 | 0x100d62e0
 D20Signal | DK_SIG_HealSkill | 0x0 | 0x0 | 0x100d64d0
 D20Signal | DK_SIG_Spell_Cast | 0x0 | 0x0 | 0x100d64d0
@@ -10274,7 +10274,7 @@ ConditionAddPre | &mdash; | 0x102df6f8 | 0x0 | 0x100c7e20
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102df6f8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100cabc0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100cabc0
 TYPE_54 | &mdash; | 0xd7 | 0x0 | 0x100d62e0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -10317,7 +10317,7 @@ ConditionAddPre | &mdash; | 0x102dfb08 | 0x0 | 0x100c7e20
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dfb08 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_41 | &mdash; | 0x102dfb08 | 0x0 | 0x100cabe0
+GetMoveSpeed | &mdash; | 0x102dfb08 | 0x0 | 0x100cabe0
 TYPE_54 | &mdash; | 0xdb | 0x0 | 0x100d6660
 D20Signal | DK_SIG_HealSkill | 0x0 | 0x0 | 0x100d64d0
 D20Signal | DK_SIG_Spell_Cast | 0x0 | 0x0 | 0x100d64d0
@@ -10338,7 +10338,7 @@ ConditionAddPre | &mdash; | 0x102df9f8 | 0x0 | 0x100c7e20
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102df9f8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
-TYPE_40 | &mdash; | 0x0 | 0x0 | 0x100cabc0
+GetMoveSpeedBase | &mdash; | 0x0 | 0x0 | 0x100cabc0
 TYPE_54 | &mdash; | 0xda | 0x0 | 0x100d6660
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -10364,9 +10364,9 @@ D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x100ecf10
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 SpellImmunityCheck | &mdash; | 0x0 | 0x0 | 0x100ed650
 ToHitBonusBase | &mdash; | 0x0 | 0x65 | 0x100cadd0
-TYPE_18 | &mdash; | 0x0 | 0x65 | 0x100cad50
+DealingDamage | &mdash; | 0x0 | 0x65 | 0x100cad50
 TYPE_23 | &mdash; | 0x0 | 0x0 | 0x100cae70
-TYPE_24 | &mdash; | 0x0 | 0x0 | 0x100caea0
+CriticalHit | &mdash; | 0x0 | 0x0 | 0x100caea0
 D20Signal | DK_SIG_Dismiss_Spells | 0x0 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Combat_End | 0x0 | 0x0 | 0x100de560
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -10450,7 +10450,7 @@ TYPE_33 | &mdash; | 0xe0 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xe0 | 0x0 | 0x100dc100
-TYPE_19 | &mdash; | 0xa | 0x80 | 0x100ddb90
+TakingDamage | &mdash; | 0xa | 0x80 | 0x100ddb90
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Killed | 0xe0 | 0x0 | 0x100d7620
@@ -10638,7 +10638,7 @@ D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d03b0
 BeginRound | &mdash; | 0xe7 | 0x0 | 0x100dc100
 ToHitBonus2 | &mdash; | 0x2 | 0xdf | 0x100c58a0
-TYPE_18 | &mdash; | 0x2 | 0xdf | 0x100c5990
+DealingDamage | &mdash; | 0x2 | 0xdf | 0x100c5990
 SkillLevel | &mdash; | 0x2 | 0xdf | 0x100c5a30
 TYPE_42 | &mdash; | 0x2 | 0xdf | 0x100c5a30
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -10663,8 +10663,8 @@ D20Query | DK_QUE_Critter_Has_Condition | 0x102e09f0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd0a0
 BeginRound | &mdash; | 0xe8 | 0x0 | 0x100dc100
-TYPE_20 | &mdash; | 0xe8 | 0x0 | 0x100cb480
-TakingDamage | &mdash; | 0xe8 | 0x0 | 0x100e8fd0
+DealingDamage2 | &mdash; | 0xe8 | 0x0 | 0x100cb480
+TakingDamage2 | &mdash; | 0xe8 | 0x0 | 0x100e8fd0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
 D20Signal | DK_SIG_Temporary_Hit_Points_Removed | 0xe8 | 0x0 | 0x100d7620
@@ -10781,9 +10781,9 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e0d90 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 TurnBasedStatusInit | &mdash; | 0xec | 0x102e0d90 | 0x100d69f0
-TYPE_40 | &mdash; | 0x0 | 0xe6 | 0x100cb5a0
+GetMoveSpeedBase | &mdash; | 0x0 | 0xe6 | 0x100cb5a0
 TYPE_54 | &mdash; | 0xec | 0x0 | 0x100d6d70
-TakingDamage | &mdash; | 0xec | 0x0 | 0x100cb7d0
+TakingDamage2 | &mdash; | 0xec | 0x0 | 0x100cb7d0
 D20Signal | DK_SIG_Dismiss_Spells | 0x1 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
@@ -10808,9 +10808,9 @@ D20Query | DK_QUE_Is_BreakFree_Possible | 0x0 | 0x0 | 0x100c7180
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d05f0
 ToHitBonus2 | &mdash; | 0x2 | 0xe6 | 0x100cb6b0
 AbilityScoreLevel | &mdash; | 0x1 | 0xe6 | 0x100cb650
-TYPE_40 | &mdash; | 0x0 | 0xe6 | 0x100cb700
+GetMoveSpeedBase | &mdash; | 0x0 | 0xe6 | 0x100cb700
 TYPE_54 | &mdash; | 0xeb | 0x0 | 0x100d6d70
-TakingDamage | &mdash; | 0xeb | 0x0 | 0x100cb7d0
+TakingDamage2 | &mdash; | 0xeb | 0x0 | 0x100cb7d0
 D20Signal | DK_SIG_Dismiss_Spells | 0x1 | 0x0 | 0x100de3f0
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
 D20Signal | DK_SIG_Teleport_Reconnect | 0x0 | 0x0 | 0x10262530
