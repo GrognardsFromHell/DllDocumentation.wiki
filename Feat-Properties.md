@@ -27,16 +27,17 @@ fds|fds
 
 Each row (16 ints) belongs to a feat.<br>
 Feat prereq row holds up to 8 prereq specifications - a prereq specification is 2 ints, 1st is prereq type and 2nd is prereq arg. See _FeatPrereqsCheck in feat.cpp for meaning.
-
 ## Acrobatic
 
 Enum: 0
+
+Property Bitmap: 0
 
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -50,11 +51,13 @@ Prereq Code | Arg
 
 Enum: 1
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -68,11 +71,13 @@ Prereq Code | Arg
 
 Enum: 2
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -86,11 +91,13 @@ Prereq Code | Arg
 
 Enum: 3
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -104,11 +111,13 @@ Prereq Code | Arg
 
 Enum: 4
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -122,12 +131,14 @@ Prereq Code | Arg
 
 Enum: 5
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1004 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -140,13 +151,15 @@ Prereq Code | Arg
 
 Enum: 6
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1004 | 1 
 1005 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -158,11 +171,13 @@ Prereq Code | Arg
 
 Enum: 7
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -176,12 +191,14 @@ Prereq Code | Arg
 
 Enum: 8
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1326 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -194,11 +211,13 @@ Prereq Code | Arg
 
 Enum: 9
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -212,12 +231,14 @@ Prereq Code | Arg
 
 Enum: 10
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 3 
-4294967295 | 4294967295 
+MinCasterLevel | 3 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -230,13 +251,15 @@ Prereq Code | Arg
 
 Enum: 11
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 0 | 13 
 1268 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -248,11 +271,13 @@ Prereq Code | Arg
 
 Enum: 12
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -266,12 +291,14 @@ Prereq Code | Arg
 
 Enum: 13
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 3 | 13 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -284,12 +311,14 @@ Prereq Code | Arg
 
 Enum: 14
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 5 
-4294967295 | 4294967295 
+MinCasterLevel | 5 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -302,12 +331,14 @@ Prereq Code | Arg
 
 Enum: 15
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 9 
-4294967295 | 4294967295 
+MinCasterLevel | 9 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -320,12 +351,14 @@ Prereq Code | Arg
 
 Enum: 16
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 12 
-4294967295 | 4294967295 
+MinCasterLevel | 12 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -338,12 +371,14 @@ Prereq Code | Arg
 
 Enum: 17
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 5 
-4294967295 | 4294967295 
+MinCasterLevel | 5 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -356,12 +391,14 @@ Prereq Code | Arg
 
 Enum: 18
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 3 
-4294967295 | 4294967295 
+MinCasterLevel | 3 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -374,11 +411,13 @@ Prereq Code | Arg
 
 Enum: 19
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -392,11 +431,13 @@ Prereq Code | Arg
 
 Enum: 20
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -410,12 +451,14 @@ Prereq Code | Arg
 
 Enum: 21
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1054 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -428,11 +471,13 @@ Prereq Code | Arg
 
 Enum: 22
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -446,13 +491,15 @@ Prereq Code | Arg
 
 Enum: 23
 
+Property Bitmap: 80
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 13 
 1220 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -464,12 +511,14 @@ Prereq Code | Arg
 
 Enum: 24
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 13 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -482,11 +531,13 @@ Prereq Code | Arg
 
 Enum: 25
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -500,11 +551,13 @@ Prereq Code | Arg
 
 Enum: 26
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -518,11 +571,13 @@ Prereq Code | Arg
 
 Enum: 27
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -536,11 +591,13 @@ Prereq Code | Arg
 
 Enum: 28
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -554,12 +611,14 @@ Prereq Code | Arg
 
 Enum: 29
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -572,12 +631,14 @@ Prereq Code | Arg
 
 Enum: 30
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -590,12 +651,14 @@ Prereq Code | Arg
 
 Enum: 31
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -608,12 +671,14 @@ Prereq Code | Arg
 
 Enum: 32
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -626,12 +691,14 @@ Prereq Code | Arg
 
 Enum: 33
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -644,12 +711,14 @@ Prereq Code | Arg
 
 Enum: 34
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -662,12 +731,14 @@ Prereq Code | Arg
 
 Enum: 35
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -680,13 +751,15 @@ Prereq Code | Arg
 
 Enum: 36
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
 0 | 13 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -698,13 +771,15 @@ Prereq Code | Arg
 
 Enum: 37
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
 0 | 13 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -716,12 +791,14 @@ Prereq Code | Arg
 
 Enum: 38
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -734,12 +811,14 @@ Prereq Code | Arg
 
 Enum: 39
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -752,12 +831,14 @@ Prereq Code | Arg
 
 Enum: 40
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -770,12 +851,14 @@ Prereq Code | Arg
 
 Enum: 41
 
+Property Bitmap: 786
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -788,12 +871,14 @@ Prereq Code | Arg
 
 Enum: 42
 
+Property Bitmap: 786
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -806,12 +891,14 @@ Prereq Code | Arg
 
 Enum: 43
 
+Property Bitmap: 786
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -824,12 +911,14 @@ Prereq Code | Arg
 
 Enum: 44
 
+Property Bitmap: 786
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -842,12 +931,14 @@ Prereq Code | Arg
 
 Enum: 45
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -860,12 +951,14 @@ Prereq Code | Arg
 
 Enum: 46
 
+Property Bitmap: 786
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -878,12 +971,14 @@ Prereq Code | Arg
 
 Enum: 47
 
+Property Bitmap: 784
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -896,12 +991,14 @@ Prereq Code | Arg
 
 Enum: 48
 
+Property Bitmap: 786
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -914,11 +1011,13 @@ Prereq Code | Arg
 
 Enum: 49
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -932,12 +1031,14 @@ Prereq Code | Arg
 
 Enum: 50
 
+Property Bitmap: 1
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967293 | 1 
-4294967295 | 4294967295 
+TurnUndead | 1 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -950,12 +1051,14 @@ Prereq Code | Arg
 
 Enum: 51
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1267 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -968,12 +1071,14 @@ Prereq Code | Arg
 
 Enum: 52
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 12 
-4294967295 | 4294967295 
+MinCasterLevel | 12 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -986,6 +1091,8 @@ Prereq Code | Arg
 
 Enum: 53
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -994,7 +1101,7 @@ Prereq Code | Arg
 1268 | 1 
 1011 | 1 
 266 | 4 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1004,11 +1111,13 @@ Prereq Code | Arg
 
 Enum: 54
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1022,12 +1131,14 @@ Prereq Code | Arg
 
 Enum: 55
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1325 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1040,12 +1151,14 @@ Prereq Code | Arg
 
 Enum: 56
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1326 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1058,12 +1171,14 @@ Prereq Code | Arg
 
 Enum: 57
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1327 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1076,12 +1191,14 @@ Prereq Code | Arg
 
 Enum: 58
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1328 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1094,12 +1211,14 @@ Prereq Code | Arg
 
 Enum: 59
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1329 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1112,12 +1231,14 @@ Prereq Code | Arg
 
 Enum: 60
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1330 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1130,12 +1251,14 @@ Prereq Code | Arg
 
 Enum: 61
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1331 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1148,12 +1271,14 @@ Prereq Code | Arg
 
 Enum: 62
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1332 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1166,12 +1291,14 @@ Prereq Code | Arg
 
 Enum: 63
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1334 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1184,6 +1311,8 @@ Prereq Code | Arg
 
 Enum: 64
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -1191,7 +1320,7 @@ Prereq Code | Arg
 1218 | 1 
 1 | 19 
 266 | 11 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1202,13 +1331,15 @@ Prereq Code | Arg
 
 Enum: 65
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1417 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1220,13 +1351,15 @@ Prereq Code | Arg
 
 Enum: 66
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1418 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1238,13 +1371,15 @@ Prereq Code | Arg
 
 Enum: 67
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1419 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1256,13 +1391,15 @@ Prereq Code | Arg
 
 Enum: 68
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1420 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1274,13 +1411,15 @@ Prereq Code | Arg
 
 Enum: 69
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1421 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1292,13 +1431,15 @@ Prereq Code | Arg
 
 Enum: 70
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1422 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1310,13 +1451,15 @@ Prereq Code | Arg
 
 Enum: 71
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1423 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1328,13 +1471,15 @@ Prereq Code | Arg
 
 Enum: 72
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1424 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1346,13 +1491,15 @@ Prereq Code | Arg
 
 Enum: 73
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1425 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1364,13 +1511,15 @@ Prereq Code | Arg
 
 Enum: 74
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1426 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1382,13 +1531,15 @@ Prereq Code | Arg
 
 Enum: 75
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1427 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1400,13 +1551,15 @@ Prereq Code | Arg
 
 Enum: 76
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1428 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1418,13 +1571,15 @@ Prereq Code | Arg
 
 Enum: 77
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1429 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1436,13 +1591,15 @@ Prereq Code | Arg
 
 Enum: 78
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1430 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1454,13 +1611,15 @@ Prereq Code | Arg
 
 Enum: 79
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1431 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1472,13 +1631,15 @@ Prereq Code | Arg
 
 Enum: 80
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1432 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1490,13 +1651,15 @@ Prereq Code | Arg
 
 Enum: 81
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1433 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1508,13 +1671,15 @@ Prereq Code | Arg
 
 Enum: 82
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1434 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1526,13 +1691,15 @@ Prereq Code | Arg
 
 Enum: 83
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1435 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1544,13 +1711,15 @@ Prereq Code | Arg
 
 Enum: 84
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1436 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1562,13 +1731,15 @@ Prereq Code | Arg
 
 Enum: 85
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1437 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1580,13 +1751,15 @@ Prereq Code | Arg
 
 Enum: 86
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1438 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1598,13 +1771,15 @@ Prereq Code | Arg
 
 Enum: 87
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1439 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1616,13 +1791,15 @@ Prereq Code | Arg
 
 Enum: 88
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1440 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1634,13 +1811,15 @@ Prereq Code | Arg
 
 Enum: 89
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1441 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1652,13 +1831,15 @@ Prereq Code | Arg
 
 Enum: 90
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1442 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1670,13 +1851,15 @@ Prereq Code | Arg
 
 Enum: 91
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1443 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1688,13 +1871,15 @@ Prereq Code | Arg
 
 Enum: 92
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1444 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1706,13 +1891,15 @@ Prereq Code | Arg
 
 Enum: 93
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1445 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1724,13 +1911,15 @@ Prereq Code | Arg
 
 Enum: 94
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1446 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1742,13 +1931,15 @@ Prereq Code | Arg
 
 Enum: 95
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1447 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1760,13 +1951,15 @@ Prereq Code | Arg
 
 Enum: 96
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1448 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1778,13 +1971,15 @@ Prereq Code | Arg
 
 Enum: 97
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1449 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1796,13 +1991,15 @@ Prereq Code | Arg
 
 Enum: 98
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1450 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1814,13 +2011,15 @@ Prereq Code | Arg
 
 Enum: 99
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1451 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1832,13 +2031,15 @@ Prereq Code | Arg
 
 Enum: 100
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1452 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1850,13 +2051,15 @@ Prereq Code | Arg
 
 Enum: 101
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1453 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1868,13 +2071,15 @@ Prereq Code | Arg
 
 Enum: 102
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1454 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1886,13 +2091,15 @@ Prereq Code | Arg
 
 Enum: 103
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1455 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1904,13 +2111,15 @@ Prereq Code | Arg
 
 Enum: 104
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1456 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1922,13 +2131,15 @@ Prereq Code | Arg
 
 Enum: 105
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1457 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1940,13 +2151,15 @@ Prereq Code | Arg
 
 Enum: 106
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1458 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1958,13 +2171,15 @@ Prereq Code | Arg
 
 Enum: 107
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1459 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1976,13 +2191,15 @@ Prereq Code | Arg
 
 Enum: 108
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1460 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -1994,13 +2211,15 @@ Prereq Code | Arg
 
 Enum: 109
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1461 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2012,13 +2231,15 @@ Prereq Code | Arg
 
 Enum: 110
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1462 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2030,13 +2251,15 @@ Prereq Code | Arg
 
 Enum: 111
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1463 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2048,13 +2271,15 @@ Prereq Code | Arg
 
 Enum: 112
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1464 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2066,13 +2291,15 @@ Prereq Code | Arg
 
 Enum: 113
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1465 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2084,13 +2311,15 @@ Prereq Code | Arg
 
 Enum: 114
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1466 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2102,13 +2331,15 @@ Prereq Code | Arg
 
 Enum: 115
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1467 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2120,13 +2351,15 @@ Prereq Code | Arg
 
 Enum: 116
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1468 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2138,13 +2371,15 @@ Prereq Code | Arg
 
 Enum: 117
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1469 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2156,13 +2391,15 @@ Prereq Code | Arg
 
 Enum: 118
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1470 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2174,13 +2411,15 @@ Prereq Code | Arg
 
 Enum: 119
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1471 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2192,13 +2431,15 @@ Prereq Code | Arg
 
 Enum: 120
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1472 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2210,13 +2451,15 @@ Prereq Code | Arg
 
 Enum: 121
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1473 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2228,13 +2471,15 @@ Prereq Code | Arg
 
 Enum: 122
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1474 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2246,13 +2491,15 @@ Prereq Code | Arg
 
 Enum: 123
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1475 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2264,13 +2511,15 @@ Prereq Code | Arg
 
 Enum: 124
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1476 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2282,13 +2531,15 @@ Prereq Code | Arg
 
 Enum: 125
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1477 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2300,13 +2551,15 @@ Prereq Code | Arg
 
 Enum: 126
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1478 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2318,13 +2571,15 @@ Prereq Code | Arg
 
 Enum: 127
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1479 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2336,13 +2591,15 @@ Prereq Code | Arg
 
 Enum: 128
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1480 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2354,13 +2611,15 @@ Prereq Code | Arg
 
 Enum: 129
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1481 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2372,13 +2631,15 @@ Prereq Code | Arg
 
 Enum: 130
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1482 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2390,13 +2651,15 @@ Prereq Code | Arg
 
 Enum: 131
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1483 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2408,13 +2671,15 @@ Prereq Code | Arg
 
 Enum: 132
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1484 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2426,13 +2691,15 @@ Prereq Code | Arg
 
 Enum: 133
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1485 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2444,13 +2711,15 @@ Prereq Code | Arg
 
 Enum: 134
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1486 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2462,13 +2731,15 @@ Prereq Code | Arg
 
 Enum: 135
 
+Property Bitmap: 65810
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1487 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2480,13 +2751,15 @@ Prereq Code | Arg
 
 Enum: 136
 
+Property Bitmap: 65808
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 8 
 1488 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2498,12 +2771,14 @@ Prereq Code | Arg
 
 Enum: 137
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 12 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2516,11 +2791,13 @@ Prereq Code | Arg
 
 Enum: 138
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2534,13 +2811,15 @@ Prereq Code | Arg
 
 Enum: 139
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 0 | 13 
 1268 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2552,11 +2831,13 @@ Prereq Code | Arg
 
 Enum: 140
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2570,13 +2851,15 @@ Prereq Code | Arg
 
 Enum: 141
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 0 
-4294967295 | 4294967295 
+WeaponProficiency | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2588,12 +2871,14 @@ Prereq Code | Arg
 
 Enum: 142
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2606,12 +2891,14 @@ Prereq Code | Arg
 
 Enum: 143
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2624,13 +2911,15 @@ Prereq Code | Arg
 
 Enum: 144
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 3 
-4294967295 | 4294967295 
+WeaponProficiency | 3 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2642,13 +2931,15 @@ Prereq Code | Arg
 
 Enum: 145
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 4 
-4294967295 | 4294967295 
+WeaponProficiency | 4 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2660,13 +2951,15 @@ Prereq Code | Arg
 
 Enum: 146
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 5 
-4294967295 | 4294967295 
+WeaponProficiency | 5 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2678,13 +2971,15 @@ Prereq Code | Arg
 
 Enum: 147
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 6 
-4294967295 | 4294967295 
+WeaponProficiency | 6 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2696,13 +2991,15 @@ Prereq Code | Arg
 
 Enum: 148
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 7 
-4294967295 | 4294967295 
+WeaponProficiency | 7 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2714,13 +3011,15 @@ Prereq Code | Arg
 
 Enum: 149
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 8 
-4294967295 | 4294967295 
+WeaponProficiency | 8 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2732,13 +3031,15 @@ Prereq Code | Arg
 
 Enum: 150
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 9 
-4294967295 | 4294967295 
+WeaponProficiency | 9 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2750,13 +3051,15 @@ Prereq Code | Arg
 
 Enum: 151
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 10 
-4294967295 | 4294967295 
+WeaponProficiency | 10 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2768,13 +3071,15 @@ Prereq Code | Arg
 
 Enum: 152
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 11 
-4294967295 | 4294967295 
+WeaponProficiency | 11 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2786,13 +3091,15 @@ Prereq Code | Arg
 
 Enum: 153
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 12 
-4294967295 | 4294967295 
+WeaponProficiency | 12 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2804,13 +3111,15 @@ Prereq Code | Arg
 
 Enum: 154
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 13 
-4294967295 | 4294967295 
+WeaponProficiency | 13 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2822,13 +3131,15 @@ Prereq Code | Arg
 
 Enum: 155
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 14 
-4294967295 | 4294967295 
+WeaponProficiency | 14 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2840,13 +3151,15 @@ Prereq Code | Arg
 
 Enum: 156
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 15 
-4294967295 | 4294967295 
+WeaponProficiency | 15 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2858,13 +3171,15 @@ Prereq Code | Arg
 
 Enum: 157
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 16 
-4294967295 | 4294967295 
+WeaponProficiency | 16 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2876,13 +3191,15 @@ Prereq Code | Arg
 
 Enum: 158
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 17 
-4294967295 | 4294967295 
+WeaponProficiency | 17 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2894,13 +3211,15 @@ Prereq Code | Arg
 
 Enum: 159
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 18 
-4294967295 | 4294967295 
+WeaponProficiency | 18 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2912,13 +3231,15 @@ Prereq Code | Arg
 
 Enum: 160
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 19 
-4294967295 | 4294967295 
+WeaponProficiency | 19 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2930,13 +3251,15 @@ Prereq Code | Arg
 
 Enum: 161
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 20 
-4294967295 | 4294967295 
+WeaponProficiency | 20 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2948,13 +3271,15 @@ Prereq Code | Arg
 
 Enum: 162
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 21 
-4294967295 | 4294967295 
+WeaponProficiency | 21 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2966,13 +3291,15 @@ Prereq Code | Arg
 
 Enum: 163
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 22 
-4294967295 | 4294967295 
+WeaponProficiency | 22 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -2984,13 +3311,15 @@ Prereq Code | Arg
 
 Enum: 164
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 23 
-4294967295 | 4294967295 
+WeaponProficiency | 23 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3002,13 +3331,15 @@ Prereq Code | Arg
 
 Enum: 165
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 24 
-4294967295 | 4294967295 
+WeaponProficiency | 24 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3020,13 +3351,15 @@ Prereq Code | Arg
 
 Enum: 166
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 25 
-4294967295 | 4294967295 
+WeaponProficiency | 25 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3038,13 +3371,15 @@ Prereq Code | Arg
 
 Enum: 167
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 26 
-4294967295 | 4294967295 
+WeaponProficiency | 26 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3056,13 +3391,15 @@ Prereq Code | Arg
 
 Enum: 168
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 27 
-4294967295 | 4294967295 
+WeaponProficiency | 27 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3074,13 +3411,15 @@ Prereq Code | Arg
 
 Enum: 169
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 28 
-4294967295 | 4294967295 
+WeaponProficiency | 28 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3092,13 +3431,15 @@ Prereq Code | Arg
 
 Enum: 170
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 29 
-4294967295 | 4294967295 
+WeaponProficiency | 29 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3110,13 +3451,15 @@ Prereq Code | Arg
 
 Enum: 171
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 30 
-4294967295 | 4294967295 
+WeaponProficiency | 30 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3128,13 +3471,15 @@ Prereq Code | Arg
 
 Enum: 172
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 31 
-4294967295 | 4294967295 
+WeaponProficiency | 31 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3146,13 +3491,15 @@ Prereq Code | Arg
 
 Enum: 173
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 32 
-4294967295 | 4294967295 
+WeaponProficiency | 32 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3164,13 +3511,15 @@ Prereq Code | Arg
 
 Enum: 174
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 33 
-4294967295 | 4294967295 
+WeaponProficiency | 33 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3182,13 +3531,15 @@ Prereq Code | Arg
 
 Enum: 175
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 34 
-4294967295 | 4294967295 
+WeaponProficiency | 34 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3200,13 +3551,15 @@ Prereq Code | Arg
 
 Enum: 176
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 35 
-4294967295 | 4294967295 
+WeaponProficiency | 35 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3218,13 +3571,15 @@ Prereq Code | Arg
 
 Enum: 177
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 36 
-4294967295 | 4294967295 
+WeaponProficiency | 36 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3236,13 +3591,15 @@ Prereq Code | Arg
 
 Enum: 178
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 37 
-4294967295 | 4294967295 
+WeaponProficiency | 37 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3254,13 +3611,15 @@ Prereq Code | Arg
 
 Enum: 179
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 38 
-4294967295 | 4294967295 
+WeaponProficiency | 38 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3272,13 +3631,15 @@ Prereq Code | Arg
 
 Enum: 180
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 39 
-4294967295 | 4294967295 
+WeaponProficiency | 39 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3290,13 +3651,15 @@ Prereq Code | Arg
 
 Enum: 181
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 40 
-4294967295 | 4294967295 
+WeaponProficiency | 40 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3308,13 +3671,15 @@ Prereq Code | Arg
 
 Enum: 182
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 41 
-4294967295 | 4294967295 
+WeaponProficiency | 41 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3326,13 +3691,15 @@ Prereq Code | Arg
 
 Enum: 183
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 42 
-4294967295 | 4294967295 
+WeaponProficiency | 42 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3344,13 +3711,15 @@ Prereq Code | Arg
 
 Enum: 184
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 29 
-4294967295 | 4294967295 
+WeaponProficiency | 29 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3362,13 +3731,15 @@ Prereq Code | Arg
 
 Enum: 185
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 44 
-4294967295 | 4294967295 
+WeaponProficiency | 44 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3380,13 +3751,15 @@ Prereq Code | Arg
 
 Enum: 186
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 45 
-4294967295 | 4294967295 
+WeaponProficiency | 45 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3398,13 +3771,15 @@ Prereq Code | Arg
 
 Enum: 187
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 46 
-4294967295 | 4294967295 
+WeaponProficiency | 46 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3416,13 +3791,15 @@ Prereq Code | Arg
 
 Enum: 188
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 47 
-4294967295 | 4294967295 
+WeaponProficiency | 47 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3434,13 +3811,15 @@ Prereq Code | Arg
 
 Enum: 189
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 48 
-4294967295 | 4294967295 
+WeaponProficiency | 48 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3452,13 +3831,15 @@ Prereq Code | Arg
 
 Enum: 190
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 49 
-4294967295 | 4294967295 
+WeaponProficiency | 49 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3470,13 +3851,15 @@ Prereq Code | Arg
 
 Enum: 191
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 50 
-4294967295 | 4294967295 
+WeaponProficiency | 50 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3488,13 +3871,15 @@ Prereq Code | Arg
 
 Enum: 192
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 51 
-4294967295 | 4294967295 
+WeaponProficiency | 51 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3506,13 +3891,15 @@ Prereq Code | Arg
 
 Enum: 193
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 52 
-4294967295 | 4294967295 
+WeaponProficiency | 52 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3524,13 +3911,15 @@ Prereq Code | Arg
 
 Enum: 194
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 53 
-4294967295 | 4294967295 
+WeaponProficiency | 53 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3542,13 +3931,15 @@ Prereq Code | Arg
 
 Enum: 195
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 54 
-4294967295 | 4294967295 
+WeaponProficiency | 54 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3560,13 +3951,15 @@ Prereq Code | Arg
 
 Enum: 196
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 55 
-4294967295 | 4294967295 
+WeaponProficiency | 55 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3578,13 +3971,15 @@ Prereq Code | Arg
 
 Enum: 197
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 56 
-4294967295 | 4294967295 
+WeaponProficiency | 56 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3596,13 +3991,15 @@ Prereq Code | Arg
 
 Enum: 198
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 57 
-4294967295 | 4294967295 
+WeaponProficiency | 57 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3614,13 +4011,15 @@ Prereq Code | Arg
 
 Enum: 199
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 58 
-4294967295 | 4294967295 
+WeaponProficiency | 58 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3632,13 +4031,15 @@ Prereq Code | Arg
 
 Enum: 200
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 59 
-4294967295 | 4294967295 
+WeaponProficiency | 59 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3650,13 +4051,15 @@ Prereq Code | Arg
 
 Enum: 201
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 60 
-4294967295 | 4294967295 
+WeaponProficiency | 60 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3668,13 +4071,15 @@ Prereq Code | Arg
 
 Enum: 202
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 61 
-4294967295 | 4294967295 
+WeaponProficiency | 61 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3686,13 +4091,15 @@ Prereq Code | Arg
 
 Enum: 203
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 62 
-4294967295 | 4294967295 
+WeaponProficiency | 62 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3704,13 +4111,15 @@ Prereq Code | Arg
 
 Enum: 204
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 63 
-4294967295 | 4294967295 
+WeaponProficiency | 63 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3722,13 +4131,15 @@ Prereq Code | Arg
 
 Enum: 205
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 64 
-4294967295 | 4294967295 
+WeaponProficiency | 64 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3740,13 +4151,15 @@ Prereq Code | Arg
 
 Enum: 206
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 65 
-4294967295 | 4294967295 
+WeaponProficiency | 65 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3758,13 +4171,15 @@ Prereq Code | Arg
 
 Enum: 207
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 66 
-4294967295 | 4294967295 
+WeaponProficiency | 66 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3776,13 +4191,15 @@ Prereq Code | Arg
 
 Enum: 208
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 67 
-4294967295 | 4294967295 
+WeaponProficiency | 67 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3794,13 +4211,15 @@ Prereq Code | Arg
 
 Enum: 209
 
+Property Bitmap: 1296
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 68 
-4294967295 | 4294967295 
+WeaponProficiency | 68 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3812,13 +4231,15 @@ Prereq Code | Arg
 
 Enum: 210
 
+Property Bitmap: 1298
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 8 
-4294967292 | 69 
-4294967295 | 4294967295 
+WeaponProficiency | 69 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3830,13 +4251,15 @@ Prereq Code | Arg
 
 Enum: 211
 
+Property Bitmap: 146
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 3 | 13 
 1013 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3848,13 +4271,15 @@ Prereq Code | Arg
 
 Enum: 212
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 3 | 13 
 1013 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3866,13 +4291,15 @@ Prereq Code | Arg
 
 Enum: 213
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 13 
 1220 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3884,11 +4311,13 @@ Prereq Code | Arg
 
 Enum: 214
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3902,13 +4331,15 @@ Prereq Code | Arg
 
 Enum: 215
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 0 | 13 
 1268 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3920,11 +4351,13 @@ Prereq Code | Arg
 
 Enum: 216
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3938,13 +4371,15 @@ Prereq Code | Arg
 
 Enum: 217
 
+Property Bitmap: 144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 3 | 13 
 1013 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3956,13 +4391,15 @@ Prereq Code | Arg
 
 Enum: 218
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1345 | 1 
 266 | 6 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3974,12 +4411,14 @@ Prereq Code | Arg
 
 Enum: 219
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967293 | 1 
-4294967295 | 4294967295 
+TurnUndead | 1 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -3992,11 +4431,13 @@ Prereq Code | Arg
 
 Enum: 220
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4010,11 +4451,13 @@ Prereq Code | Arg
 
 Enum: 221
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4028,12 +4471,14 @@ Prereq Code | Arg
 
 Enum: 222
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967289 | 5 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4046,11 +4491,13 @@ Prereq Code | Arg
 
 Enum: 223
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4064,11 +4511,13 @@ Prereq Code | Arg
 
 Enum: 224
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4082,11 +4531,13 @@ Prereq Code | Arg
 
 Enum: 225
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4100,11 +4551,13 @@ Prereq Code | Arg
 
 Enum: 226
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4118,6 +4571,8 @@ Prereq Code | Arg
 
 Enum: 227
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -4126,7 +4581,7 @@ Prereq Code | Arg
 1267 | 1 
 1272 | 1 
 266 | 6 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4136,11 +4591,13 @@ Prereq Code | Arg
 
 Enum: 228
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4154,11 +4611,13 @@ Prereq Code | Arg
 
 Enum: 229
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4172,11 +4631,13 @@ Prereq Code | Arg
 
 Enum: 230
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4190,11 +4651,13 @@ Prereq Code | Arg
 
 Enum: 231
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4208,11 +4671,13 @@ Prereq Code | Arg
 
 Enum: 232
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4226,11 +4691,13 @@ Prereq Code | Arg
 
 Enum: 233
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4244,11 +4711,13 @@ Prereq Code | Arg
 
 Enum: 234
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4262,11 +4731,13 @@ Prereq Code | Arg
 
 Enum: 235
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4280,11 +4751,13 @@ Prereq Code | Arg
 
 Enum: 236
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4298,11 +4771,13 @@ Prereq Code | Arg
 
 Enum: 237
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4316,11 +4791,13 @@ Prereq Code | Arg
 
 Enum: 238
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4334,11 +4811,13 @@ Prereq Code | Arg
 
 Enum: 239
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4352,11 +4831,13 @@ Prereq Code | Arg
 
 Enum: 240
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4370,11 +4851,13 @@ Prereq Code | Arg
 
 Enum: 241
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4388,11 +4871,13 @@ Prereq Code | Arg
 
 Enum: 242
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4406,11 +4891,13 @@ Prereq Code | Arg
 
 Enum: 243
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4424,11 +4911,13 @@ Prereq Code | Arg
 
 Enum: 244
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4442,11 +4931,13 @@ Prereq Code | Arg
 
 Enum: 245
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4460,11 +4951,13 @@ Prereq Code | Arg
 
 Enum: 246
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4478,11 +4971,13 @@ Prereq Code | Arg
 
 Enum: 247
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4496,11 +4991,13 @@ Prereq Code | Arg
 
 Enum: 248
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4514,11 +5011,13 @@ Prereq Code | Arg
 
 Enum: 249
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4532,11 +5031,13 @@ Prereq Code | Arg
 
 Enum: 250
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4550,11 +5051,13 @@ Prereq Code | Arg
 
 Enum: 251
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4568,11 +5071,13 @@ Prereq Code | Arg
 
 Enum: 252
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4586,11 +5091,13 @@ Prereq Code | Arg
 
 Enum: 253
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4604,11 +5111,13 @@ Prereq Code | Arg
 
 Enum: 254
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4622,11 +5131,13 @@ Prereq Code | Arg
 
 Enum: 255
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4640,11 +5151,13 @@ Prereq Code | Arg
 
 Enum: 256
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4658,11 +5171,13 @@ Prereq Code | Arg
 
 Enum: 257
 
+Property Bitmap: 2304
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4676,11 +5191,13 @@ Prereq Code | Arg
 
 Enum: 258
 
+Property Bitmap: 2306
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4694,11 +5211,13 @@ Prereq Code | Arg
 
 Enum: 259
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4712,13 +5231,15 @@ Prereq Code | Arg
 
 Enum: 260
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 13 
 1024 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4730,12 +5251,14 @@ Prereq Code | Arg
 
 Enum: 261
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1262 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4748,11 +5271,13 @@ Prereq Code | Arg
 
 Enum: 262
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4766,13 +5291,15 @@ Prereq Code | Arg
 
 Enum: 263
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4 | 13 
 10 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4784,11 +5311,13 @@ Prereq Code | Arg
 
 Enum: 264
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4802,11 +5331,13 @@ Prereq Code | Arg
 
 Enum: 265
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4820,11 +5351,13 @@ Prereq Code | Arg
 
 Enum: 266
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4838,11 +5371,13 @@ Prereq Code | Arg
 
 Enum: 267
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4856,12 +5391,14 @@ Prereq Code | Arg
 
 Enum: 268
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 0 | 13 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4874,12 +5411,14 @@ Prereq Code | Arg
 
 Enum: 269
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1267 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4892,12 +5431,14 @@ Prereq Code | Arg
 
 Enum: 270
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4910,11 +5451,13 @@ Prereq Code | Arg
 
 Enum: 271
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4928,13 +5471,15 @@ Prereq Code | Arg
 
 Enum: 272
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 13 
 1267 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4946,12 +5491,14 @@ Prereq Code | Arg
 
 Enum: 273
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967286 | 0 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4964,12 +5511,14 @@ Prereq Code | Arg
 
 Enum: 274
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1262 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -4982,11 +5531,13 @@ Prereq Code | Arg
 
 Enum: 275
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5000,12 +5551,14 @@ Prereq Code | Arg
 
 Enum: 276
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 1 
-4294967295 | 4294967295 
+MinCasterLevel | 1 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5018,11 +5571,13 @@ Prereq Code | Arg
 
 Enum: 277
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5036,11 +5591,13 @@ Prereq Code | Arg
 
 Enum: 278
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5054,6 +5611,8 @@ Prereq Code | Arg
 
 Enum: 279
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -5062,7 +5621,7 @@ Prereq Code | Arg
 1267 | 1 
 1024 | 1 
 1260 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5072,11 +5631,13 @@ Prereq Code | Arg
 
 Enum: 280
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5090,11 +5651,13 @@ Prereq Code | Arg
 
 Enum: 281
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5108,11 +5671,13 @@ Prereq Code | Arg
 
 Enum: 282
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5126,11 +5691,13 @@ Prereq Code | Arg
 
 Enum: 283
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5144,11 +5711,13 @@ Prereq Code | Arg
 
 Enum: 284
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5162,11 +5731,13 @@ Prereq Code | Arg
 
 Enum: 285
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5180,11 +5751,13 @@ Prereq Code | Arg
 
 Enum: 286
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5198,11 +5771,13 @@ Prereq Code | Arg
 
 Enum: 287
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5216,11 +5791,13 @@ Prereq Code | Arg
 
 Enum: 288
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5234,11 +5811,13 @@ Prereq Code | Arg
 
 Enum: 289
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5252,11 +5831,13 @@ Prereq Code | Arg
 
 Enum: 290
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5270,11 +5851,13 @@ Prereq Code | Arg
 
 Enum: 291
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5288,11 +5871,13 @@ Prereq Code | Arg
 
 Enum: 292
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5306,11 +5891,13 @@ Prereq Code | Arg
 
 Enum: 293
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5324,11 +5911,13 @@ Prereq Code | Arg
 
 Enum: 294
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5342,11 +5931,13 @@ Prereq Code | Arg
 
 Enum: 295
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5360,11 +5951,13 @@ Prereq Code | Arg
 
 Enum: 296
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5378,11 +5971,13 @@ Prereq Code | Arg
 
 Enum: 297
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5396,11 +5991,13 @@ Prereq Code | Arg
 
 Enum: 298
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5414,11 +6011,13 @@ Prereq Code | Arg
 
 Enum: 299
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5432,11 +6031,13 @@ Prereq Code | Arg
 
 Enum: 300
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5450,11 +6051,13 @@ Prereq Code | Arg
 
 Enum: 301
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5468,11 +6071,13 @@ Prereq Code | Arg
 
 Enum: 302
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5486,11 +6091,13 @@ Prereq Code | Arg
 
 Enum: 303
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5504,11 +6111,13 @@ Prereq Code | Arg
 
 Enum: 304
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5522,11 +6131,13 @@ Prereq Code | Arg
 
 Enum: 305
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5540,11 +6151,13 @@ Prereq Code | Arg
 
 Enum: 306
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5558,11 +6171,13 @@ Prereq Code | Arg
 
 Enum: 307
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5576,11 +6191,13 @@ Prereq Code | Arg
 
 Enum: 308
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5594,11 +6211,13 @@ Prereq Code | Arg
 
 Enum: 309
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5612,11 +6231,13 @@ Prereq Code | Arg
 
 Enum: 310
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5630,11 +6251,13 @@ Prereq Code | Arg
 
 Enum: 311
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5648,11 +6271,13 @@ Prereq Code | Arg
 
 Enum: 312
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5666,11 +6291,13 @@ Prereq Code | Arg
 
 Enum: 313
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5684,11 +6311,13 @@ Prereq Code | Arg
 
 Enum: 314
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5702,11 +6331,13 @@ Prereq Code | Arg
 
 Enum: 315
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5720,11 +6351,13 @@ Prereq Code | Arg
 
 Enum: 316
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5738,11 +6371,13 @@ Prereq Code | Arg
 
 Enum: 317
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5756,11 +6391,13 @@ Prereq Code | Arg
 
 Enum: 318
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5774,11 +6411,13 @@ Prereq Code | Arg
 
 Enum: 319
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5792,11 +6431,13 @@ Prereq Code | Arg
 
 Enum: 320
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5810,11 +6451,13 @@ Prereq Code | Arg
 
 Enum: 321
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5828,11 +6471,13 @@ Prereq Code | Arg
 
 Enum: 322
 
+Property Bitmap: 4354
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5846,11 +6491,13 @@ Prereq Code | Arg
 
 Enum: 323
 
+Property Bitmap: 4352
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5864,6 +6511,8 @@ Prereq Code | Arg
 
 Enum: 324
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -5871,7 +6520,7 @@ Prereq Code | Arg
 1 | 15 
 1023 | 1 
 1220 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5882,11 +6531,13 @@ Prereq Code | Arg
 
 Enum: 325
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5900,11 +6551,13 @@ Prereq Code | Arg
 
 Enum: 326
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5918,11 +6571,13 @@ Prereq Code | Arg
 
 Enum: 327
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5936,11 +6591,13 @@ Prereq Code | Arg
 
 Enum: 328
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5954,11 +6611,13 @@ Prereq Code | Arg
 
 Enum: 329
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5972,11 +6631,13 @@ Prereq Code | Arg
 
 Enum: 330
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -5990,11 +6651,13 @@ Prereq Code | Arg
 
 Enum: 331
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6008,11 +6671,13 @@ Prereq Code | Arg
 
 Enum: 332
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6026,11 +6691,13 @@ Prereq Code | Arg
 
 Enum: 333
 
+Property Bitmap: 131074
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6044,11 +6711,13 @@ Prereq Code | Arg
 
 Enum: 334
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6062,13 +6731,15 @@ Prereq Code | Arg
 
 Enum: 335
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1262 | 1 
 1274 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6080,6 +6751,8 @@ Prereq Code | Arg
 
 Enum: 336
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -6088,7 +6761,7 @@ Prereq Code | Arg
 1024 | 1 
 1260 | 1 
 266 | 4 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6098,11 +6771,13 @@ Prereq Code | Arg
 
 Enum: 337
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6116,11 +6791,13 @@ Prereq Code | Arg
 
 Enum: 338
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6134,6 +6811,8 @@ Prereq Code | Arg
 
 Enum: 339
 
+Property Bitmap: 48
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -6142,7 +6821,7 @@ Prereq Code | Arg
 1220 | 1 
 4 | 13 
 266 | 8 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6152,13 +6831,15 @@ Prereq Code | Arg
 
 Enum: 340
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 0 | 13 
 1268 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6170,11 +6851,13 @@ Prereq Code | Arg
 
 Enum: 341
 
+Property Bitmap: 1
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6188,11 +6871,13 @@ Prereq Code | Arg
 
 Enum: 342
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6206,11 +6891,13 @@ Prereq Code | Arg
 
 Enum: 343
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6224,12 +6911,14 @@ Prereq Code | Arg
 
 Enum: 344
 
+Property Bitmap: 18
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1262 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6242,12 +6931,14 @@ Prereq Code | Arg
 
 Enum: 345
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 15 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6260,13 +6951,15 @@ Prereq Code | Arg
 
 Enum: 346
 
+Property Bitmap: 16
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 1 | 15 
 1345 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6278,13 +6971,15 @@ Prereq Code | Arg
 
 Enum: 347
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 0 
-4294967295 | 4294967295 
+WeaponProficiency | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6296,12 +6991,14 @@ Prereq Code | Arg
 
 Enum: 348
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6314,12 +7011,14 @@ Prereq Code | Arg
 
 Enum: 349
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6332,13 +7031,15 @@ Prereq Code | Arg
 
 Enum: 350
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 3 
-4294967295 | 4294967295 
+WeaponProficiency | 3 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6350,13 +7051,15 @@ Prereq Code | Arg
 
 Enum: 351
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 4 
-4294967295 | 4294967295 
+WeaponProficiency | 4 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6368,13 +7071,15 @@ Prereq Code | Arg
 
 Enum: 352
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 5 
-4294967295 | 4294967295 
+WeaponProficiency | 5 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6386,13 +7091,15 @@ Prereq Code | Arg
 
 Enum: 353
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 6 
-4294967295 | 4294967295 
+WeaponProficiency | 6 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6404,13 +7111,15 @@ Prereq Code | Arg
 
 Enum: 354
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 7 
-4294967295 | 4294967295 
+WeaponProficiency | 7 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6422,13 +7131,15 @@ Prereq Code | Arg
 
 Enum: 355
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 8 
-4294967295 | 4294967295 
+WeaponProficiency | 8 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6440,13 +7151,15 @@ Prereq Code | Arg
 
 Enum: 356
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 9 
-4294967295 | 4294967295 
+WeaponProficiency | 9 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6458,13 +7171,15 @@ Prereq Code | Arg
 
 Enum: 357
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 10 
-4294967295 | 4294967295 
+WeaponProficiency | 10 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6476,13 +7191,15 @@ Prereq Code | Arg
 
 Enum: 358
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 11 
-4294967295 | 4294967295 
+WeaponProficiency | 11 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6494,13 +7211,15 @@ Prereq Code | Arg
 
 Enum: 359
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 12 
-4294967295 | 4294967295 
+WeaponProficiency | 12 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6512,13 +7231,15 @@ Prereq Code | Arg
 
 Enum: 360
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 13 
-4294967295 | 4294967295 
+WeaponProficiency | 13 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6530,13 +7251,15 @@ Prereq Code | Arg
 
 Enum: 361
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 14 
-4294967295 | 4294967295 
+WeaponProficiency | 14 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6548,13 +7271,15 @@ Prereq Code | Arg
 
 Enum: 362
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 15 
-4294967295 | 4294967295 
+WeaponProficiency | 15 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6566,13 +7291,15 @@ Prereq Code | Arg
 
 Enum: 363
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 16 
-4294967295 | 4294967295 
+WeaponProficiency | 16 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6584,13 +7311,15 @@ Prereq Code | Arg
 
 Enum: 364
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 17 
-4294967295 | 4294967295 
+WeaponProficiency | 17 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6602,13 +7331,15 @@ Prereq Code | Arg
 
 Enum: 365
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 18 
-4294967295 | 4294967295 
+WeaponProficiency | 18 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6620,13 +7351,15 @@ Prereq Code | Arg
 
 Enum: 366
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 19 
-4294967295 | 4294967295 
+WeaponProficiency | 19 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6638,13 +7371,15 @@ Prereq Code | Arg
 
 Enum: 367
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 20 
-4294967295 | 4294967295 
+WeaponProficiency | 20 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6656,13 +7391,15 @@ Prereq Code | Arg
 
 Enum: 368
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 21 
-4294967295 | 4294967295 
+WeaponProficiency | 21 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6674,13 +7411,15 @@ Prereq Code | Arg
 
 Enum: 369
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 22 
-4294967295 | 4294967295 
+WeaponProficiency | 22 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6692,13 +7431,15 @@ Prereq Code | Arg
 
 Enum: 370
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 23 
-4294967295 | 4294967295 
+WeaponProficiency | 23 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6710,13 +7451,15 @@ Prereq Code | Arg
 
 Enum: 371
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 24 
-4294967295 | 4294967295 
+WeaponProficiency | 24 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6728,13 +7471,15 @@ Prereq Code | Arg
 
 Enum: 372
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 25 
-4294967295 | 4294967295 
+WeaponProficiency | 25 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6746,13 +7491,15 @@ Prereq Code | Arg
 
 Enum: 373
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 26 
-4294967295 | 4294967295 
+WeaponProficiency | 26 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6764,13 +7511,15 @@ Prereq Code | Arg
 
 Enum: 374
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 27 
-4294967295 | 4294967295 
+WeaponProficiency | 27 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6782,13 +7531,15 @@ Prereq Code | Arg
 
 Enum: 375
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 28 
-4294967295 | 4294967295 
+WeaponProficiency | 28 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6800,13 +7551,15 @@ Prereq Code | Arg
 
 Enum: 376
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 29 
-4294967295 | 4294967295 
+WeaponProficiency | 29 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6818,13 +7571,15 @@ Prereq Code | Arg
 
 Enum: 377
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 30 
-4294967295 | 4294967295 
+WeaponProficiency | 30 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6836,13 +7591,15 @@ Prereq Code | Arg
 
 Enum: 378
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 31 
-4294967295 | 4294967295 
+WeaponProficiency | 31 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6854,13 +7611,15 @@ Prereq Code | Arg
 
 Enum: 379
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 32 
-4294967295 | 4294967295 
+WeaponProficiency | 32 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6872,13 +7631,15 @@ Prereq Code | Arg
 
 Enum: 380
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 33 
-4294967295 | 4294967295 
+WeaponProficiency | 33 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6890,13 +7651,15 @@ Prereq Code | Arg
 
 Enum: 381
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 34 
-4294967295 | 4294967295 
+WeaponProficiency | 34 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6908,13 +7671,15 @@ Prereq Code | Arg
 
 Enum: 382
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 35 
-4294967295 | 4294967295 
+WeaponProficiency | 35 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6926,13 +7691,15 @@ Prereq Code | Arg
 
 Enum: 383
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 36 
-4294967295 | 4294967295 
+WeaponProficiency | 36 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6944,13 +7711,15 @@ Prereq Code | Arg
 
 Enum: 384
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 37 
-4294967295 | 4294967295 
+WeaponProficiency | 37 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6962,13 +7731,15 @@ Prereq Code | Arg
 
 Enum: 385
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 38 
-4294967295 | 4294967295 
+WeaponProficiency | 38 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6980,13 +7751,15 @@ Prereq Code | Arg
 
 Enum: 386
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 39 
-4294967295 | 4294967295 
+WeaponProficiency | 39 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -6998,13 +7771,15 @@ Prereq Code | Arg
 
 Enum: 387
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 40 
-4294967295 | 4294967295 
+WeaponProficiency | 40 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7016,13 +7791,15 @@ Prereq Code | Arg
 
 Enum: 388
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 41 
-4294967295 | 4294967295 
+WeaponProficiency | 41 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7034,13 +7811,15 @@ Prereq Code | Arg
 
 Enum: 389
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 42 
-4294967295 | 4294967295 
+WeaponProficiency | 42 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7052,13 +7831,15 @@ Prereq Code | Arg
 
 Enum: 390
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 43 
-4294967295 | 4294967295 
+WeaponProficiency | 43 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7070,13 +7851,15 @@ Prereq Code | Arg
 
 Enum: 391
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 44 
-4294967295 | 4294967295 
+WeaponProficiency | 44 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7088,13 +7871,15 @@ Prereq Code | Arg
 
 Enum: 392
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 45 
-4294967295 | 4294967295 
+WeaponProficiency | 45 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7106,13 +7891,15 @@ Prereq Code | Arg
 
 Enum: 393
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 46 
-4294967295 | 4294967295 
+WeaponProficiency | 46 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7124,13 +7911,15 @@ Prereq Code | Arg
 
 Enum: 394
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 47 
-4294967295 | 4294967295 
+WeaponProficiency | 47 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7142,13 +7931,15 @@ Prereq Code | Arg
 
 Enum: 395
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 48 
-4294967295 | 4294967295 
+WeaponProficiency | 48 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7160,13 +7951,15 @@ Prereq Code | Arg
 
 Enum: 396
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 49 
-4294967295 | 4294967295 
+WeaponProficiency | 49 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7178,13 +7971,15 @@ Prereq Code | Arg
 
 Enum: 397
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 50 
-4294967295 | 4294967295 
+WeaponProficiency | 50 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7196,13 +7991,15 @@ Prereq Code | Arg
 
 Enum: 398
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 51 
-4294967295 | 4294967295 
+WeaponProficiency | 51 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7214,13 +8011,15 @@ Prereq Code | Arg
 
 Enum: 399
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 52 
-4294967295 | 4294967295 
+WeaponProficiency | 52 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7232,13 +8031,15 @@ Prereq Code | Arg
 
 Enum: 400
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 53 
-4294967295 | 4294967295 
+WeaponProficiency | 53 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7250,13 +8051,15 @@ Prereq Code | Arg
 
 Enum: 401
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 54 
-4294967295 | 4294967295 
+WeaponProficiency | 54 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7268,13 +8071,15 @@ Prereq Code | Arg
 
 Enum: 402
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 55 
-4294967295 | 4294967295 
+WeaponProficiency | 55 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7286,13 +8091,15 @@ Prereq Code | Arg
 
 Enum: 403
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 56 
-4294967295 | 4294967295 
+WeaponProficiency | 56 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7304,13 +8111,15 @@ Prereq Code | Arg
 
 Enum: 404
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 57 
-4294967295 | 4294967295 
+WeaponProficiency | 57 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7322,13 +8131,15 @@ Prereq Code | Arg
 
 Enum: 405
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 58 
-4294967295 | 4294967295 
+WeaponProficiency | 58 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7340,13 +8151,15 @@ Prereq Code | Arg
 
 Enum: 406
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 59 
-4294967295 | 4294967295 
+WeaponProficiency | 59 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7358,13 +8171,15 @@ Prereq Code | Arg
 
 Enum: 407
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 60 
-4294967295 | 4294967295 
+WeaponProficiency | 60 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7376,13 +8191,15 @@ Prereq Code | Arg
 
 Enum: 408
 
+Property Bitmap: 8464
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 61 
-4294967295 | 4294967295 
+WeaponProficiency | 61 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7394,13 +8211,15 @@ Prereq Code | Arg
 
 Enum: 409
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 62 
-4294967295 | 4294967295 
+WeaponProficiency | 62 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7412,13 +8231,15 @@ Prereq Code | Arg
 
 Enum: 410
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 63 
-4294967295 | 4294967295 
+WeaponProficiency | 63 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7430,13 +8251,15 @@ Prereq Code | Arg
 
 Enum: 411
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 64 
-4294967295 | 4294967295 
+WeaponProficiency | 64 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7448,13 +8271,15 @@ Prereq Code | Arg
 
 Enum: 412
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 65 
-4294967295 | 4294967295 
+WeaponProficiency | 65 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7466,13 +8291,15 @@ Prereq Code | Arg
 
 Enum: 413
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 66 
-4294967295 | 4294967295 
+WeaponProficiency | 66 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7484,13 +8311,15 @@ Prereq Code | Arg
 
 Enum: 414
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 67 
-4294967295 | 4294967295 
+WeaponProficiency | 67 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7502,13 +8331,15 @@ Prereq Code | Arg
 
 Enum: 415
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 68 
-4294967295 | 4294967295 
+WeaponProficiency | 68 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7520,13 +8351,15 @@ Prereq Code | Arg
 
 Enum: 416
 
+Property Bitmap: 8466
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 69 
-4294967295 | 4294967295 
+WeaponProficiency | 69 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7538,13 +8371,15 @@ Prereq Code | Arg
 
 Enum: 417
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 0 
-4294967295 | 4294967295 
+WeaponProficiency | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7556,12 +8391,14 @@ Prereq Code | Arg
 
 Enum: 418
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7574,12 +8411,14 @@ Prereq Code | Arg
 
 Enum: 419
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7592,13 +8431,15 @@ Prereq Code | Arg
 
 Enum: 420
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 3 
-4294967295 | 4294967295 
+WeaponProficiency | 3 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7610,13 +8451,15 @@ Prereq Code | Arg
 
 Enum: 421
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 4 
-4294967295 | 4294967295 
+WeaponProficiency | 4 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7628,13 +8471,15 @@ Prereq Code | Arg
 
 Enum: 422
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 5 
-4294967295 | 4294967295 
+WeaponProficiency | 5 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7646,13 +8491,15 @@ Prereq Code | Arg
 
 Enum: 423
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 6 
-4294967295 | 4294967295 
+WeaponProficiency | 6 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7664,13 +8511,15 @@ Prereq Code | Arg
 
 Enum: 424
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 7 
-4294967295 | 4294967295 
+WeaponProficiency | 7 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7682,13 +8531,15 @@ Prereq Code | Arg
 
 Enum: 425
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 8 
-4294967295 | 4294967295 
+WeaponProficiency | 8 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7700,13 +8551,15 @@ Prereq Code | Arg
 
 Enum: 426
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 9 
-4294967295 | 4294967295 
+WeaponProficiency | 9 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7718,13 +8571,15 @@ Prereq Code | Arg
 
 Enum: 427
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 10 
-4294967295 | 4294967295 
+WeaponProficiency | 10 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7736,13 +8591,15 @@ Prereq Code | Arg
 
 Enum: 428
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 11 
-4294967295 | 4294967295 
+WeaponProficiency | 11 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7754,13 +8611,15 @@ Prereq Code | Arg
 
 Enum: 429
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 12 
-4294967295 | 4294967295 
+WeaponProficiency | 12 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7772,13 +8631,15 @@ Prereq Code | Arg
 
 Enum: 430
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 13 
-4294967295 | 4294967295 
+WeaponProficiency | 13 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7790,13 +8651,15 @@ Prereq Code | Arg
 
 Enum: 431
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 14 
-4294967295 | 4294967295 
+WeaponProficiency | 14 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7808,13 +8671,15 @@ Prereq Code | Arg
 
 Enum: 432
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 15 
-4294967295 | 4294967295 
+WeaponProficiency | 15 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7826,13 +8691,15 @@ Prereq Code | Arg
 
 Enum: 433
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 16 
-4294967295 | 4294967295 
+WeaponProficiency | 16 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7844,13 +8711,15 @@ Prereq Code | Arg
 
 Enum: 434
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 17 
-4294967295 | 4294967295 
+WeaponProficiency | 17 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7862,13 +8731,15 @@ Prereq Code | Arg
 
 Enum: 435
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 18 
-4294967295 | 4294967295 
+WeaponProficiency | 18 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7880,13 +8751,15 @@ Prereq Code | Arg
 
 Enum: 436
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 19 
-4294967295 | 4294967295 
+WeaponProficiency | 19 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7898,13 +8771,15 @@ Prereq Code | Arg
 
 Enum: 437
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 20 
-4294967295 | 4294967295 
+WeaponProficiency | 20 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7916,13 +8791,15 @@ Prereq Code | Arg
 
 Enum: 438
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 21 
-4294967295 | 4294967295 
+WeaponProficiency | 21 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7934,13 +8811,15 @@ Prereq Code | Arg
 
 Enum: 439
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 22 
-4294967295 | 4294967295 
+WeaponProficiency | 22 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7952,13 +8831,15 @@ Prereq Code | Arg
 
 Enum: 440
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 23 
-4294967295 | 4294967295 
+WeaponProficiency | 23 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7970,13 +8851,15 @@ Prereq Code | Arg
 
 Enum: 441
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 24 
-4294967295 | 4294967295 
+WeaponProficiency | 24 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -7988,13 +8871,15 @@ Prereq Code | Arg
 
 Enum: 442
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 25 
-4294967295 | 4294967295 
+WeaponProficiency | 25 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8006,13 +8891,15 @@ Prereq Code | Arg
 
 Enum: 443
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 26 
-4294967295 | 4294967295 
+WeaponProficiency | 26 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8024,13 +8911,15 @@ Prereq Code | Arg
 
 Enum: 444
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 27 
-4294967295 | 4294967295 
+WeaponProficiency | 27 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8042,13 +8931,15 @@ Prereq Code | Arg
 
 Enum: 445
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 28 
-4294967295 | 4294967295 
+WeaponProficiency | 28 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8060,13 +8951,15 @@ Prereq Code | Arg
 
 Enum: 446
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 29 
-4294967295 | 4294967295 
+WeaponProficiency | 29 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8078,13 +8971,15 @@ Prereq Code | Arg
 
 Enum: 447
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 30 
-4294967295 | 4294967295 
+WeaponProficiency | 30 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8096,13 +8991,15 @@ Prereq Code | Arg
 
 Enum: 448
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 31 
-4294967295 | 4294967295 
+WeaponProficiency | 31 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8114,13 +9011,15 @@ Prereq Code | Arg
 
 Enum: 449
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 32 
-4294967295 | 4294967295 
+WeaponProficiency | 32 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8132,13 +9031,15 @@ Prereq Code | Arg
 
 Enum: 450
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 33 
-4294967295 | 4294967295 
+WeaponProficiency | 33 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8150,13 +9051,15 @@ Prereq Code | Arg
 
 Enum: 451
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 34 
-4294967295 | 4294967295 
+WeaponProficiency | 34 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8168,13 +9071,15 @@ Prereq Code | Arg
 
 Enum: 452
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 35 
-4294967295 | 4294967295 
+WeaponProficiency | 35 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8186,13 +9091,15 @@ Prereq Code | Arg
 
 Enum: 453
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 36 
-4294967295 | 4294967295 
+WeaponProficiency | 36 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8204,13 +9111,15 @@ Prereq Code | Arg
 
 Enum: 454
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 37 
-4294967295 | 4294967295 
+WeaponProficiency | 37 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8222,13 +9131,15 @@ Prereq Code | Arg
 
 Enum: 455
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 38 
-4294967295 | 4294967295 
+WeaponProficiency | 38 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8240,13 +9151,15 @@ Prereq Code | Arg
 
 Enum: 456
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 39 
-4294967295 | 4294967295 
+WeaponProficiency | 39 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8258,13 +9171,15 @@ Prereq Code | Arg
 
 Enum: 457
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 40 
-4294967295 | 4294967295 
+WeaponProficiency | 40 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8276,13 +9191,15 @@ Prereq Code | Arg
 
 Enum: 458
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 41 
-4294967295 | 4294967295 
+WeaponProficiency | 41 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8294,13 +9211,15 @@ Prereq Code | Arg
 
 Enum: 459
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 42 
-4294967295 | 4294967295 
+WeaponProficiency | 42 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8312,13 +9231,15 @@ Prereq Code | Arg
 
 Enum: 460
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 43 
-4294967295 | 4294967295 
+WeaponProficiency | 43 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8330,13 +9251,15 @@ Prereq Code | Arg
 
 Enum: 461
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 44 
-4294967295 | 4294967295 
+WeaponProficiency | 44 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8348,13 +9271,15 @@ Prereq Code | Arg
 
 Enum: 462
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 45 
-4294967295 | 4294967295 
+WeaponProficiency | 45 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8366,13 +9291,15 @@ Prereq Code | Arg
 
 Enum: 463
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 46 
-4294967295 | 4294967295 
+WeaponProficiency | 46 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8384,13 +9311,15 @@ Prereq Code | Arg
 
 Enum: 464
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 47 
-4294967295 | 4294967295 
+WeaponProficiency | 47 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8402,13 +9331,15 @@ Prereq Code | Arg
 
 Enum: 465
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 48 
-4294967295 | 4294967295 
+WeaponProficiency | 48 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8420,13 +9351,15 @@ Prereq Code | Arg
 
 Enum: 466
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 49 
-4294967295 | 4294967295 
+WeaponProficiency | 49 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8438,13 +9371,15 @@ Prereq Code | Arg
 
 Enum: 467
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 50 
-4294967295 | 4294967295 
+WeaponProficiency | 50 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8456,13 +9391,15 @@ Prereq Code | Arg
 
 Enum: 468
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 51 
-4294967295 | 4294967295 
+WeaponProficiency | 51 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8474,13 +9411,15 @@ Prereq Code | Arg
 
 Enum: 469
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 52 
-4294967295 | 4294967295 
+WeaponProficiency | 52 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8492,13 +9431,15 @@ Prereq Code | Arg
 
 Enum: 470
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 53 
-4294967295 | 4294967295 
+WeaponProficiency | 53 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8510,13 +9451,15 @@ Prereq Code | Arg
 
 Enum: 471
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 54 
-4294967295 | 4294967295 
+WeaponProficiency | 54 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8528,13 +9471,15 @@ Prereq Code | Arg
 
 Enum: 472
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 55 
-4294967295 | 4294967295 
+WeaponProficiency | 55 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8546,13 +9491,15 @@ Prereq Code | Arg
 
 Enum: 473
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 56 
-4294967295 | 4294967295 
+WeaponProficiency | 56 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8564,13 +9511,15 @@ Prereq Code | Arg
 
 Enum: 474
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 57 
-4294967295 | 4294967295 
+WeaponProficiency | 57 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8582,13 +9531,15 @@ Prereq Code | Arg
 
 Enum: 475
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 58 
-4294967295 | 4294967295 
+WeaponProficiency | 58 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8600,13 +9551,15 @@ Prereq Code | Arg
 
 Enum: 476
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 59 
-4294967295 | 4294967295 
+WeaponProficiency | 59 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8618,13 +9571,15 @@ Prereq Code | Arg
 
 Enum: 477
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 60 
-4294967295 | 4294967295 
+WeaponProficiency | 60 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8636,13 +9591,15 @@ Prereq Code | Arg
 
 Enum: 478
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 61 
-4294967295 | 4294967295 
+WeaponProficiency | 61 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8654,13 +9611,15 @@ Prereq Code | Arg
 
 Enum: 479
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 62 
-4294967295 | 4294967295 
+WeaponProficiency | 62 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8672,13 +9631,15 @@ Prereq Code | Arg
 
 Enum: 480
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 63 
-4294967295 | 4294967295 
+WeaponProficiency | 63 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8690,13 +9651,15 @@ Prereq Code | Arg
 
 Enum: 481
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 64 
-4294967295 | 4294967295 
+WeaponProficiency | 64 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8708,13 +9671,15 @@ Prereq Code | Arg
 
 Enum: 482
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 65 
-4294967295 | 4294967295 
+WeaponProficiency | 65 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8726,13 +9691,15 @@ Prereq Code | Arg
 
 Enum: 483
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 66 
-4294967295 | 4294967295 
+WeaponProficiency | 66 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8744,13 +9711,15 @@ Prereq Code | Arg
 
 Enum: 484
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 67 
-4294967295 | 4294967295 
+WeaponProficiency | 67 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8762,13 +9731,15 @@ Prereq Code | Arg
 
 Enum: 485
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 68 
-4294967295 | 4294967295 
+WeaponProficiency | 68 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8780,13 +9751,15 @@ Prereq Code | Arg
 
 Enum: 486
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967292 | 69 
-4294967295 | 4294967295 
+WeaponProficiency | 69 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8798,12 +9771,14 @@ Prereq Code | Arg
 
 Enum: 487
 
+Property Bitmap: 16658
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8816,13 +9791,15 @@ Prereq Code | Arg
 
 Enum: 488
 
+Property Bitmap: 16656
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967294 | 1 
+MinCasterLevel | 1 
 266 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8834,13 +9811,15 @@ Prereq Code | Arg
 
 Enum: 489
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1417 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8852,13 +9831,15 @@ Prereq Code | Arg
 
 Enum: 490
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1418 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8870,13 +9851,15 @@ Prereq Code | Arg
 
 Enum: 491
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1419 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8888,13 +9871,15 @@ Prereq Code | Arg
 
 Enum: 492
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1420 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8906,13 +9891,15 @@ Prereq Code | Arg
 
 Enum: 493
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1421 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8924,13 +9911,15 @@ Prereq Code | Arg
 
 Enum: 494
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1422 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8942,13 +9931,15 @@ Prereq Code | Arg
 
 Enum: 495
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1423 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8960,13 +9951,15 @@ Prereq Code | Arg
 
 Enum: 496
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1424 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8978,13 +9971,15 @@ Prereq Code | Arg
 
 Enum: 497
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1425 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -8996,13 +9991,15 @@ Prereq Code | Arg
 
 Enum: 498
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1426 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9014,13 +10011,15 @@ Prereq Code | Arg
 
 Enum: 499
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1427 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9032,13 +10031,15 @@ Prereq Code | Arg
 
 Enum: 500
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1428 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9050,13 +10051,15 @@ Prereq Code | Arg
 
 Enum: 501
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1429 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9068,13 +10071,15 @@ Prereq Code | Arg
 
 Enum: 502
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1430 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9086,13 +10091,15 @@ Prereq Code | Arg
 
 Enum: 503
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1431 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9104,13 +10111,15 @@ Prereq Code | Arg
 
 Enum: 504
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1432 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9122,13 +10131,15 @@ Prereq Code | Arg
 
 Enum: 505
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1433 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9140,13 +10151,15 @@ Prereq Code | Arg
 
 Enum: 506
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1434 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9158,13 +10171,15 @@ Prereq Code | Arg
 
 Enum: 507
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1435 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9176,13 +10191,15 @@ Prereq Code | Arg
 
 Enum: 508
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1436 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9194,13 +10211,15 @@ Prereq Code | Arg
 
 Enum: 509
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1437 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9212,13 +10231,15 @@ Prereq Code | Arg
 
 Enum: 510
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1438 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9230,13 +10251,15 @@ Prereq Code | Arg
 
 Enum: 511
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1439 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9248,13 +10271,15 @@ Prereq Code | Arg
 
 Enum: 512
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1440 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9266,13 +10291,15 @@ Prereq Code | Arg
 
 Enum: 513
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1441 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9284,13 +10311,15 @@ Prereq Code | Arg
 
 Enum: 514
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1442 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9302,13 +10331,15 @@ Prereq Code | Arg
 
 Enum: 515
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1443 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9320,13 +10351,15 @@ Prereq Code | Arg
 
 Enum: 516
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1444 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9338,13 +10371,15 @@ Prereq Code | Arg
 
 Enum: 517
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1445 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9356,13 +10391,15 @@ Prereq Code | Arg
 
 Enum: 518
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1446 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9374,13 +10411,15 @@ Prereq Code | Arg
 
 Enum: 519
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1447 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9392,13 +10431,15 @@ Prereq Code | Arg
 
 Enum: 520
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1448 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9410,13 +10451,15 @@ Prereq Code | Arg
 
 Enum: 521
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1449 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9428,13 +10471,15 @@ Prereq Code | Arg
 
 Enum: 522
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1450 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9446,13 +10491,15 @@ Prereq Code | Arg
 
 Enum: 523
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1451 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9464,13 +10511,15 @@ Prereq Code | Arg
 
 Enum: 524
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1452 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9482,13 +10531,15 @@ Prereq Code | Arg
 
 Enum: 525
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1453 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9500,13 +10551,15 @@ Prereq Code | Arg
 
 Enum: 526
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1454 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9518,13 +10571,15 @@ Prereq Code | Arg
 
 Enum: 527
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1455 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9536,13 +10591,15 @@ Prereq Code | Arg
 
 Enum: 528
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1456 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9554,13 +10611,15 @@ Prereq Code | Arg
 
 Enum: 529
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1457 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9572,13 +10631,15 @@ Prereq Code | Arg
 
 Enum: 530
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1458 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9590,13 +10651,15 @@ Prereq Code | Arg
 
 Enum: 531
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1459 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9608,13 +10671,15 @@ Prereq Code | Arg
 
 Enum: 532
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1460 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9626,13 +10691,15 @@ Prereq Code | Arg
 
 Enum: 533
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1461 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9644,13 +10711,15 @@ Prereq Code | Arg
 
 Enum: 534
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1462 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9662,13 +10731,15 @@ Prereq Code | Arg
 
 Enum: 535
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1463 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9680,13 +10751,15 @@ Prereq Code | Arg
 
 Enum: 536
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1464 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9698,13 +10771,15 @@ Prereq Code | Arg
 
 Enum: 537
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1465 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9716,13 +10791,15 @@ Prereq Code | Arg
 
 Enum: 538
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1466 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9734,13 +10811,15 @@ Prereq Code | Arg
 
 Enum: 539
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1467 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9752,13 +10831,15 @@ Prereq Code | Arg
 
 Enum: 540
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1468 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9770,13 +10851,15 @@ Prereq Code | Arg
 
 Enum: 541
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1469 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9788,13 +10871,15 @@ Prereq Code | Arg
 
 Enum: 542
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1470 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9806,13 +10891,15 @@ Prereq Code | Arg
 
 Enum: 543
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1471 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9824,13 +10911,15 @@ Prereq Code | Arg
 
 Enum: 544
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1472 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9842,13 +10931,15 @@ Prereq Code | Arg
 
 Enum: 545
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1473 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9860,13 +10951,15 @@ Prereq Code | Arg
 
 Enum: 546
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1474 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9878,13 +10971,15 @@ Prereq Code | Arg
 
 Enum: 547
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1475 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9896,13 +10991,15 @@ Prereq Code | Arg
 
 Enum: 548
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1476 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9914,13 +11011,15 @@ Prereq Code | Arg
 
 Enum: 549
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1477 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9932,13 +11031,15 @@ Prereq Code | Arg
 
 Enum: 550
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1478 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9950,13 +11051,15 @@ Prereq Code | Arg
 
 Enum: 551
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1479 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9968,13 +11071,15 @@ Prereq Code | Arg
 
 Enum: 552
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1480 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -9986,13 +11091,15 @@ Prereq Code | Arg
 
 Enum: 553
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1481 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10004,13 +11111,15 @@ Prereq Code | Arg
 
 Enum: 554
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1482 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10022,13 +11131,15 @@ Prereq Code | Arg
 
 Enum: 555
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1483 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10040,13 +11151,15 @@ Prereq Code | Arg
 
 Enum: 556
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1484 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10058,13 +11171,15 @@ Prereq Code | Arg
 
 Enum: 557
 
+Property Bitmap: 33040
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1485 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10076,13 +11191,15 @@ Prereq Code | Arg
 
 Enum: 558
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1486 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10094,13 +11211,15 @@ Prereq Code | Arg
 
 Enum: 559
 
+Property Bitmap: 33042
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 11 | 4 
 1487 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10111,6 +11230,8 @@ Prereq Code | Arg
 ## Whirlwind Attack
 
 Enum: 560
+
+Property Bitmap: 16
 
 **Prereqs:**
 
@@ -10123,19 +11244,21 @@ Prereq Code | Arg
 1260 | 1 
 266 | 4 
 1336 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 
 
 ## Barbarian Rage
 
 Enum: 561
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 7 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10148,12 +11271,14 @@ Prereq Code | Arg
 
 Enum: 562
 
+Property Bitmap: 10
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10166,12 +11291,14 @@ Prereq Code | Arg
 
 Enum: 563
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 7 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10184,12 +11311,14 @@ Prereq Code | Arg
 
 Enum: 564
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 2 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10202,12 +11331,14 @@ Prereq Code | Arg
 
 Enum: 565
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10220,12 +11351,14 @@ Prereq Code | Arg
 
 Enum: 566
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 6 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10238,12 +11371,14 @@ Prereq Code | Arg
 
 Enum: 567
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10256,12 +11391,14 @@ Prereq Code | Arg
 
 Enum: 568
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 3 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10274,12 +11411,14 @@ Prereq Code | Arg
 
 Enum: 569
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 3 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10292,12 +11431,14 @@ Prereq Code | Arg
 
 Enum: 570
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 2 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10310,12 +11451,14 @@ Prereq Code | Arg
 
 Enum: 571
 
+Property Bitmap: 10
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 5 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10328,12 +11471,14 @@ Prereq Code | Arg
 
 Enum: 572
 
+Property Bitmap: 10
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10346,12 +11491,14 @@ Prereq Code | Arg
 
 Enum: 573
 
+Property Bitmap: 10
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 13 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10364,12 +11511,14 @@ Prereq Code | Arg
 
 Enum: 574
 
+Property Bitmap: 262144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 19 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10382,12 +11531,14 @@ Prereq Code | Arg
 
 Enum: 575
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967293 | 1 
-4294967295 | 4294967295 
+TurnUndead | 1 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10400,12 +11551,14 @@ Prereq Code | Arg
 
 Enum: 576
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 9 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10418,12 +11571,14 @@ Prereq Code | Arg
 
 Enum: 577
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 9 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10436,12 +11591,14 @@ Prereq Code | Arg
 
 Enum: 578
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 9 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10454,12 +11611,14 @@ Prereq Code | Arg
 
 Enum: 579
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 9 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10472,11 +11631,13 @@ Prereq Code | Arg
 
 Enum: 580
 
+Property Bitmap: 80
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10490,11 +11651,13 @@ Prereq Code | Arg
 
 Enum: 581
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10508,12 +11671,14 @@ Prereq Code | Arg
 
 Enum: 582
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10526,12 +11691,14 @@ Prereq Code | Arg
 
 Enum: 583
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10544,12 +11711,14 @@ Prereq Code | Arg
 
 Enum: 584
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10562,12 +11731,14 @@ Prereq Code | Arg
 
 Enum: 585
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 17 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10580,11 +11751,13 @@ Prereq Code | Arg
 
 Enum: 586
 
+Property Bitmap: 4
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10598,12 +11771,14 @@ Prereq Code | Arg
 
 Enum: 587
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967289 | 2 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10616,12 +11791,14 @@ Prereq Code | Arg
 
 Enum: 588
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967290 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10634,12 +11811,14 @@ Prereq Code | Arg
 
 Enum: 589
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 8 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10652,12 +11831,14 @@ Prereq Code | Arg
 
 Enum: 590
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 8 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10670,12 +11851,14 @@ Prereq Code | Arg
 
 Enum: 591
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10688,12 +11871,14 @@ Prereq Code | Arg
 
 Enum: 592
 
+Property Bitmap: 2
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 2 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10706,12 +11891,14 @@ Prereq Code | Arg
 
 Enum: 593
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 3 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10724,12 +11911,14 @@ Prereq Code | Arg
 
 Enum: 594
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 4 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10742,12 +11931,14 @@ Prereq Code | Arg
 
 Enum: 595
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 5 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10760,12 +11951,14 @@ Prereq Code | Arg
 
 Enum: 596
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 9 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10778,12 +11971,14 @@ Prereq Code | Arg
 
 Enum: 597
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 10 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10796,12 +11991,14 @@ Prereq Code | Arg
 
 Enum: 598
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10814,12 +12011,14 @@ Prereq Code | Arg
 
 Enum: 599
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967291 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10832,12 +12031,14 @@ Prereq Code | Arg
 
 Enum: 600
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 3 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10850,12 +12051,14 @@ Prereq Code | Arg
 
 Enum: 601
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 5 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10868,12 +12071,14 @@ Prereq Code | Arg
 
 Enum: 602
 
+Property Bitmap: 262144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 19 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10886,12 +12091,14 @@ Prereq Code | Arg
 
 Enum: 603
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 12 | 10 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10904,12 +12111,14 @@ Prereq Code | Arg
 
 Enum: 604
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10922,12 +12131,14 @@ Prereq Code | Arg
 
 Enum: 605
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10940,12 +12151,14 @@ Prereq Code | Arg
 
 Enum: 606
 
+Property Bitmap: 262144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 19 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10958,12 +12171,14 @@ Prereq Code | Arg
 
 Enum: 607
 
+Property Bitmap: 262144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 19 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10976,12 +12191,14 @@ Prereq Code | Arg
 
 Enum: 608
 
+Property Bitmap: 262144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 19 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -10994,12 +12211,14 @@ Prereq Code | Arg
 
 Enum: 609
 
+Property Bitmap: 262144
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 15 | 19 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11012,12 +12231,14 @@ Prereq Code | Arg
 
 Enum: 610
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967288 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11030,12 +12251,14 @@ Prereq Code | Arg
 
 Enum: 611
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11048,12 +12271,14 @@ Prereq Code | Arg
 
 Enum: 612
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11066,12 +12291,14 @@ Prereq Code | Arg
 
 Enum: 613
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11084,12 +12311,14 @@ Prereq Code | Arg
 
 Enum: 614
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11102,12 +12331,14 @@ Prereq Code | Arg
 
 Enum: 615
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11120,12 +12351,14 @@ Prereq Code | Arg
 
 Enum: 616
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11138,12 +12371,14 @@ Prereq Code | Arg
 
 Enum: 617
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11156,12 +12391,14 @@ Prereq Code | Arg
 
 Enum: 618
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11174,12 +12411,14 @@ Prereq Code | Arg
 
 Enum: 619
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11192,12 +12431,14 @@ Prereq Code | Arg
 
 Enum: 620
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11210,12 +12451,14 @@ Prereq Code | Arg
 
 Enum: 621
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11228,12 +12471,14 @@ Prereq Code | Arg
 
 Enum: 622
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11246,12 +12491,14 @@ Prereq Code | Arg
 
 Enum: 623
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11264,12 +12511,14 @@ Prereq Code | Arg
 
 Enum: 624
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11282,12 +12531,14 @@ Prereq Code | Arg
 
 Enum: 625
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11300,12 +12551,14 @@ Prereq Code | Arg
 
 Enum: 626
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11318,12 +12571,14 @@ Prereq Code | Arg
 
 Enum: 627
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11336,12 +12591,14 @@ Prereq Code | Arg
 
 Enum: 628
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11354,12 +12611,14 @@ Prereq Code | Arg
 
 Enum: 629
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11372,12 +12631,14 @@ Prereq Code | Arg
 
 Enum: 630
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11390,12 +12651,14 @@ Prereq Code | Arg
 
 Enum: 631
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11408,12 +12671,14 @@ Prereq Code | Arg
 
 Enum: 632
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11426,12 +12691,14 @@ Prereq Code | Arg
 
 Enum: 633
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11444,12 +12711,14 @@ Prereq Code | Arg
 
 Enum: 634
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11462,12 +12731,14 @@ Prereq Code | Arg
 
 Enum: 635
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11480,12 +12751,14 @@ Prereq Code | Arg
 
 Enum: 636
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11498,12 +12771,14 @@ Prereq Code | Arg
 
 Enum: 637
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11516,12 +12791,14 @@ Prereq Code | Arg
 
 Enum: 638
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11534,12 +12811,14 @@ Prereq Code | Arg
 
 Enum: 639
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11552,12 +12831,14 @@ Prereq Code | Arg
 
 Enum: 640
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11570,12 +12851,14 @@ Prereq Code | Arg
 
 Enum: 641
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 14 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11588,12 +12871,14 @@ Prereq Code | Arg
 
 Enum: 642
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 4294967287 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11606,11 +12891,13 @@ Prereq Code | Arg
 
 Enum: 643
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11624,11 +12911,13 @@ Prereq Code | Arg
 
 Enum: 644
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11642,11 +12931,13 @@ Prereq Code | Arg
 
 Enum: 645
 
+Property Bitmap: 131072
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11660,12 +12951,14 @@ Prereq Code | Arg
 
 Enum: 646
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 8 | 1 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11677,6 +12970,8 @@ Prereq Code | Arg
 ## Many Shot (Ranger)
 
 Enum: 647
+
+Property Bitmap: 8
 
 **Prereqs:**
 
@@ -11696,6 +12991,8 @@ Prereq Code | Arg
 
 Enum: 648
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -11714,16 +13011,18 @@ Prereq Code | Arg
 
 Enum: 649
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
 0 | 0 
-4294967295 | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 
@@ -11731,6 +13030,8 @@ Prereq Code | Arg
 ## None
 
 Enum: 650
+
+Property Bitmap: 4294967295
 
 **Prereqs:**
 
@@ -11743,12 +13044,14 @@ Prereq Code | Arg
 0 | 0 
 0 | 0 
 0 | 0 
-4294967295 | 0 
+-1 | -1 
 
 
 ## None
 
 Enum: 651
+
+Property Bitmap: 4294967295
 
 **Prereqs:**
 
@@ -11758,7 +13061,7 @@ Prereq Code | Arg
 0 | 0 
 0 | 0 
 0 | 0 
-4294967295 | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11768,23 +13071,27 @@ Prereq Code | Arg
 
 Enum: 652
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
 0 | 0 
-4294967295 | 0 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
 0 | 0 
-4294967295 | 0 
+-1 | -1 
 0 | 0 
 
 
 ## None
 
 Enum: 653
+
+Property Bitmap: 0
 
 **Prereqs:**
 
@@ -11804,6 +13111,8 @@ Prereq Code | Arg
 
 Enum: 654
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -11812,7 +13121,7 @@ Prereq Code | Arg
 587 | 2 
 588 | 1 
 221 | 5 
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11821,6 +13130,8 @@ Prereq Code | Arg
 ## None
 
 Enum: 655
+
+Property Bitmap: 0
 
 **Prereqs:**
 
@@ -11840,6 +13151,8 @@ Prereq Code | Arg
 
 Enum: 656
 
+Property Bitmap: 0
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -11857,6 +13170,8 @@ Prereq Code | Arg
 ## None
 
 Enum: 657
+
+Property Bitmap: 0
 
 **Prereqs:**
 
@@ -11876,6 +13191,8 @@ Prereq Code | Arg
 
 Enum: 658
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -11894,11 +13211,13 @@ Prereq Code | Arg
 
 Enum: 659
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
 --- | ---
-4294967295 | 4294967295 
+-1 | -1 
 0 | 0 
 0 | 0 
 0 | 0 
@@ -11911,6 +13230,8 @@ Prereq Code | Arg
 ## Diamond Soul
 
 Enum: 660
+
+Property Bitmap: 8
 
 **Prereqs:**
 
@@ -11930,6 +13251,8 @@ Prereq Code | Arg
 
 Enum: 661
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -11947,6 +13270,8 @@ Prereq Code | Arg
 ## Empty Body
 
 Enum: 662
+
+Property Bitmap: 8
 
 **Prereqs:**
 
@@ -11966,6 +13291,8 @@ Prereq Code | Arg
 
 Enum: 663
 
+Property Bitmap: 8
+
 **Prereqs:**
 
 Prereq Code | Arg 
@@ -11978,5 +13305,6 @@ Prereq Code | Arg
 6 | 1 
 278 | 1 
 281 | 1 
+
 
 
