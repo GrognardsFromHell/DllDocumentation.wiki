@@ -26,3 +26,1455 @@ actionFuncs+1Ch  ?? gets executed when the action idx exceeds the D20ANumItems
 actionFuncs+2Ch  action flags (doesn't seem like CAF flags)
 
 actionFuncs+2Eh  byte action flag 
+
+
+
+## Action 0
+
+Flags: 120004
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095860
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10262530
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 1
+
+Flags: 20808
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100968b0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10262530
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 2
+
+Flags: 28928
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100955e0
+AI check | 1008c4f0
+Action Check | 0
+Target Check | 0
+Location Check | 1008c910
+Perform | 1008ce30
+Action Frame | 1008cf10
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 100910f0
+Unknown???| 10094860
+
+
+## Action 3
+
+Flags: a0800
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 1008c720
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c6a0
+Unknown???| 0
+
+
+## Action 4
+
+Flags: 20888
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 1008c4f0
+Action Check | 1008ee60
+Target Check | 0
+Location Check | 0
+Perform | 1008f380
+Action Frame | 1008eb90
+Projectile Perform | 100982e0
+Pad??? | 0
+Action Cost | 100910f0
+Unknown???| 10094860
+
+
+## Action 5
+
+Flags: 1a0080
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 10262530
+Target Check | 0
+Location Check | 0
+Perform | 100948b0
+Action Frame | 100948b0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 100903b0
+Unknown???| 0
+
+
+## Action 6
+
+Flags: 160007
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095880
+AI check | 1008d220
+Action Check | 1008d150
+Target Check | 0
+Location Check | 0
+Perform | 1008d0f0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008d1a0
+Unknown???| 1008d090
+
+
+## Action 7
+
+Flags: 160007
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095880
+AI check | 1008cf60
+Action Check | 1008cfc0
+Target Check | 0
+Location Check | 0
+Perform | 1008d010
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c130
+Unknown???| 1008d090
+
+
+## Action 8
+
+Flags: 60007
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095880
+AI check | 1008d240
+Action Check | 1008d2a0
+Target Check | 0
+Location Check | 0
+Perform | 1008d2b0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c220
+Unknown???| 1008d090
+
+
+## Action 9
+
+Flags: 60007
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095880
+AI check | 1008d330
+Action Check | 1008d390
+Target Check | 0
+Location Check | 0
+Perform | 1008d0f0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c2e0
+Unknown???| 1008d090
+
+
+## Action 10
+
+Flags: 80090
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100958a0
+AI check | 0
+Action Check | 10093cb0
+Target Check | 1008d420
+Location Check | 0
+Perform | 10094350
+Action Frame | 1008dea0
+Projectile Perform | 1008e510
+Pad FOUND | 10262530
+Action Cost | 1008bfd0
+Unknown???| 10092020
+
+
+## Action 11
+
+Flags: 20008
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 100902f0
+Action Frame | 10090340
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 10091fa0
+
+
+## Action 12
+
+Flags: 20008
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 1008ce30
+Action Frame | 1008cf10
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 13
+
+Flags: 20008
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008c910
+Perform | 100902b0
+Action Frame | 1008cf10
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 14
+
+Flags: 20800
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100904e0
+AI check | 10262530
+Action Check | 1008c4c0
+Target Check | 0
+Location Check | 0
+Perform | 10262530
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10090450
+Unknown???| 0
+
+
+## Action 15
+
+Flags: 8808
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10096760
+AI check | 1008c4f0
+Action Check | 0
+Target Check | 0
+Location Check | 1008c7c0
+Perform | 10090610
+Action Frame | 10090730
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 100910f0
+Unknown???| 0
+
+
+## Action 16
+
+Flags: 20000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 100907a0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 17
+
+Flags: ec909
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100959b0
+AI check | 0
+Action Check | 0
+Target Check | 1008c4c0
+Location Check | 1008cdf0
+Perform | 100907c0
+Action Frame | 100908b0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c2e0
+Unknown???| 0
+
+
+## Action 18
+
+Flags: 120000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 10090900
+Target Check | 0
+Location Check | 0
+Perform | 10090930
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 19
+
+Flags: 100080
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 10090980
+Target Check | 0
+Location Check | 0
+Perform | 100909b0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c180
+Unknown???| 0
+
+
+## Action 20
+
+Flags: 800
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090a10
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 21
+
+Flags: c808
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10090610
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 22
+
+Flags: 8200
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10090a10
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 23
+
+Flags: 120000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090a10
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 24
+
+Flags: 100480
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090a10
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 25
+
+Flags: 108000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 10090ab0
+Location Check | 1008cdf0
+Perform | 100999b0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c180
+Unknown???| 0
+
+
+## Action 26
+
+Flags: c888
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 10090b70
+Location Check | 1008cdf0
+Perform | 10090bd0
+Action Frame | 10090c80
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 1008edf0
+
+
+## Action 27
+
+Flags: 10
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100958a0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 100948f0
+Action Frame | 1008dea0
+Projectile Perform | 1008e510
+Pad FOUND | 10262530
+Action Cost | 1008bfd0
+Unknown???| 10091fb0
+
+
+## Action 28
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 29
+
+Flags: 4028
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10097ba0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 30
+
+Flags: 8200
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10097ba0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 31
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 10092020
+
+
+## Action 32
+
+Flags: 100000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090a10
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 33
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090d40
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 34
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090d60
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 35
+
+Flags: 28908
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 1008c4f0
+Action Check | 100911b0
+Target Check | 0
+Location Check | 1008c910
+Perform | 10091220
+Action Frame | 10095b00
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 100910f0
+Unknown???| 1008edf0
+
+
+## Action 36
+
+Flags: 8008
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10090b50
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 37
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 10090e90
+Perform | 10090ec0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 0
+
+
+## Action 38
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 39
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090ee0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 0
+
+
+## Action 40
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 0
+
+
+## Action 41
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 42
+
+Flags: 1800
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 10094770
+Perform | 1008e660
+Action Frame | 10262530
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 43
+
+Flags: 122002
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 10091d60
+
+
+## Action 44
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 45
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 46
+
+Flags: 100000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090f00
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 47
+
+Flags: 10
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100958a0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 100948f0
+Action Frame | 1008dea0
+Projectile Perform | 1008e510
+Pad FOUND | 10262530
+Action Cost | 1008bfd0
+Unknown???| 0
+
+
+## Action 48
+
+Flags: 18000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10090f20
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 49
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090f50
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 0
+
+
+## Action 50
+
+Flags: 100000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 10091010
+Perform | 10091040
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 51
+
+Flags: 8
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 10091de0
+Target Check | 0
+Location Check | 0
+Perform | 10091df0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 10091e10
+
+
+## Action 52
+
+Flags: 18000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10091090
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 53
+
+Flags: 8008
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 100910c0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 54
+
+Flags: 18000
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 10091280
+Perform | 100912e0
+Action Frame | 100913d0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 10092040
+
+
+## Action 55
+
+Flags: 8a8
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100947c0
+AI check | 1008c4f0
+Action Check | 0
+Target Check | 0
+Location Check | 1008ee60
+Perform | 1008f380
+Action Frame | 1008eb90
+Projectile Perform | 100982e0
+Pad??? | 0
+Action Cost | 100910f0
+Unknown???| 1008f460
+
+
+## Action 56
+
+Flags: 8a8
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10094840
+AI check | 1008c4f0
+Action Check | 0
+Target Check | 0
+Location Check | 1008f690
+Perform | 1008fb50
+Action Frame | 10090000
+Projectile Perform | 1008fbe0
+Pad??? | 0
+Action Cost | 100910f0
+Unknown???| 1008f460
+
+
+## Action 57
+
+Flags: 8808
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10091e20
+Action Frame | 10091ed0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091e70
+Unknown???| 1008edf0
+
+
+## Action 58
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10091a40
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 59
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10091a90
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 60
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10091ae0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 61
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10091b30
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 62
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 10091b80
+Target Check | 0
+Location Check | 0
+Perform | 10091be0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 63
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 100920b0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 64
+
+Flags: 8200
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 10095450
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 1008cdf0
+Perform | 10090b50
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 10092020
+
+
+## Action 65
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 10090b50
+Action Frame | 10090b60
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c1d0
+Unknown???| 0
+
+
+## Action 66
+
+Flags: 0
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 0
+Target Check | 0
+Location Check | 0
+Perform | 10090dd0
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 10091f80
+Unknown???| 0
+
+
+## Action 67
+
+Flags: 80
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 1008bfa0
+AI check | 0
+Action Check | 10090db0
+Target Check | 0
+Location Check | 0
+Perform | 10098810
+Action Frame | 0
+Projectile Perform | 0
+Pad??? | 0
+Action Cost | 1008c290
+Unknown???| 0
+
+
+## Action 68
+
+Flags: 90
+
+**Functions:**
+
+Function Type | Address 
+--- | ---
+Add to Sequence | 100958a0
+AI check | 0
+Action Check | 1008d410
+Target Check | 0
+Location Check | 0
+Perform | 100948f0
+Action Frame | 1008dea0
+Projectile Perform | 1008e510
+Pad FOUND | 10262530
+Action Cost | 1008bfd0
+Unknown???| 10091fb0
+
+
