@@ -113,8 +113,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fca90
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fc170
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100fc150
-D20ActionCheck | 0x77 | 0x0 | 0x0 | 0x100fc2b0
-TYPE_37 | 0x77 | 0x0 | 0x0 | 0x100fd4f0
+D20ActionCheck | DK_D20A_CLASS_ABILITY_SA | 0x0 | 0x0 | 0x100fc2b0
+D20ActionPerform | DK_D20A_CLASS_ABILITY_SA | 0x0 | 0x0 | 0x100fd4f0
 D20Signal | DK_SIG_Pack | 0x0 | 0x0 | 0x100ef9d0
 D20Signal | DK_SIG_Unpack | 0x0 | 0x0 | 0x100efb20
 
@@ -153,7 +153,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAddPre | &mdash; | 0x102b1620 | 0x0 | 0x100ecf30
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x1004bde0
-TYPE_37 | 0x7a | 0x0 | 0x0 | 0x1004be80
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_SPELL | 0x0 | 0x0 | 0x1004be80
 
 
 ## Armor Bonus
@@ -376,8 +376,8 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100f9540
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100f9540
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f95b0
-TYPE_37 | 0x67 | 0x0 | 0x0 | 0x100f9760
-D20ActionCheck | 0x67 | 0x0 | 0x0 | 0x100f96b0
+D20ActionPerform | DK_D20A_BARBARIAN_RAGE | 0x0 | 0x0 | 0x100f9760
+D20ActionCheck | DK_D20A_BARBARIAN_RAGE | 0x0 | 0x0 | 0x100f96b0
 
 
 ## Barbarian_Raged
@@ -447,9 +447,9 @@ ConditionAddPre | &mdash; | 0x102f0520 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fe180
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100fe180
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fe220
-D20ActionCheck | 0x63 | 0x0 | 0x0 | 0x100ed250
-D20ActionCheck | 0x63 | 0x0 | 0x0 | 0x100fe470
-TYPE_38 | 0x63 | 0x0 | 0x0 | 0x100fe570
+D20ActionCheck | DK_D20A_BARDIC_MUSIC | 0x0 | 0x0 | 0x100ed250
+D20ActionCheck | DK_D20A_BARDIC_MUSIC | 0x0 | 0x0 | 0x100fe470
+D20ActionOnActionFrame | DK_D20A_BARDIC_MUSIC | 0x0 | 0x0 | 0x100fe570
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100fe820
 D20Signal | DK_SIG_Sequence | 0x0 | 0x0 | 0x100fe9b0
 D20Signal | DK_SIG_Killed | 0x0 | 0x0 | 0x100ed030
@@ -492,8 +492,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x10101eb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10101ee0
-D20ActionCheck | 0x78 | 0x0 | 0x0 | 0x10101f90
-TYPE_37 | 0x78 | 0x0 | 0x0 | 0x10102000
+D20ActionCheck | DK_D20A_ACTIVATE_DEVICE_FREE | 0x0 | 0x0 | 0x10101f90
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_FREE | 0x0 | 0x0 | 0x10102000
 BeginRound | &mdash; | 0x0 | 0x0 | 0x101020a0
 SaveThrowLevel | &mdash; | 0x1 | 0x0 | 0x10102140
 GetBonusAttacks | &mdash; | 0x0 | 0x0 | 0x10102190
@@ -564,7 +564,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007fb691
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007fd731
 
 
 ## Buckler
@@ -606,8 +606,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fca90
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fcad0
-D20ActionCheck | 0x77 | 0x0 | 0x0 | 0x100fcbf0
-TYPE_37 | 0x77 | 0x0 | 0x0 | 0x100fd620
+D20ActionCheck | DK_D20A_CLASS_ABILITY_SA | 0x0 | 0x0 | 0x100fcbf0
+D20ActionPerform | DK_D20A_CLASS_ABILITY_SA | 0x0 | 0x0 | 0x100fd620
 D20Signal | DK_SIG_Pack | 0x0 | 0x0 | 0x100ef9d0
 D20Signal | DK_SIG_Unpack | 0x0 | 0x0 | 0x100efb20
 
@@ -851,7 +851,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007fd752
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007ff7fc
 
 
 ## Craft Rod
@@ -862,7 +862,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007f34af
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007f54e6
 
 
 ## Craft Staff
@@ -873,7 +873,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007f92a6
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007fb337
 
 
 ## Craft Wand
@@ -884,7 +884,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007ea0a3
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007ec06c
 
 
 ## Craft Wonderous Item
@@ -895,7 +895,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007e838e
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007ea38e
 
 
 ## Crossbow
@@ -938,7 +938,7 @@ ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x0 | 0x10101820
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 ConditionRemove | &mdash; | 0x0 | 0x0 | 0x100f7790
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10101960
-TYPE_37 | 0x74 | 0x0 | 0x0 | 0x101018f0
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_STANDARD | 0x0 | 0x0 | 0x101018f0
 DealingDamage2 | &mdash; | 0x0 | 0x0 | 0x10101840
 DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x10101a20
@@ -1047,8 +1047,8 @@ ConditionAddPre | &mdash; | 0x102b0ec0 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x1 | 0x0 | 0x100ed110
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x1004b620
-D20ActionCheck | 0x60 | 0x0 | 0x0 | 0x100ed250
-TYPE_38 | 0x60 | 0x0 | 0x0 | 0x1004b4b0
+D20ActionCheck | DK_D20A_DEATH_TOUCH | 0x0 | 0x0 | 0x100ed250
+D20ActionOnActionFrame | DK_D20A_DEATH_TOUCH | 0x0 | 0x0 | 0x1004b4b0
 
 
 ## Defensive Roll
@@ -1134,7 +1134,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ede70 | 0x0 | 0x100ecf30
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100faa00
-TYPE_38 | 0x6b | 0x0 | 0x0 | 0x100faa90
+D20ActionOnActionFrame | DK_D20A_DETECT_EVIL | 0x0 | 0x0 | 0x100faa90
 
 
 ## Detected Evil
@@ -1181,9 +1181,9 @@ Arguments: 1
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x007ed75d
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007e80eb
-ConditionAddPre | &mdash; | 0x12853a0 | 0x0 | 0x007ee1d5
+D20Query | DK_QUE_AOOPossible | 0x0 | 0x0 | 0x007ef73a
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007ea0eb
+ConditionAddPre | &mdash; | 0x128a558 | 0x0 | 0x007efcd5
 
 
 ## Disabled
@@ -1371,11 +1371,11 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10103b90
-TYPE_37 | 0x7a | 0x0 | 0x0 | 0x10103f40
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_SPELL | 0x0 | 0x0 | 0x10103f40
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x10103fd0
 D20Query | DK_QUE_Elemental_Gem_State | 0x0 | 0x0 | 0x10104020
-D20ActionCheck | 0x78 | 0x0 | 0x0 | 0x10104080
-TYPE_37 | 0x78 | 0x0 | 0x0 | 0x101040d0
+D20ActionCheck | DK_D20A_ACTIVATE_DEVICE_FREE | 0x0 | 0x0 | 0x10104080
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_FREE | 0x0 | 0x0 | 0x101040d0
 
 
 ## Elemental Resistance
@@ -1796,7 +1796,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007fff34
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x00801ff7
 
 
 ## Fragarach
@@ -1910,7 +1910,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 D20Signal | DK_SIG_Golden_Skull_Combine | 0x0 | 0x0 | 0x10102b70
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10102ed0
-TYPE_37 | 0x7a | 0x0 | 0x0 | 0x10103a00
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_SPELL | 0x0 | 0x0 | 0x10103a00
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x10103ae0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 
@@ -2000,8 +2000,8 @@ ConditionAddPre | &mdash; | 0x102b0d48 | 0x0 | 0x100ecf60
 ConditionAdd | &mdash; | 0x1 | 0x0 | 0x100ed130
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x1004ace0
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x1004ad40
-D20ActionCheck | 0x5f | 0x0 | 0x0 | 0x1004ade0
-TYPE_38 | 0x5f | 0x0 | 0x0 | 0x1004aeb0
+D20ActionCheck | DK_D20A_TURN_UNDEAD | 0x0 | 0x0 | 0x1004ade0
+D20ActionOnActionFrame | DK_D20A_TURN_UNDEAD | 0x0 | 0x0 | 0x1004aeb0
 
 
 ## Greater Two Weapon Fighting
@@ -2012,9 +2012,22 @@ Arguments: 2
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-ConditionAddPre | &mdash; | 0x1285408 | 0x0 | 0x007ee1d5
-ConditionAddPre | &mdash; | 0x1285408 | 0x0 | 0x007ee1d5
-GetNumAttacksBase | &mdash; | 0x0 | 0x0 | 0x007f61aa
+ConditionAddPre | &mdash; | 0x128ad30 | 0x0 | 0x007efcd5
+ConditionAddPre | &mdash; | 0x0 | 0x0 | 0x007efcd5
+GetNumAttacksBase | &mdash; | 0x0 | 0x0 | 0x007f81ff
+
+
+## Greater Two Weapon Fighting Ranger
+
+Arguments: 2
+
+**Dispatcher Hooks:**
+
+Dispatcher Type | Key | Data1 | Data2 | Callback
+--- | --- | --- | --- | ---
+ConditionAddPre | &mdash; | 0x128ad30 | 0x0 | 0x007efcd5
+ConditionAddPre | &mdash; | 0x128b508 | 0x0 | 0x007efcd5
+GetNumAttacksBase | &mdash; | 0x0 | 0x0 | 0x00800071
 
 
 ## Greater_Weapon_Focus
@@ -2445,10 +2458,10 @@ ConditionAddPre | &mdash; | 0x102edc00 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100f9e00
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100f9e00
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f9ec0
-TYPE_37 | 0x8b | 0x0 | 0x0 | 0x100fa060
-D20ActionCheck | 0x8b | 0x0 | 0x0 | 0x100ed250
-D20ActionCheck | 0x6a | 0x0 | 0x0 | 0x100ed250
-TYPE_38 | 0x8b | 0x0 | 0x0 | 0x100fa0f0
+D20ActionPerform | DK_D20A_LAY_ON_HANDS_USE | 0x0 | 0x0 | 0x100fa060
+D20ActionCheck | DK_D20A_LAY_ON_HANDS_USE | 0x0 | 0x0 | 0x100ed250
+D20ActionCheck | DK_D20A_LAY_ON_HANDS_SET | 0x0 | 0x0 | 0x100ed250
+D20ActionOnActionFrame | DK_D20A_LAY_ON_HANDS_USE | 0x0 | 0x0 | 0x100fa0f0
 
 
 ## Lighting_Reflexes
@@ -3502,8 +3515,8 @@ ConditionAddPre | &mdash; | 0x102b12b8 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x1 | 0x0 | 0x100ed110
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x1004ba70
-D20ActionCheck | 0x61 | 0x0 | 0x0 | 0x100ed250
-TYPE_38 | 0x61 | 0x0 | 0x0 | 0x1004bae0
+D20ActionCheck | DK_D20A_PROTECTIVE_WARD | 0x0 | 0x0 | 0x100ed250
+D20ActionOnActionFrame | DK_D20A_PROTECTIVE_WARD | 0x0 | 0x0 | 0x1004bae0
 
 
 ## Protection Domain Ward
@@ -3608,9 +3621,9 @@ ConditionAddPre | &mdash; | 0x102ee080 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fafe0
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100fb010
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fb070
-TYPE_37 | 0x6f | 0x0 | 0x0 | 0x100fb150
-D20ActionCheck | 0x6f | 0x0 | 0x0 | 0x100fb180
-TYPE_38 | 0x6f | 0x0 | 0x0 | 0x100fb1f0
+D20ActionPerform | DK_D20A_REMOVE_DISEASE | 0x0 | 0x0 | 0x100fb150
+D20ActionCheck | DK_D20A_REMOVE_DISEASE | 0x0 | 0x0 | 0x100fb180
+D20ActionOnActionFrame | DK_D20A_REMOVE_DISEASE | 0x0 | 0x0 | 0x100fb1f0
 
 
 ## Ring of Animal Summoning
@@ -3623,7 +3636,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10102650
-TYPE_37 | 0x7a | 0x0 | 0x0 | 0x101027c0
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_SPELL | 0x0 | 0x0 | 0x101027c0
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed130
 
 
@@ -3649,7 +3662,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAddFromD20StatusInit | &mdash; | 0x0 | 0x0 | 0x10100ec0
 ConditionRemove | &mdash; | 0x0 | 0x0 | 0x10100ef0
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x101010b0
-TYPE_37 | 0x74 | 0x0 | 0x0 | 0x10100f20
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_STANDARD | 0x0 | 0x0 | 0x10100f20
 D20Signal | DK_SIG_Sequence | 0x0 | 0x0 | 0x10100fc0
 
 
@@ -3735,7 +3748,7 @@ Arguments: 0
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007f87f2
+RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x007fa87e
 
 
 ## Self Sufficient
@@ -3886,8 +3899,8 @@ ConditionAddPre | &mdash; | 0x102edae8 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100f9c00
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100f9c00
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f9c50
-TYPE_37 | 0x69 | 0x0 | 0x0 | 0x100f9d00
-D20ActionCheck | 0x69 | 0x0 | 0x0 | 0x100ed250
+D20ActionPerform | DK_D20A_SMITE_EVIL | 0x0 | 0x0 | 0x100f9d00
+D20ActionCheck | DK_D20A_SMITE_EVIL | 0x0 | 0x0 | 0x100ed250
 
 
 ## Smiting_Evil
@@ -4044,8 +4057,8 @@ ConditionAddPre | &mdash; | 0x102b1438 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x1 | 0x0 | 0x100ed110
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed110
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x1004bb80
-D20ActionCheck | 0x62 | 0x0 | 0x0 | 0x100ed250
-TYPE_38 | 0x62 | 0x0 | 0x0 | 0x1004bbf0
+D20ActionCheck | DK_D20A_FEAT_OF_STRENGTH | 0x0 | 0x0 | 0x100ed250
+D20ActionOnActionFrame | DK_D20A_FEAT_OF_STRENGTH | 0x0 | 0x0 | 0x1004bbf0
 
 
 ## Strength Domain Feat
@@ -4316,7 +4329,7 @@ Arguments: 0
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fb970
-TYPE_37 | 0x73 | 0x0 | 0x0 | 0x100fba00
+D20ActionPerform | DK_D20A_TRACK | 0x0 | 0x0 | 0x100fba00
 
 
 ## Travel Domain
@@ -4346,8 +4359,8 @@ ConditionAddPre | &mdash; | 0x102b0d48 | 0x0 | 0x100ecf60
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x1004ace0
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x1004ace0
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x1004ad40
-D20ActionCheck | 0x5f | 0x0 | 0x0 | 0x1004ade0
-TYPE_38 | 0x5f | 0x0 | 0x0 | 0x1004aeb0
+D20ActionCheck | DK_D20A_TURN_UNDEAD | 0x0 | 0x0 | 0x1004ade0
+D20ActionOnActionFrame | DK_D20A_TURN_UNDEAD | 0x0 | 0x0 | 0x1004aeb0
 
 
 ## Turned
@@ -4480,7 +4493,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x10104cc0
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10104ce0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
-TYPE_37 | 0x66 | 0x0 | 0x0 | 0x10104d30
+D20ActionPerform | DK_D20A_USE_ITEM | 0x0 | 0x0 | 0x10104d30
 
 
 ## UseableItem
@@ -4492,7 +4505,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10100840
-D20ActionCheck | 0x66 | 0x0 | 0x0 | 0x10100b60
+D20ActionCheck | DK_D20A_USE_ITEM | 0x0 | 0x0 | 0x10100b60
 
 
 ## UseableMagicStaff
@@ -4615,7 +4628,7 @@ DealingDamage | &mdash; | 0xa | 0x0 | 0x100ff7f0
 DealingDamage | &mdash; | 0x4 | 0x0 | 0x100edfb0
 ItemForceRemove | &mdash; | 0x0 | 0x0 | 0x10104410
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x10102650
-TYPE_37 | 0x7a | 0x0 | 0x0 | 0x101027c0
+D20ActionPerform | DK_D20A_ACTIVATE_DEVICE_SPELL | 0x0 | 0x0 | 0x101027c0
 NewDay | DK_NEWDAY_REST | 0x1 | 0x0 | 0x100ed130
 
 
@@ -4882,10 +4895,10 @@ ConditionAddPre | &mdash; | 0x102ee128 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fb290
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100fb290
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fb2d0
-TYPE_37 | 0x8c | 0x0 | 0x0 | 0x100fb150
-D20ActionCheck | 0x8c | 0x0 | 0x0 | 0x100ed250
-D20ActionCheck | 0x71 | 0x0 | 0x0 | 0x100ed250
-TYPE_38 | 0x8c | 0x0 | 0x0 | 0x100fb450
+D20ActionPerform | DK_D20A_WHOLENESS_OF_BODY_USE | 0x0 | 0x0 | 0x100fb150
+D20ActionCheck | DK_D20A_WHOLENESS_OF_BODY_USE | 0x0 | 0x0 | 0x100ed250
+D20ActionCheck | DK_D20A_WHOLENESS_OF_BODY_SET | 0x0 | 0x0 | 0x100ed250
+D20ActionOnActionFrame | DK_D20A_WHOLENESS_OF_BODY_USE | 0x0 | 0x0 | 0x100fb450
 
 
 ## Wild Shape
@@ -4898,8 +4911,8 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100fbdb0
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100fbb20
-D20ActionCheck | 0x77 | 0x0 | 0x0 | 0x100fbc60
-TYPE_37 | 0x77 | 0x0 | 0x0 | 0x100fbce0
+D20ActionCheck | DK_D20A_CLASS_ABILITY_SA | 0x0 | 0x0 | 0x100fbc60
+D20ActionPerform | DK_D20A_CLASS_ABILITY_SA | 0x0 | 0x0 | 0x100fbce0
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100fbdb0
 BeginRound | &mdash; | 0x0 | 0x0 | 0x100fbe70
 AbilityScoreLevel | DK_STAT_STRENGTH | 0x0 | 0x0 | 0x100fbf30
@@ -4937,9 +4950,9 @@ ConditionAddPre | &mdash; | 0x102ed2c0 | 0x0 | 0x100ecf30
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100f9820
 NewDay | DK_NEWDAY_REST | 0x0 | 0x0 | 0x100f9820
 RadialMenuEntry | &mdash; | 0x0 | 0x0 | 0x100f9870
-TYPE_37 | 0x68 | 0x0 | 0x0 | 0x100f9910
-D20ActionCheck | 0x68 | 0x0 | 0x0 | 0x100ed250
-D20ActionCheck | 0x68 | 0x0 | 0x0 | 0x100f99b0
+D20ActionPerform | DK_D20A_STUNNING_FIST | 0x0 | 0x0 | 0x100f9910
+D20ActionCheck | DK_D20A_STUNNING_FIST | 0x0 | 0x0 | 0x100ed250
+D20ActionCheck | DK_D20A_STUNNING_FIST | 0x0 | 0x0 | 0x100f99b0
 
 
 ## sp-Aid
@@ -4950,7 +4963,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbe00
@@ -4974,7 +4987,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d04f0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100c4370
@@ -4998,7 +5011,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d0610 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x5 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x5 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x5 | 0x0 | 0x100dc100
@@ -5027,7 +5040,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x6 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x6 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d07c0 | 0x0 | 0x100c43d0
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbfa0
@@ -5071,7 +5084,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d0cb8 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x8 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x8 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc220
@@ -5093,7 +5106,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x9 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x9 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x9 | 0x0 | 0x100dc100
@@ -5114,7 +5127,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d1250 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xa | 0x0 | 0x100db380
+DispelCheck | &mdash; | 0xa | 0x0 | 0x100db380
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc240
@@ -5135,7 +5148,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d1250 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xc | 0x0 | 0x100db380
+DispelCheck | &mdash; | 0xc | 0x0 | 0x100db380
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d1360 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5157,7 +5170,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d1250 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xb | 0x0 | 0x100db380
+DispelCheck | &mdash; | 0xb | 0x0 | 0x100db380
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d1008 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5182,7 +5195,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d0bc0 | 0x0 | 0x100ecf30
 ConditionAddPre | &mdash; | 0x102d0e00 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xd | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xd | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Obj_Is_Blessed | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5239,7 +5252,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xf | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xf | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_SpellInterrupted | 0x0 | 0x0 | 0x100c6350
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d1728 | 0x0 | 0x100c43d0
@@ -5267,7 +5280,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x10 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x10 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -5306,7 +5319,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x12 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x12 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x12 | 0x0 | 0x100dc100
@@ -5327,7 +5340,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d1b50 | 0x0 | 0x100ecf30
-TYPE_33 | &mdash; | 0x13 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x13 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Call_Lightning | 0x0 | 0x0 | 0x100c6440
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5352,7 +5365,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d1c98 | 0x0 | 0x100ecf30
-TYPE_33 | &mdash; | 0x13 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x13 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Call_Lightning | 0x0 | 0x0 | 0x100c6440
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5377,7 +5390,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d09c8 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x14 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x14 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d1de0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5405,7 +5418,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x15 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x15 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d1f78 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_IsActionInvalid_CheckAction | 0x102d1f78 | 0x0 | 0x100c6630
@@ -5434,7 +5447,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x16 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x16 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x16 | 0x0 | 0x100dc100
@@ -5454,7 +5467,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x17 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x17 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Afraid | 0x0 | 0x0 | 0x100c5cd0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5480,7 +5493,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x18 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x18 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0x0 | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d2358 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5508,7 +5521,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d24c8 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x19 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x19 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d24c8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100c4370
@@ -5535,7 +5548,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d2638 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x1a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x1a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d2638 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100c4370
@@ -5562,7 +5575,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d27a8 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x1b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x1b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d27a8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100c4370
@@ -5589,7 +5602,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d2918 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x1c | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x1c | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x1c | 0x0 | 0x100dc100
@@ -5610,7 +5623,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x1d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x1d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5637,7 +5650,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x1e | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x1e | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d2ca8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5660,7 +5673,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x1f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x1f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc6e0
@@ -5782,7 +5795,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x24 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x24 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d3400 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -5827,7 +5840,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d09c8 | 0x0 | 0x100dc0a0
 ConditionAddPre | &mdash; | 0x102d1f78 | 0x0 | 0x100ecf30
-TYPE_33 | &mdash; | 0x25 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x25 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_AI_Has_Spell_Override | 0x0 | 0x0 | 0x100c6d10
 D20Query | DK_QUE_Critter_Is_Confused | 0x0 | 0x0 | 0x100c6d60
@@ -5854,7 +5867,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x26 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x26 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ccb10
@@ -5913,7 +5926,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x29 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x29 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ccc30
@@ -6026,7 +6039,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x2a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x2a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 SkillLevel | &mdash; | 0xa | 0xe2 | 0x100c7140
@@ -6044,7 +6057,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x2f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x2f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_See_Darkvision | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6065,7 +6078,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d09c8 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x30 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x30 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_CannotCast | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6115,7 +6128,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x31 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x31 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cce70
@@ -6138,7 +6151,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x32 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x32 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d42d8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6179,7 +6192,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x35 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x35 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ccf80
@@ -6244,7 +6257,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x38 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x38 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Detect_Chaos | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6268,7 +6281,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x39 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x39 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Detect_Evil | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6292,7 +6305,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Detect_Good | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6316,7 +6329,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Detect_Law | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6340,7 +6353,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3c | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3c | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Detect_Magic | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6364,7 +6377,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -6387,7 +6400,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3e | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3e | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Detect_Undead | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6411,7 +6424,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x3f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x3f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d5350 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6431,7 +6444,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x40 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x40 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Discern_Lies | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6451,7 +6464,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x41 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x41 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6479,7 +6492,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x45 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x45 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6507,7 +6520,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x42 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x42 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6535,7 +6548,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x46 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x46 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6563,7 +6576,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x43 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x43 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6591,7 +6604,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x47 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x47 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6619,7 +6632,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x48 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x48 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6664,7 +6677,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x44 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x44 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6692,7 +6705,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x4a | 0x0 | 0x100dc100
@@ -6712,7 +6725,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd0e0
@@ -6734,7 +6747,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4c | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4c | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd100
@@ -6756,7 +6769,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6510 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100c4370
@@ -6779,7 +6792,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4e | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4e | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6630 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_Charmed | 0x0 | 0x0 | 0x100c4370
@@ -6802,7 +6815,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x4f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x4f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd370
@@ -6827,7 +6840,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xfa | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xfa | 0x0 | 0x100db690
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dabd0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ce290
@@ -6846,7 +6859,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x50 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x50 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x50 | 0x0 | 0x100dc100
@@ -6867,7 +6880,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d6980 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x51 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x51 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6b30 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6897,7 +6910,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d6ce0 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x52 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x52 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6e78 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6922,7 +6935,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d6fc0 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x53 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x53 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d7108 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6947,7 +6960,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d7108 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x54 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x54 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6fc0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -6972,7 +6985,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d6b30 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x55 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x55 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6980 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7001,7 +7014,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x56 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x56 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d6ce0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7030,7 +7043,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x57 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x57 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x57 | 0x0 | 0x100dc100
@@ -7049,7 +7062,7 @@ Arguments: 4
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d7310 | 0x0 | 0x100c77d0
-TYPE_33 | &mdash; | 0x58 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x58 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Endure_Elements | 0x0 | 0x0 | 0x100c7820
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7076,7 +7089,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d7608 | 0x0 | 0x100dc0a0
 ConditionAddPre | &mdash; | 0x102d7470 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x59 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x59 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d7608 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7103,7 +7116,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x5a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x5a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -7177,7 +7190,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x5d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x5d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -7199,7 +7212,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x5e | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x5e | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -7221,7 +7234,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x5f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x5f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d7d88 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7243,7 +7256,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x60 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x60 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d7e98 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7266,7 +7279,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x61 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x61 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Afraid | 0x0 | 0x0 | 0x100c5cd0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7317,7 +7330,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x63 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x63 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_Find_Traps | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7338,7 +7351,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x64 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x64 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -7364,7 +7377,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x65 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x65 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cce50
@@ -7386,7 +7399,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x66 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x66 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd7d0
@@ -7428,7 +7441,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x68 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x68 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x68 | 0x0 | 0x100dc100
@@ -7448,7 +7461,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x69 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x69 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Freedom_of_Movement | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7562,7 +7575,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x6a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x6a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Immune_Poison | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_SpellInterrupted | 0x0 | 0x0 | 0x100c7f00
@@ -7592,7 +7605,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x6b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x6b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7619,7 +7632,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d8ca0 | 0x6c | 0x100db9c0
-TYPE_33 | &mdash; | 0x6c | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x6c | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Held | 0x0 | 0x0 | 0x100c4300
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7641,7 +7654,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x6d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x6d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cda00
@@ -7688,7 +7701,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x6f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x6f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d90b0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7710,7 +7723,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x71 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x71 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d9370 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7734,7 +7747,7 @@ ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Blinded | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAddPre | &mdash; | 0x102d1458 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xe | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe | 0x0 | 0x100db690
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cc2e0
 BeginRound | &mdash; | 0xe | 0x0 | 0x100dc100
 SkillLevel | &mdash; | 0x0 | 0x4 | 0x100efcf0
@@ -7789,7 +7802,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x74 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x74 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -7833,7 +7846,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x76 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x76 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cdd50
@@ -7857,7 +7870,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x77 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x77 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x77 | 0x0 | 0x100dc100
@@ -7879,7 +7892,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x78 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x78 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Obj_Is_Blessed | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7904,7 +7917,7 @@ Arguments: 5
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d9ad8 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x79 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x79 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cde50
@@ -7928,7 +7941,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x7a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x7a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x7a | 0x0 | 0x100dc100
@@ -7950,7 +7963,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x7c | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x7c | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Held | 0x0 | 0x0 | 0x100c4300
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -7989,7 +8002,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d9d30 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0x7b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x7b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cde90
@@ -8029,7 +8042,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d2a28 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0x7f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x7f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x7f | 0x0 | 0x100dc100
@@ -8050,7 +8063,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x80 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x80 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x80 | 0x0 | 0x100dc100
@@ -8073,7 +8086,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d8ca0 | 0x0 | 0x100db9c0
-TYPE_33 | &mdash; | 0x81 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x81 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Held | 0x0 | 0x0 | 0x100c4300
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8101,7 +8114,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d8ca0 | 0x0 | 0x100db9c0
-TYPE_33 | &mdash; | 0x82 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x82 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0x0 | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Held | 0x0 | 0x0 | 0x100c4300
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8129,7 +8142,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d8ca0 | 0x0 | 0x100db9c0
-TYPE_33 | &mdash; | 0x83 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x83 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Is_Held | 0x0 | 0x0 | 0x100c4300
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8156,7 +8169,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x84 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x84 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -8176,7 +8189,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x0 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x0 | 0x0 | 0x100db690
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd0a0
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8231,7 +8244,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x86 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x86 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ce170
@@ -8273,7 +8286,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x8f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x8f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dabd0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8296,7 +8309,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x88 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x88 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dabd0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8320,7 +8333,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x89 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x89 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -8361,7 +8374,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x8b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x8b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -8402,7 +8415,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x8d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x8d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dabd0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8426,7 +8439,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x8e | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x8e | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dabd0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8450,7 +8463,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x90 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x90 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbbd0
@@ -8484,7 +8497,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x92 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x92 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x92 | 0x0 | 0x100dc100
@@ -8506,7 +8519,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x93 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x93 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -8528,7 +8541,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x94 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x94 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ce6d0
@@ -8554,7 +8567,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x95 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x95 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x95 | 0x0 | 0x100dc100
@@ -8577,7 +8590,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x96 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x96 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x96 | 0x0 | 0x100dc100
@@ -8614,7 +8627,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x98 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x98 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0x98 | 0x0 | 0x100dc100
@@ -8635,7 +8648,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x99 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x99 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbc60
@@ -8656,7 +8669,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x9a | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x9a | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Obj_Is_Blessed | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8677,7 +8690,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x9b | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x9b | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dbec0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Helpless | 0x0 | 0x0 | 0x100c7180
@@ -8706,7 +8719,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x9c | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x9c | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ce940
@@ -8726,7 +8739,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x9f | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x9f | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ceb20
@@ -8768,7 +8781,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0x9d | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0x9d | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -8814,7 +8827,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102dc560 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0xa1 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa1 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Mirror_Image | 0x0 | 0x0 | 0x100c9160
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dc560 | 0x0 | 0x100c43d0
@@ -8860,7 +8873,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xa3 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa3 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d42d8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8880,7 +8893,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xa4 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa4 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbdf0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8899,7 +8912,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xa5 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa5 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cedd0
@@ -8942,7 +8955,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d09c8 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0xa7 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa7 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_CannotCast | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -8965,7 +8978,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xa8 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa8 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dcae8 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Helpless | 0x0 | 0x0 | 0x100c7180
@@ -8994,7 +9007,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xa9 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xa9 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xa9 | 0x0 | 0x100dc100
@@ -9036,7 +9049,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d9d30 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xf8 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xf8 | 0x0 | 0x100db690
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cde90
 BeginRound | &mdash; | 0xf8 | 0x0 | 0x100dc100
@@ -9183,7 +9196,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xaa | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xaa | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xaa | 0x0 | 0x100dc100
@@ -9206,7 +9219,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xab | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xab | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9235,7 +9248,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xad | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xad | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -9260,7 +9273,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xac | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xac | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -9284,7 +9297,7 @@ Arguments: 4
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102dd288 | 0x0 | 0x100c77d0
-TYPE_33 | &mdash; | 0xae | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xae | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Protection_From_Elements | 0x0 | 0x0 | 0x100c7820
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9313,7 +9326,7 @@ ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d2e30
 SpellResistanceMod | &mdash; | 0x13b8 | 0x0 | 0x100d2e50
 D20Query | DK_QUE_Critter_Has_Spell_Resistance | 0x0 | 0x0 | 0x100ca9f0
 Tooltip | &mdash; | 0x13b8 | 0x0 | 0x100d2e90
-TYPE_33 | &mdash; | 0xfd | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xfd | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 BeginRound | &mdash; | 0xfd | 0x0 | 0x100dc100
 D20Signal | DK_SIG_Teleport_Prepare | 0x0 | 0x0 | 0x100dbec0
@@ -9330,7 +9343,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xfc | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xfc | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xfc | 0x0 | 0x100dc100
@@ -9352,7 +9365,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xaf | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xaf | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dd3d0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9395,7 +9408,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xb1 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb1 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cf260
@@ -9418,7 +9431,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d7470 | 0x0 | 0x100dc0a0
 ConditionAddPre | &mdash; | 0x102d7608 | 0x0 | 0x100dba20
-TYPE_33 | &mdash; | 0xb3 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb3 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102d7470 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9446,7 +9459,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102dd6d0 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0xb2 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb2 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102dd6d0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9472,7 +9485,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xb4 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb4 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbdf0
@@ -9494,7 +9507,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 ConditionAddPre | &mdash; | 0x102d1360 | 0x0 | 0x100ecf30
 ConditionAddPre | &mdash; | 0x102d1008 | 0x0 | 0x100ecf30
 ConditionAddPre | &mdash; | 0x102d1140 | 0x0 | 0x100ecf30
-TYPE_33 | &mdash; | 0xb5 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb5 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbdf0
@@ -9513,7 +9526,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xb6 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb6 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbdf0
@@ -9532,7 +9545,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xb7 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb7 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbd90
@@ -9551,7 +9564,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xb8 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb8 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbdf0
@@ -9570,7 +9583,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xb9 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xb9 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100dbdf0
@@ -9586,7 +9599,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xba | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xba | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cf340
@@ -9627,7 +9640,7 @@ Arguments: 4
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ddbc8 | 0x0 | 0x100c77d0
-TYPE_33 | &mdash; | 0xbd | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xbd | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Resist_Elements | 0x0 | 0x0 | 0x100c7820
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9651,7 +9664,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xbc | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xbc | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xbc | 0x0 | 0x100dc100
@@ -9702,7 +9715,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102dde10 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0xbf | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xbf | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xbf | 0x0 | 0x100dc100
@@ -9731,7 +9744,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xf6 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xf6 | 0x0 | 0x100db690
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x10262530
 D20Query | DK_QUE_Critter_Has_Freedom_of_Movement | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9752,7 +9765,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102ddfc0 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0xc0 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc0 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_CanBeAffected_PerformAction | 0x102ddfc0 | 0x0 | 0x100c9c60
 D20Query | DK_QUE_CanBeAffected_ActionFrame | 0x102ddfc0 | 0x0 | 0x100c9e90
@@ -9810,7 +9823,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xc3 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc3 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_See_Invisible | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9832,7 +9845,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xc4 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc4 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102de368 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -9856,7 +9869,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xc5 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc5 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xc5 | 0x0 | 0x100dc100
@@ -9876,7 +9889,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xc6 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc6 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xc6 | 0x0 | 0x100dc100
@@ -9895,7 +9908,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xc7 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc7 | 0x0 | 0x100db690
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cd0a0
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_HoldingCharge | 0x0 | 0x0 | 0x100c93d0
@@ -9945,7 +9958,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xc9 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xc9 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -9989,7 +10002,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xcb | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xcb | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Unconscious | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -10011,7 +10024,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xcc | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xcc | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cf920
@@ -10069,7 +10082,7 @@ Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102d9ea0 | 0x0 | 0x100dba20
 ConditionAddPre | &mdash; | 0x102d9d30 | 0x0 | 0x100ecf30
-TYPE_33 | &mdash; | 0xce | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xce | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfaf0
@@ -10094,7 +10107,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xcf | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xcf | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfb10
@@ -10158,7 +10171,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xd2 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xd2 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfc30
@@ -10229,7 +10242,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xd5 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xd5 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfd50
 BeginRound | &mdash; | 0xd5 | 0x0 | 0x100dc100
@@ -10253,7 +10266,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xd6 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xd6 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -10318,7 +10331,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xd9 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xd9 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cff90
@@ -10382,7 +10395,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xdc | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xdc | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cfdb0
 BeginRound | &mdash; | 0xdc | 0x0 | 0x100dc100
@@ -10408,7 +10421,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xdd | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xdd | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d00b0
@@ -10472,7 +10485,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe0 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe0 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 BeginRound | &mdash; | 0xe0 | 0x0 | 0x100dc100
@@ -10494,7 +10507,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | 0x102e0158 | 0x0 | 0x100dc0a0
-TYPE_33 | &mdash; | 0xe1 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe1 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e0158 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Is_AIControlled | 0x0 | 0x0 | 0x100cb150
@@ -10521,7 +10534,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe2 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe2 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e02e0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -10545,7 +10558,7 @@ Arguments: 3
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cba10
-TYPE_33 | &mdash; | 0xef | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xef | 0x0 | 0x100db690
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e1268 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_ExperienceExempt | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -10564,7 +10577,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe3 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe3 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_CannotCast | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -10587,7 +10600,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe4 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe4 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -10614,7 +10627,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe5 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe5 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Can_See_Invisible | 0x0 | 0x0 | 0x100c7180
 D20Query | DK_QUE_Critter_Has_True_Seeing | 0x0 | 0x0 | 0x100c7180
@@ -10635,7 +10648,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe6 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe6 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e0788 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -10683,7 +10696,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe8 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe8 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Condition | 0x102e09f0 | 0x0 | 0x100c43d0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
@@ -10711,7 +10724,7 @@ Arguments: 3
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xe9 | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xe9 | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d03d0
 BeginRound | &mdash; | 0xe9 | 0x0 | 0x100dc100
@@ -10779,7 +10792,7 @@ Arguments: 5
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xea | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xea | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100cbd60
@@ -10856,7 +10869,7 @@ Arguments: 4
 
 Dispatcher Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
-TYPE_33 | &mdash; | 0xed | 0x0 | 0x100db690
+DispelCheck | &mdash; | 0xed | 0x0 | 0x100db690
 ImmunityTrigger | DK_IMMUNITY_SPELL | 0xa | 0x0 | 0x100ed5a0
 D20Query | DK_QUE_Critter_Has_Spell_Active | 0x0 | 0x0 | 0x100d3620
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100d0610
