@@ -19,4 +19,24 @@ struct CgfFile {
 
 ## clipping.cif
 
+Instantiates the meshes found in `clipping.cgf` and places them around the map.
+
+```
+struct CifObj {
+  int meshIdx; // Index of the mesh, correlate with CGF file
+  float posX;
+  float posY;
+  float posZ;
+  float scaleX;
+  float scaleY;
+  float scaleZ;
+  float rotation;
+}
+
+struct CifFile {
+  uint32_t count;
+  CifObj obj[count];
+}
+```
+
 ## Geometry Files
