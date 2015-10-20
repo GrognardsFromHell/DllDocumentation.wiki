@@ -8,6 +8,15 @@ The clipping geometry is organized into three types of files:
 
 ## clipping.cgf
 
+Has a very simple structure.
+
+```
+struct CgfFile {
+  uint32_t count;
+  char filename[260][count];
+}
+```
+
 ## clipping.cif
 
 ## Geometry Files
