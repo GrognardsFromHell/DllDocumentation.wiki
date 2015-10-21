@@ -40,3 +40,35 @@ struct CifFile {
 ```
 
 ## Geometry Files
+
+These are a bit odd...
+
+```
+struct DagFile {
+  float boundingSphereX;
+  float boundingSphereY;
+  float boundingSphereZ;
+  float boundingSphereRadius;
+  int objCount;
+  DagFileObj obj[objCount];
+  int dataStart; // Offset relative to start of file where 
+                 // the first DagFileObj is
+}
+
+struct DagFileObj {
+  int vertexCount;
+  int primCount;
+  int vertexDataStart; // Offset relative to start of file,
+                       // where vertexCount vertices of
+                       // type DagFileVertex reside
+  int indexDataStart;  // Offset relative to start of file,
+                       // where 3 * primCount indices of 
+                       // type uint16_t reside
+}
+
+struct DagFileVertex {
+  float x;
+  float y;
+  float z;
+}
+```
