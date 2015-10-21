@@ -50,7 +50,6 @@ struct DagFile {
   float boundingSphereZ;
   float boundingSphereRadius;
   int objCount;
-  DagFileObj obj[objCount];
   int dataStart; // Offset relative to start of file where 
                  // the first DagFileObj is
 }
