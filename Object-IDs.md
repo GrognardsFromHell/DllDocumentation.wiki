@@ -26,7 +26,16 @@ enum ObjectIDType : uint16_t {
 #pragma pack(push, 8)
 struct ObjectID {
   ObjectIDType type;
-  GUID guid;
+  union { 
+    int protoId;
+    GUID guid;
+    struct Positional {
+      int x;
+      int y;
+      int tempId; // Unknown purpose
+      int map;
+    } pos;
+  } id;
 };
 #pragma pack(pop)
 ```
