@@ -13,4 +13,20 @@ A permanent object id is in reality a union whose content depends on the type of
 5. Handle (0xFFFE)
 6. Blocked (0xFFFF)
 
+```
+enum ObjectIDType : uint16_t {
+  OIT_NULL = 0,
+  OIT_PROTO = 1,
+  OIT_GUID = 2,
+  OIT_POSITIONAL = 3,
+  OIT_HANDLE = 0xFFFE,
+  OIT_BLOCKED = 0xFFFF
+};
 
+#pragma pack(push, 8)
+struct ObjectID {
+  ObjectIDType type;
+  GUID guid;
+};
+#pragma pack(pop)
+```
