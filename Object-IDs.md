@@ -39,3 +39,8 @@ struct ObjectID {
 };
 #pragma pack(pop)
 ```
+
+# Object Handles
+
+Object handles are 64-bit values that contain information about the runtime location of an object in memory.
+
