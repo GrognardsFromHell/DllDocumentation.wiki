@@ -2,3 +2,15 @@ There are two major forms of object ids, which are permanent object ids (size 24
 
 The objects storage space is handled by the master object table, which gives out the handles to identify the location of objects in the table. It also manages an index that maps from permanent object ids to handles.
 
+# Permanent Object IDs
+
+A permanent object id is in reality a union whose content depends on the type of the id. The union will start with a type value, which is 16-bit. The following types are known to exist:
+
+1. NULL (0)
+2. Proto (1)
+3. GUID (2)
+4. Positional (3)
+5. Handle (0xFFFE)
+6. Blocked (0xFFFF)
+
+
