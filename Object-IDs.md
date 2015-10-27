@@ -30,8 +30,7 @@ struct ObjectID {
     int protoId;
     GUID guid;
     struct Positional {
-      int x;
-      int y;
+      locXY pos; // Position (x,y)
       int tempId; // Unknown purpose
       int map;
     } pos;
