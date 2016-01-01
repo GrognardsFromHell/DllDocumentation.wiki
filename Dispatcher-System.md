@@ -2,7 +2,8 @@ The dispatcher system is at the core of the game's gameplay system. It is essent
 
 Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. The condition definitions are essentially a list of callbacks which you can tack onto an object's Dispatcher. These callbacks can be used to perform queries, store data, send signals (e.g. d20_send_signal function), remove other conditions, etc.
 
-When Conditions are instantiated, the result is a Condition Node (CondNode) which is appended to the Dispatcher. The CondNode stores list of arguments / data, which helps with state tracking. For example, you might have an Animal Companion CondNode which stores the proto ID of the animal companion, or a Cast Defensively CondNode which contains a flag for whether you're casting defensively or not (manipulated via the D20SendSignal function and retrieved via the D20Query function, which invoke the relevant callbacks).
+When Conditions are instantiated, the result is a Condition Node (CondNode) which is appended to the Dispatcher. The CondNode stores a list of arguments / data, which helps with state tracking. For example, you might have an Animal Companion CondNode which stores the proto ID of the animal companion, a spell-generated CondNode which contains the spell ID and remaining duration, or a Cast Defensively CondNode which contains a simple flag.
+These values can manipulated and retrieved by various functions, most notably the D20SendSignal and the D20Query function, which invoke the relevant callbacks.
 
 TODO: translate my weird names to standard event system parlance. Until then, this diagram should explain everything.
 
