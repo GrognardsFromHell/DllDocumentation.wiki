@@ -62,42 +62,42 @@ Each subsystem applies only to a single clock type and any event scheduled for a
 If the event type is associated with object handles, it will only be called upon expiry if that object handle is still valid. This restriction does not apply to the "Expire Always Callback", which will even be called if object handles are no longer valid.
 
 Id | Name | Persistent | Arg1 | Arg2 | Arg3 | Arg4 | Clock Type | Expired Callback | Expire Always Callback
---- | --- | --- | --- | --- | --- | --- | ---
-0 | Debug | No | 0x8 0x1 | | | | | | | 0 | 0x10061250 | 0x0 
-1 | Anim | Yes | 0x1 | | | | 2 | 0x1001b830 | 0x0 
-2 | Bkg Anim | No | 0x49 | | | | 0 | 0x101f5850 | 0x0 
-3 | Fidget Anim | No | 0 | | | | 0 | 0x100144c0 | 0x0 
-4 | Script | Yes | 0x489 | | | | 1 | 0x1000bea0 | 0x0 
-5 | PythonScript | Yes | 0x30000 | | | | 1 | 0x100ad560 | 0x0 
-6 | Poison | Yes | 0x51 | | | | 1 | 0x101f5850 | 0x0 
-7 | Normal Healing | Yes | 0xA | | | | 1 | 0x1007efb0 | 0x0 
-8 | Subdual Healing | Yes | 0xA | | | | 1 | 0x1007eca0 | 0x0 
-9 | Aging | Yes | 0 | | | | 1 | 0x101f5850 | 0x0 
-10 | AI | No | 0xA | | | | 1 | 0x1005f090 | 0x0 
-11 | AI Delay | Yes | 0x2 | | | | 1 | 0x100584b0 | 0x0 
-12 | Combat | Yes | 0 | | | | 1 | 0x101f5850 | 0x0 
-13 | TB Combat | Yes | 0 | | | | 0 | 0x101f5850 | 0x0 
-14 | Ambient Lighting | Yes | 0 | | | | 1 | 0x101f5850 | 0x0 
-15 | WorldMap | Yes | 0 | | | | 0 | 0x101f5850 | 0x0 
-16 | Sleeping | No | 0x1 | | | | 0 | 0x101f5850 | 0x0 
-17 | Clock | Yes | 0 | | | | 1 | 0x101f5850 | 0x0 
-18 | NPC Wait Here | Yes | 0x2 | | | | 1 | 0x100579a0 | 0x0 
-19 | MainMenu | No | 0x1 | | | | 0 | 0x101f5850 | 0x0 
-20 | Light | No | 0x9 | | | | 2 | 0x100a8010 | 0x0 
-21 | Lock | Yes | 0x2 | | | | 1 | 0x10021230 | 0x0 
-22 | NPC Respawn | Yes | 0x2 | | | | 1 | 0x1006deb0 | 0x0 
-23 | Decay Dead Bodies | Yes | 0xA | | | | 1 | 0x1007f230 | 0x0 
-24 | Item Decay | Yes | 0xA | | | | 1 | 0x101f5850 | 0x0 
-25 | Combat-Focus Wipe | Yes | 0xA | | | | 1 | 0x10080510 | 0x0 
-26 | Fade | Yes | 0x4209 | | | | 1 | 0x10051c10 | 0x0 
-27 | GFadeControl | Yes | 0 | | | | 0 | 0x101f5850 | 0x0 
-28 | Teleported | No | 0x2 | | | | 1 | 0x10025250 | 0x0 
-29 | Scenery Respawn | Yes | 0x2 | | | | 1 | 0x101f5850 | 0x0 
-30 | Random Encounters | Yes | 0 | | | | 1 | 0x1009a610 | 0x0 
-31 | objfade | Yes | 0x11 | | | | 2 | 0x1004c490 | 0x1004c570 
-32 | Action Queue | Yes | 0xA | | | | 1 | 0x100151f0 | 0x0 
-33 | Search | Yes | 0x2 | | | | 1 | 0x10046f00 | 0x0 
-34 | intgame_turnbased | No | 0x9 | | | | 0 | 0x1009a880 | 0x0 
-35 | python_dialog | Yes | 0x52 | | | | 0 | 0x100acc60 | 0x0 
-36 | encumbered complain | Yes | 0x2 | | | | 1 | 0x10037df0 | 0x0 
-37 | PythonRealtime | Yes | 0x30000 | | | | 0 | 0x100ad560 | 0x0 
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+0 | Debug | No | int32 | int32 | | | 0 | 0x10061250 | 0x0 
+1 | Anim | Yes | int32 | | | | 2 | 0x1001b830 | 0x0 
+2 | Bkg Anim | No | int32 | int32 | int32 | | 0 | 0x101f5850 | 0x0 
+3 | Fidget Anim | No | | | | | 0 | 0x100144c0 | 0x0 
+4 | Script | Yes | int32 | int32 | obj | obj | 1 | 0x1000bea0 | 0x0 
+5 | PythonScript | Yes | pythonObj | pythonObj | | | 1 | 0x100ad560 | 0x0 
+6 | Poison | Yes | int32 | obj | int32 | | 1 | 0x101f5850 | 0x0 
+7 | Normal Healing | Yes | obj | int32 | | | 1 | 0x1007efb0 | 0x0 
+8 | Subdual Healing | Yes | obj | int32 | | | 1 | 0x1007eca0 | 0x0 
+9 | Aging | Yes | | | | | 1 | 0x101f5850 | 0x0 
+10 | AI | No | obj | int32 | | | 1 | 0x1005f090 | 0x0 
+11 | AI Delay | Yes | obj | | | | 1 | 0x100584b0 | 0x0 
+12 | Combat | Yes | | | | | 1 | 0x101f5850 | 0x0 
+13 | TB Combat | Yes | | | | | 0 | 0x101f5850 | 0x0 
+14 | Ambient Lighting | Yes | | | | | 1 | 0x101f5850 | 0x0 
+15 | WorldMap | Yes | | | | | 0 | 0x101f5850 | 0x0 
+16 | Sleeping | No | int32 | | | | 0 | 0x101f5850 | 0x0 
+17 | Clock | Yes | | | | | 1 | 0x101f5850 | 0x0 
+18 | NPC Wait Here | Yes | obj | | | | 1 | 0x100579a0 | 0x0 
+19 | MainMenu | No | int32 | | | | 0 | 0x101f5850 | 0x0 
+20 | Light | No | int32 | int32 | | | 2 | 0x100a8010 | 0x0 
+21 | Lock | Yes | obj | | | | 1 | 0x10021230 | 0x0 
+22 | NPC Respawn | Yes | obj | | | | 1 | 0x1006deb0 | 0x0 
+23 | Decay Dead Bodies | Yes | obj | int32 | | | 1 | 0x1007f230 | 0x0 
+24 | Item Decay | Yes | obj | int32 | | | 1 | 0x101f5850 | 0x0 
+25 | Combat-Focus Wipe | Yes | obj | int32 | | | 1 | 0x10080510 | 0x0 
+26 | Fade | Yes | int32 | int32 | float | int32 | 1 | 0x10051c10 | 0x0 
+27 | GFadeControl | Yes | | | | | 0 | 0x101f5850 | 0x0 
+28 | Teleported | No | obj | | | | 1 | 0x10025250 | 0x0 
+29 | Scenery Respawn | Yes | obj | | | | 1 | 0x101f5850 | 0x0 
+30 | Random Encounters | Yes | | | | | 1 | 0x1009a610 | 0x0 
+31 | objfade | Yes | int32 | obj | | | 2 | 0x1004c490 | 0x1004c570 
+32 | Action Queue | Yes | obj | int32 | | | 1 | 0x100151f0 | 0x0 
+33 | Search | Yes | obj | | | | 1 | 0x10046f00 | 0x0 
+34 | intgame_turnbased | No | int32 | int32 | | | 0 | 0x1009a880 | 0x0 
+35 | python_dialog | Yes | obj | obj | int32 | | 0 | 0x100acc60 | 0x0 
+36 | encumbered complain | Yes | obj | | | | 1 | 0x10037df0 | 0x0 
+37 | PythonRealtime | Yes | pythonObj | pythonObj | | | 0 | 0x100ad560 | 0x0 
