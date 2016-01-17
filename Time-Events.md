@@ -61,7 +61,7 @@ Each subsystem applies only to a single clock type and any event scheduled for a
 
 If the event type is associated with object handles, it will only be called upon expiry if that object handle is still valid. This restriction does not apply to the "Expire Always Callback", which will even be called if object handles are no longer valid.
 
-Id | Name | field_14 | Args| Clock Type | Expired Callback | Expire Always Callback
+Id | Name | Persistent | Args| Clock Type | Expired Callback | Expire Always Callback
 --- | --- | --- | --- | --- | --- | --- | ---
 0 | Debug | 0 | 0x9 | 0 | 0x10061250 | 0x0 
 1 | Anim | 1 | 0x1 | 2 | 0x1001b830 | 0x0 
