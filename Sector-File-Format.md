@@ -23,6 +23,29 @@ In terms of floating point distances (or offsets as they are called) each tile i
 
 TODO: Document the per-tile data structure.
 
+```c
+enum FootstepMaterial : uint8_t {
+  FOOTSTEP_DIRT = 2,
+  FOOTSTEP_GRASS = 3, // Default
+  FOOTSTEP_WATER = 4,
+  FOOTSTEP_DEEPWATER = 5,
+  FOOTSTEP_ICE = 6,
+  FOOTSTEP_FIRE = 7,
+  FOOTSTEP_WOOD = 8,
+  FOOTSTEP_STONE = 9,
+  FOOTSTEP_METAL = 10,
+  FOOTSTEP_MARSH = 11
+};
+
+struct SectorTile {
+  FootstepMaterial footstepMaterial;
+  uint8_t padding[3];
+  uint32_t flags; // Mostly for blocking info
+  uint32_t unk1;
+  uint32_t unk2;
+};
+```
+
 ## Rooflist
 
 After the tile information follows something called a "rooflist", which seems to be an Arcanum leftover. ToEE just skips right past it.
