@@ -47,9 +47,10 @@ struct SectorTile {
 ```
 
 There is a special relation ship between the material and flags.
-Materials grass, water, deep water and marsh imply flag 0x10.
-Material water also implies flag 0x2.
-Material deep water implies flag 0x4.
+
+* Materials grass, water, deep water and marsh imply flag 0x10.
+* Material water also implies flag 0x2.
+* Material deep water implies flag 0x4.
 
 ## Rooflist
 
