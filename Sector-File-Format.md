@@ -23,6 +23,8 @@ In terms of floating point distances (or offsets as they are called) each tile i
 
 ```c
 enum FootstepMaterial : uint8_t {
+  FOOTSTEP_RESERVED_BLOCKING = 0, // Seems obsolete
+  FOOTSTEP_RESERVED_FLYTHRU = 1, // Seems obsolete
   FOOTSTEP_DIRT = 2,
   FOOTSTEP_GRASS = 3, // Default
   FOOTSTEP_WATER = 4,
