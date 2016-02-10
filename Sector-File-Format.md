@@ -21,8 +21,6 @@ After the light information 16 bytes per tile in the sector follow (4096 tiles t
 
 In terms of floating point distances (or offsets as they are called) each tile is sqrt(800)xsqrt(800).
 
-TODO: Document the per-tile data structure.
-
 ```c
 enum FootstepMaterial : uint8_t {
   FOOTSTEP_DIRT = 2,
