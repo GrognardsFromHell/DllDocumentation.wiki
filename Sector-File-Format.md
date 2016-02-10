@@ -46,6 +46,11 @@ struct SectorTile {
 };
 ```
 
+There is a special relation ship between the material and flags.
+Materials grass, water, deep water and marsh imply flag 0x10.
+Material water also implies flag 0x2.
+Material deep water implies flag 0x4.
+
 ## Rooflist
 
 After the tile information follows something called a "rooflist", which seems to be an Arcanum leftover. ToEE just skips right past it.
