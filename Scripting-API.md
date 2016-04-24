@@ -57,30 +57,12 @@ seems like ( location, type, ??) couldn't get it to fetch more than the person *
 * `game.obj_list(location, OLCtype)`
 Lists objects in the exact tile
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
+***
+***
 
 
+# 3. "Advanced Basics"
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#################################
-# <3> "Advanced Basics"		#
-#################################
 
 Range of numbers:
 	range(1,5) # will return [1,2,3,4]
@@ -225,34 +207,17 @@ exec()
 		print 'error'
 	fff.close()
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
+***
+***
+
+
+# 4. Reading and modifying various PC and NPC attributes
 
 
 
 
+## a. General:	
 
-
-
-
-
-
-
-
-
-
-
-#################################################################
-# <4> Reading and modifying various PC and NPC attributes	#
-#################################################################
-
-
-@覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
- a. General:	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧@
 
 
 Map, location:
@@ -316,11 +281,9 @@ Is Combat Active:
 
 
 
-@覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
- b. Stats and Skills:	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧@
+
+## b. Stats and Skills:	
+
 
 Change/get attributes/stats:
 ----------------------------
@@ -367,7 +330,7 @@ stat_save_fortitude, stat_save_reflexes, stat_save_willpower,
 
 
 
-# These checks take modifiers into account (at least racial modifiers)
+These checks take modifiers into account (at least racial modifiers)
 
 
 Hit Dice:
@@ -425,11 +388,8 @@ Category type:
 
 
 
-@覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
- c. Health and damage:	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧@
+
+## c. Health and damage:	
 
 Check if unconscious:
 
@@ -543,11 +503,9 @@ Poison / Disease List:
 	9 - Slimy Doom
 
 
-@覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
- d. Special/spell conditions:	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧・
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧@
+
+## d. Special/spell conditions:	
+
 
 D20 Query:
 ----------
@@ -762,29 +720,12 @@ game.hovered - party member you're hovering your mouse over!
 
 
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
+***
+***
 
 
+# 5. Object & Inventory Manipulation
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#########################################
-# <5> Object & Inventory Manipulation	#
-#########################################
 
 
 How to create/spawn an object:
@@ -868,30 +809,12 @@ Mark as unlootable: (won't show up when looting nor in inventory)
 Auto-equip items:
 	npc.item_wield_best_all()
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
 
+***
+***
 
+# 6. Actions
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#################################
-# <6> Actions			#
-#################################
 
 
 
@@ -1012,20 +935,12 @@ Remove from / Add to party:
 	pc.ai_follower_add(npc)
 	# will add as uncontrollable NPC
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
 
+***
+***
 
+# 7. Audiovisual Effects
 
-
-
-
-
-
-#################################
-# <7> Audiovisual Effects	#
-#################################
 
 ag_anim_get_up
 game.leader.anim_callback(ag_anim_get_up)
@@ -1125,17 +1040,8 @@ Change object's visibility/alpha over time:
 	
 	# NB: Hovering the cursor over an alpha = 0 target will still display the tooltip!
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-
-
-
-
-
-
-
-
+***
+***
 
 
 ---------------------------------------------------------------
@@ -1243,14 +1149,8 @@ Scan NPCs in the vicinity of attachee.location, and make them non-hostile
 !!ACHTUNG!! if running from san_start_combat, it is important to return SKIP_DEFAULT so they don't perform actions that could provoke AoO!
 
 	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-
-
-
-
-
+***
+***
 
 
 Display a message box (or text box, as in the tutorial):
@@ -1329,16 +1229,8 @@ ONF_WAYPOINTS_NIGHT - same, for nighttime
 ONF_USE_ALERTPOINTS - hmm...?
 
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-
-
-
-
-
-
-
+***
+***
 
 
 
@@ -1826,14 +1718,12 @@ obj_f_prototype_handle=429
 
 
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
+***
 
 
-#################################
-# <8> Caster Reference			#
-#################################
+
+# 8. Caster Reference
+
 
 
 Wizard/Cleric/Druid:
