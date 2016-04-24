@@ -16,7 +16,7 @@ Currently just dumping my notes file :)
 ### 1. General
 ### 2. [Basics](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#2-basics-1)
 ### 3. [Advanced Basics](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#3-advanced-basics-1)
-### 4. Reading and modifying various PC and NPC attributes
+### 4. [Reading and Modifying Critter attributes](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#4-reading-and-modifying-various-pc-and-npc-attributes-1)
 ####    a. General
 ####    b. Stats and skills
 ####    c. Health and damage
