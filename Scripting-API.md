@@ -211,7 +211,7 @@ exec()
 ***
 
 
-# 4. Reading and modifying various PC and NPC attributes
+# 4. Reading and Modifying Critter attributes
 
 
 
