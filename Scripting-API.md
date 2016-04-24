@@ -10,29 +10,24 @@ Currently just dumping my notes file :)
 
 
 
-## Table of Contents
+# Table of Contents
 
 
-#1 General
-<2> Basics
-<3> "Advanced Basics"
-<4> Reading and modifying various PC and NPC attributes
+## General
+## Basics
+## "Advanced Basics"
+## Reading and modifying various PC and NPC attributes
 	a. General
 	b. Stats and skills
 	c. Health and damage
 	d. Special/spell conditions
-<5> Item manipulation
-<6> Actions
-<7> Audiovisual Effects
-N. ...
-N+1. Profit!
+## Item manipulation
+## Actions
+## Audiovisual Effects
 
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-
-
+***
+***
 
 
 
