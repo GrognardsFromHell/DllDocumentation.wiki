@@ -42,18 +42,20 @@ Return a list of objects near a location: (up to a fairly large but limited radi
  360 degree cone, up to <range>, around game.leader
  Haven't tested "pathological" cases yet
 type can be: 
-`OLC_PC for PCs
-OLC_NPC for NPCs
-OLC_SCENERY for scenery objects
-OLC_GENERIC for generic objects (includes the commonly used spell_obj )
-OLC_CONTAINER for containers
-OLC_PORTAL for portals (doors, maybe more?)
+`OLC_PC for PCs<br>
+OLC_NPC for NPCs<br>
+OLC_SCENERY for scenery objects<br>
+OLC_GENERIC for generic objects (includes the commonly used spell_obj )<br>
+OLC_CONTAINER for containers<br>
+OLC_PORTAL for portals (doors, maybe more?)<br>
 OLC_ALL for all of the above and everything else`
 
 NOTE WELL: objects that are OFF (OF_OFF is set) cannot be found by this method.
 
-* game.obj_list_range # seems like ( location, type, ??) couldn't get it to fetch more than the person *exactly* in location
-	game.obj_list(location, OLCtype) - lists objects in the exact tile
+* `game.obj_list_range `
+seems like ( location, type, ??) couldn't get it to fetch more than the person *exactly* in location
+* `game.obj_list(location, OLCtype)`
+Lists objects in the exact tile
 
 覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
 	@	@	@	@	@	@	@	@	@	@	
