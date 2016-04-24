@@ -17,10 +17,10 @@ Currently just dumping my notes file :)
 ### 2. Basics
 ### 3. "Advanced Basics"
 ### 4. Reading and modifying various PC and NPC attributes
-	a. General
-	b. Stats and skills
-	c. Health and damage
-	d. Special/spell conditions
+#### a. General
+#### b. Stats and skills
+#### c. Health and damage
+#### d. Special/spell conditions
 ### 5. Item manipulation
 ### 6. Actions
 ### 7. Audiovisual Effects
