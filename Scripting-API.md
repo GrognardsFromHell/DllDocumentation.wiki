@@ -10,21 +10,10 @@ Currently just dumping my notes file :)
 
 
 
+## Table of Contents
 
 
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-	@	@	@	@	@	@	@	@	@	@	
-覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧覧
-
-
-
-
-
-#################################
-# Table of Contents		#
-#################################
-
-<1> General
+#1 General
 <2> Basics
 <3> "Advanced Basics"
 <4> Reading and modifying various PC and NPC attributes
