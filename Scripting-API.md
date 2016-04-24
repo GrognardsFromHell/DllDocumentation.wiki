@@ -17,9 +17,9 @@ Currently just dumping my notes file :)
 ### 2. [Basics](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#2-basics-1)
 ### 3. [Advanced Basics](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#3-advanced-basics-1)
 ### 4. [Reading and Modifying Critter attributes](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#4-reading-and-modifying-various-pc-and-npc-attributes-1)
-####    a. General
-####    b. Stats and skills
-####    c. Health and damage
+####    4.a. General
+####    4.b. [Stats and Skills](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#b-stats-and-skills-1)
+#### 4.c. Health and Damage
 ####    4.d. [Special/Spell Conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#d-specialspell-conditions-1)
 ### 5. [Item Manipulation](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#5-object--inventory-manipulation)
 ### 6. [Actions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#6-actions-1)
