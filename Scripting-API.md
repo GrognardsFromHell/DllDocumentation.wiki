@@ -21,7 +21,7 @@ Currently just dumping my notes file :)
 ####    b. Stats and skills
 ####    c. Health and damage
 ####    d. Special/spell conditions
-### 5. Item manipulation
+### 5. [Item Manipulation](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#5-object--inventory-manipulation)
 ### 6. [Actions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#6-actions-1)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 
