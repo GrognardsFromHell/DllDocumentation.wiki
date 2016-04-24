@@ -21,7 +21,7 @@ Currently just dumping my notes file :)
 ####    4.b. [Stats and Skills](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#b-stats-and-skills)
 #### 4.c. [Health and Damage](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#c-health-and-damage)
 ####    4.d. [Special/Spell Conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#d-specialspell-conditions)
-### 5. [Object & Inventory Manipulation](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#5-object--inventory-manipulation)
+### 5. [Object & Inventory Manipulation](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#5-object--inventory-manipulation-1)
 ### 6. [Actions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#6-actions-1)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 
