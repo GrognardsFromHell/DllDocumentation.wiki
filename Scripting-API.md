@@ -36,7 +36,8 @@ Currently just dumping my notes file :)
 
 
 Return a list of objects near a location: (up to a fairly large but limited radius - in terms of pc.distance_to(x) function, roughly 64)
-* game.obj_list_vicinity(game.leader.location, type) 
+
+* `game.obj_list_vicinity(game.leader.location, type) `
 * game.obj_list_cone(game.leader, type, range, 0, 360) 
  360 degree cone, up to <range>, around game.leader
  Haven't tested "pathological" cases yet
