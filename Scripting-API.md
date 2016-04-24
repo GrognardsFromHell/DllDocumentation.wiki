@@ -23,7 +23,7 @@ Currently just dumping my notes file :)
 ####    d. Special/spell conditions
 ### 5. Item manipulation
 ### 6. Actions
-### 7. Audiovisual Effects
+### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 
 
 ***
