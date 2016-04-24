@@ -13,17 +13,17 @@ Currently just dumping my notes file :)
 # Table of Contents
 
 
-### General
-### Basics
-### "Advanced Basics"
-### Reading and modifying various PC and NPC attributes
+### 1. General
+### 2. Basics
+### 3. "Advanced Basics"
+### 4. Reading and modifying various PC and NPC attributes
 	a. General
 	b. Stats and skills
 	c. Health and damage
 	d. Special/spell conditions
-### Item manipulation
-### Actions
-### Audiovisual Effects
+### 5. Item manipulation
+### 6. Actions
+### 7. Audiovisual Effects
 
 
 ***
