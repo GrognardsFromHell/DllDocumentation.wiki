@@ -14,7 +14,7 @@ Currently just dumping my notes file :)
 
 
 ### 1. General
-### 2. Basics
+### 2. [Basics](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#2-basics-1)
 ### 3. "Advanced Basics"
 ### 4. Reading and modifying various PC and NPC attributes
 ####    a. General
