@@ -22,7 +22,7 @@ Currently just dumping my notes file :)
 ####    c. Health and damage
 ####    d. Special/spell conditions
 ### 5. Item manipulation
-### 6. Actions
+### 6. [Actions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#6-actions-1)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 
 
