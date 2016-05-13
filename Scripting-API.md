@@ -1109,23 +1109,24 @@ Change any script's ID for particular object:
 	obj_sheker.scripts[9]=9 ## 9 is the number for san_dialog and 9 is someone's py script number         mnemonic: dying - 12 monkeys   dialogue9
 
 9 - san_dialog
-10 - san_first_heartbeat       - note - this still runs even if NPC is in your party. Also note: you should return RUN_DEFAULT or bad things can happen! (e.g. had dialogue script failures on heartbeat due to this...)
-12 - san_dying
-13 - san_enter_combat - entering combat mode
-14 - san_exit_combat - exiting combat mode; doesn't work when you're dead; works for unconscious enemies that ended battle and auto-died
-15 - san_start_combat - critter's turn; unconscious combatants execute this too BUT THEY SEEM TO EXECUTE HALF-ASSEDLY
-16 - san_end_combat - end of round; unconscious combatants execute this too BUT THEY SEEM TO EXECUTE HALF-ASSEDLY
-17 - san_buy_object
+10 - san_first_heartbeat       - note - this still runs even if NPC is in your party. Also note: you should return RUN_DEFAULT or bad things can happen! (e.g. had dialogue script failures on heartbeat due to this...)<br>
+12 - san_dying<br>
+13 - san_enter_combat - entering combat mode<br>
+14 - san_exit_combat - exiting combat mode; doesn't work when you're dead; works for unconscious enemies that ended battle and auto-died<br>
+15 - san_start_combat - critter's turn; unconscious combatants execute this too BUT THEY SEEM TO EXECUTE HALF-ASSEDLY<br>
+16 - san_end_combat - end of round; unconscious combatants execute this too BUT THEY SEEM TO EXECUTE HALF-ASSEDLY<br>
+17 - san_buy_object<br>
 19 - san_heartbeat - works for OF_OFF objects too; in combat, fires once ON THE NPC's TURN ONLY! ; doesn't work when dialogue is active; works when unconscious, but not when dead
-20 - san_leader_killing - ??
-21 - san_insert_item - an item associated with this script will activate it when you insert the item into a container (possibly an NPCs body too?)
-22 - san_will_kos
-23 - san_taking_damage
-24 - san_wield_on 
-28 - san_remove_item
-36 - san_join  (0x24h)
-37 - san_disband (0x25h)
-38 - san_new_map
+20 - san_leader_killing - ??<br>
+21 - san_insert_item - an item associated with this script will activate it when you insert the item into a container (possibly an NPCs body too?)<br>
+22 - san_will_kos<br>
+23 - san_taking_damage<br>
+24 - san_wield_on <br>
+28 - san_remove_item<br>
+36 - san_join  (0x24h)<br>
+37 - san_disband (0x25h)<br>
+38 - san_new_map<br>
+39 - san_trap<br>
 41 - san_spell_cast(attachee, triggerer, spell) - triggered when you cast a spell on attachee
 
 Execute one of the above scripts: (AWESOME!)
