@@ -29,6 +29,5 @@ Bonus type | Known uses
 34 | - Skill Competence Bonus, Guidance, Potion of Heroism/SuperHeroism (0x100d2b40), Armor Shadow / Silent Moves (0x10102370; registers as "feat"), Charisma Competence Bonus (0x10104880; feat (probably for paladins???)), Bracers of Archery To Hit (Feat)
 36 | - Spell Resistance?
 37 | - Bracers of Archery cap
-
 40 | - Divine Power to Hit Bonus (NEW!)
 99 | - Special Equipment Skill Bonus (NEW!)
