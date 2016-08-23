@@ -2,7 +2,7 @@ Info about bonus types collected from analyzing many bonus_add calls for various
 
 Types with no stacking limits: 0, 8, 21
 
-Bonus type | Known uses
+Bonus type | Interpretation / Known uses
 --- | ---
 0 | generic (no stacking limit)
 1 | - Initial Value, Thieves' Tools / Bardic Ins. (penalty only), Max Dex Bonus,  Armor Penalty, Divine Power To Hit bonus capper, Magic Stone To Hit Bonus 2, Magic Fang To Hit Bonus 2
