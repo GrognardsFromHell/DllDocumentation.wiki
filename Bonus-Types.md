@@ -1,6 +1,6 @@
-## Bonus Types
+Info about bonus types collected from analyzing many bonus_add calls for various conditions.
 
-types with no stacking limits: 0, 8, 21
+Types with no stacking limits: 0, 8, 21
 
 Bonus type | Known uses
 --- | ---
