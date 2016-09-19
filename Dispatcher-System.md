@@ -7,6 +7,23 @@ It is essentially an **Event system**, which is also coupled to a state keeping 
 
 This triggers an Event that tells the engine that obj is looking to get its Base To Hit Bonus. It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
 
+## Barbarian
+
+Arguments: 0
+
+**Dispatcher Hooks:**
+
+Dispatcher Type | Key | Data1 | Data2 | Callback
+--- | --- | --- | --- | ---
+ConditionAddPre | &mdash; | Barbarian (Cond Ref) | 0x0 | 0x100ecf30 
+ToHitBonusBase | &mdash; | 0x7 | 0x0 | 0x100fdf90 
+SaveThrowLevel | DK_SAVE_FORTITUDE | 0x7 | 0x0 | 0x100fe070 
+SaveThrowLevel | DK_SAVE_REFLEX | 0x7 | 0x0 | 0x100fe0c0 
+SaveThrowLevel | DK_SAVE_WILL | 0x7 | 0x0 | 0x100fe0c0 
+GetAC | &mdash; | 0x7 | 0x0 | 0x100feac0 
+GetAC | 0x8 | 0x7 | 0x0 | 0x100feb30 
+TakingDamage2 | &mdash; | 0x0 | 0x0 | **0x100feba0** 
+
 When an Event is triggered by the engine, it creates an **Event Object** that holds and aggregates various kinds of data, depending on the context. It is the modified by **callback hooks** which are attached to a character.
 
 In the To Hit Bonus example, the Event Object contains a **Bonus List**. 
