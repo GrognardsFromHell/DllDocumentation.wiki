@@ -45,7 +45,7 @@ The **Key** field is basically a sub-type of the Event Type. A common example is
 
 **Data1/Data2** are generic pieces of data which may be used to customize a generic callback (e.g. Damage Type flags for a Damage Resistance callback), or contain a reference to a string or another Condition definition.
 
-You've probably seen conditions applied to game characters in ToEE's various script files. For example, the script file for the spell Aid (scr\Spell001 - Aid.py) does:
+You've probably seen conditions applied to game characters in ToEE's various script files. For example, from the script file _scr\Spell001 - Aid.py_:
 
     target_item.obj.condition_add_with_args( 'sp-Aid', spell.id, spell.duration, 0 )
 
