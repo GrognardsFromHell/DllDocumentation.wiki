@@ -41,7 +41,8 @@ An Event Object is created whenever the game dispatches an event. It holds and a
 
 In the To Hit Bonus example, the Event Object happens to contain a **[Bonus List](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/common.h#L110)**. This Bonus List, stored within the Event Object, is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
 
-    struct DispIoAttackBonus : DispIO { // The event object for getting Attack Bonuses and Armor Class
+    // The event object for getting Attack Bonuses and Armor Class
+    struct DispIoAttackBonus : DispIO { 
 	    int field_4;
 	    AttackPacket attackPacket;
 	    BonusList bonlist;
