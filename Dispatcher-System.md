@@ -6,7 +6,7 @@ It is essentially an **Event system**, which is also coupled to a state keeping 
 Events are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. To illustrate, the game engine might do something like this:<br><br>
 `toHitBonus = Dispatch(obj, dispTypeToHitBonusBase, eventObj) `
 
-In this case, the **Event Type** (or **Dispatch Type**) is _dispTypeToHitBonusBase_. This triggers an Event that tells the engine that **obj** is looking to get its Base To Hit Bonus (BAB). It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
+In this case, the **Event Type** (or **Dispatch Type**) is _dispTypeToHitBonusBase_. This function call triggers an Event that tells the engine that **obj** is looking to get its Base To Hit Bonus (BAB). It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
 
 Let's take a look at the **[Barbarian](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian)** condition for example.
 
