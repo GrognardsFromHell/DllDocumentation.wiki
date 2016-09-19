@@ -41,10 +41,16 @@ As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/D
 
 Each Condition definition holds a list of callbacks associated with an Event and a couple of predefined parameters (Data1, Data2). 
 
-### Condition Arguments 
-A Condition also defines the number of **Arguments** it has - these are internal variables used for state keeping.
+You've probably seen conditions applied to game characters in ToEE's various script files. For example, the script file for the spell Aid (scr\Spell001 - Aid.py) does:
 
-For example, [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)) usually hold the Spell ID in their first argument, and Remaining Duration in the second argument.
+    target_item.obj.condition_add_with_args( 'sp-Aid', spell.id, spell.duration, 0 )
+
+This creates an instance of the ['sp-Aid' condition](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-aid), and supplies it to the target with three values unique to that instance: spell ID, spell duration, and 0. These are the condition **Arguments**.
+
+### Condition Arguments 
+Each Condition defines the number of Arguments it has - these are internal variables used for state keeping.
+
+In the above example for 'sp-Aid', as with most other [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)), the Spell ID is stored in the first argument, and the Remaining Duration is usually in the second argument. The third argument is usually a spell specific parameter, e.g. the for the Fire Shield spell it contains the Element type.
 
 ### Condition Nodes
 
@@ -54,7 +60,7 @@ A Condition Node holds a reference to the general Condition Definition, and stor
 
 E.g. when you apply the _sp-Aid_ Spell Effect condition to a character
 
-    target_item.obj.condition_add_with_args( 'sp-Aid', spell.id, spell.duration, 0 )
+
 
 These values can manipulated and retrieved by various functions, most notably the D20SendSignal and the D20Query function, which invoke the relevant callbacks.
 
