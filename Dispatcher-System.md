@@ -9,6 +9,8 @@ This triggers an Event that tells the engine that **obj** is looking to get its 
 
 Let's take a look at the **[Barbarian](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian)** condition for example.
 
+***
+
 ### Barbarian
 Arguments: 0
 
@@ -24,6 +26,8 @@ SaveThrowLevel | DK_SAVE_WILL | 0x7 | 0x0 | 0x100fe0c0
 GetAC | &mdash; | 0x7 | 0x0 | 0x100feac0 
 GetAC | 0x8 | 0x7 | 0x0 | 0x100feb30 
 TakingDamage2 | &mdash; | 0x0 | 0x0 | **0x100feba0** 
+
+***
 
 You can see it has various Events, and each Event is associated with a callback (specified as a function address within temple.dll) that is in charge of handling that Event.
 
