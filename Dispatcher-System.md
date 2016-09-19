@@ -54,8 +54,9 @@ In the above example for 'sp-Aid', as with most other [Spell Effect conditions](
 
 These values are accessible to the callback hooks. Thus they can be retrieved and/or manipulated. For example, you often use a D20Query event to retrieve data, and a D20SendSignal event to change data. In the python layer this might appear as
 
-    obj.d20_query_get_data(...)
     obj.d20_send_signal(S_SetPowerAttack, 5)
+
+As you can see, the [Power Attack](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#power-attack) has a hook for D20SendSignal.
 
 ### Condition Nodes
 
