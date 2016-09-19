@@ -14,7 +14,7 @@ Arguments: 0
 
 **Dispatcher Hooks:**
 
-Dispatcher Type | Key | Data1 | Data2 | Callback
+Event Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | Barbarian (Cond Ref) | 0x0 | 0x100ecf30 
 ToHitBonusBase | &mdash; | 0x7 | 0x0 | 0x100fdf90 
