@@ -49,7 +49,7 @@ You've probably seen conditions applied to game characters in ToEE's various scr
 
     target_item.obj.condition_add_with_args( 'sp-Aid', spell.id, spell.duration, 0 )
 
-This creates an instance of the ['sp-Aid' condition](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-aid), and applies it to the target along with three values unique to that instance. In this case spell ID, spell duration, and 0. These are the condition **Arguments**.
+This creates an instance of the ['sp-Aid' condition](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-aid), and applies it to the target along with three **Condition Arguments** - values unique to that instance.
 
 ### Condition Arguments 
 Each Condition defines the number of Arguments it has - these are internal variables used for state keeping.
