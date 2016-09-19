@@ -1,4 +1,11 @@
-The dispatcher system is at the core of the game's gameplay system. It is essentially an Event system (a list of callback hooks) coupled to a state keeping system which represent Conditions applied to a game object.
+The Dispatcher system is at the core of the game's gameplay system.
+
+It is essentially an **Event system**, which is also coupled to a state keeping system applied to each game character / object via **Conditions**.
+
+Events are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus.
+
+When an Event is triggered by the engine, it creates an **Event Object** that holds various kinds of data, depending on the context. is the modified by **callbacks**. , in this particular case, contains a Bonus List. This event triggers callbacks attached to the character.
+which represent Conditions applied to a game object.
 
 Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. The condition definitions are essentially a list of callbacks which you can tack onto an object's Dispatcher. These callbacks can be used to perform queries, store data, send signals (e.g. d20_send_signal function), remove other conditions, etc.
 
