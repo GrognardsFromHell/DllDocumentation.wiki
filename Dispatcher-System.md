@@ -7,8 +7,9 @@ It is essentially an **Event system**, which is also coupled to a state keeping 
 
 This triggers an Event that tells the engine that obj is looking to get its Base To Hit Bonus. It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
 
-## Barbarian
+Let's take a look at the **Barbarian** condition for example.
 
+### Barbarian
 Arguments: 0
 
 **Dispatcher Hooks:**
