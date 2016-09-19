@@ -3,7 +3,7 @@ The Dispatcher system is at the core of the game's gameplay system.
 It is essentially an **Event system**, which is also coupled to a state keeping system applied to each game character / object via [**Conditions**](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)).
 
 ## Events
-**Events** are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. To illustrate, the game engine might do something like this:<br><br>
+Events are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. To illustrate, the game engine might do something like this:<br><br>
 `toHitBonus = Dispatch(obj, dispTypeToHitBonusBase, eventObj) `
 
 This triggers an Event that tells the engine that **obj** is looking to get its Base To Hit Bonus. It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
