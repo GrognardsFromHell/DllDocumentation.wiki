@@ -36,7 +36,12 @@ You can see it has various Event entries. Each Event entry is associated with a 
 
 How is information relayed from the callback to the calculation of value? This is done through the **Event Object**.
 
-An Event Object is created whenever the game dispatches an event. It holds and aggregates various kinds of data, depending on the context. In the To Hit Bonus example, the Event Object happens to contain a **Bonus List**. This Bonus List stored within the Event Object is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
+### Event Object
+An Event Object is created whenever the game dispatches an event. It holds and aggregates various kinds of data, depending on the context. 
+
+In the To Hit Bonus example, the Event Object happens to contain a **Bonus List**. This Bonus List, stored within the Event Object, is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
+
+Each Event Type has a particular Event Object associated with it. It may be initiated with various kinds and values of data, depending on context. See [dispatcher.h](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/dispatcher.h) for more details.
 
 ## Conditions
 As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. 
