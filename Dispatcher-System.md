@@ -37,11 +37,16 @@ How is information relayed from the callback to the calculation of value? This i
 An Event Object is created whenever the game dispatches an event. It holds and aggregates various kinds of data, depending on the context. In the To Hit Bonus example, the Event Object contains a **Bonus List**. It is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
 
 ## Conditions
-As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. Each Condition definition holds a list of callbacks and predefined parameters. It also defines a number of **Arguments** which are used for state keeping - for example, [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)) usually hold the Spell ID in their first argument.
+As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. Each Condition definition holds a list of callbacks associated with an Event and a couple of predefined parameters (Data1, Data2). It also defines the number of **Arguments** - which are internal variables used for state keeping.
 
-Whenever a Condition is instantiated onto a character (game object), it attaches these callbacks onto its **Dispatcher Object**. These callbacks can be used to perform queries, store data, send signals (e.g. d20_send_signal function), remove other conditions, etc.
+For example, [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)) usually hold the Spell ID in their first argument, and Remaining Duration in the second argument.
 
-When Conditions are instantiated, the result is a Condition Node (CondNode) which is appended to the Dispatcher. The CondNode stores a list of arguments / data, which helps with state tracking. For example, you might have an Animal Companion CondNode which stores the proto ID of the animal companion, a spell-generated CondNode which contains the spell ID and remaining duration, or a Cast Defensively CondNode which contains a simple flag.
+**Q:** Where are these arguments held?
+
+Whenever a Condition is instantiated onto a character (a game object), it creates a **Condition Node**.
+
+A Condition Node holds a reference to the general Condition Definition, and stores the argument values particular to that instance. E.g. the Spell ID in the above example
+
 These values can manipulated and retrieved by various functions, most notably the D20SendSignal and the D20Query function, which invoke the relevant callbacks.
 
 TODO: translate my weird names to standard event system parlance. Until then, this diagram should explain everything.
