@@ -42,11 +42,11 @@ An Event Object is created whenever the game dispatches an event. It holds and a
 In the To Hit Bonus example, the Event Object happens to contain a **Bonus List**. This Bonus List, stored within the Event Object, is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
 
     struct DispIoAttackBonus : DispIO { // DispIoType 5
-	int field_4;
-	AttackPacket attackPacket;
-	BonusList bonlist;
-	DispIoAttackBonus();
-	int Dispatch(objHndl obj, objHndl obj2, enum_disp_type dispType, D20DispatcherKey key);
+	    int field_4;
+	    AttackPacket attackPacket;
+	    BonusList bonlist;
+	    DispIoAttackBonus();
+	    int Dispatch(objHndl obj, objHndl obj2, enum_disp_type dispType, D20DispatcherKey key);
     };
 
 Each Event Type has a particular Event Object associated with it. It may be initiated with various kinds and values of data, depending on context. See [dispatcher.h](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/dispatcher.h) for more details.
