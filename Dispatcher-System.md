@@ -46,6 +46,7 @@ In the To Hit Bonus example, the Event Object happens to contain a **[Bonus List
 	    int field_4;
 	    AttackPacket attackPacket;
 	    BonusList bonlist;
+    
 	    DispIoAttackBonus();
 	    int Dispatch(objHndl obj, objHndl obj2, enum_disp_type dispType, D20DispatcherKey key);
     };
