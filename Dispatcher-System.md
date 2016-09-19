@@ -45,12 +45,17 @@ You've probably seen conditions applied to game characters in ToEE's various scr
 
     target_item.obj.condition_add_with_args( 'sp-Aid', spell.id, spell.duration, 0 )
 
-This creates an instance of the ['sp-Aid' condition](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-aid), and supplies it to the target with three values unique to that instance: spell ID, spell duration, and 0. These are the condition **Arguments**.
+This creates an instance of the ['sp-Aid' condition](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-aid), and applies it to the target along with three values unique to that instance: spell ID, spell duration, and 0. These are the condition **Arguments**.
 
 ### Condition Arguments 
 Each Condition defines the number of Arguments it has - these are internal variables used for state keeping.
 
 In the above example for 'sp-Aid', as with most other [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)), the Spell ID is stored in the first argument, and the Remaining Duration is usually in the second argument. The third argument is usually a spell specific parameter, e.g. the for the Fire Shield spell it contains the Element type.
+
+These values are accessible to the callback hooks. Thus they can be retrieved and/or manipulated. For example, you often use a D20Query event to retrieve data, and a D20SendSignal event to change data. In the python layer this might appear as
+
+    obj.d20_query_get_data(...)
+    obj.d20_send_signal(S_SetPowerAttack, 5)
 
 ### Condition Nodes
 
@@ -58,11 +63,8 @@ Whenever a Condition is instantiated onto a character (a game object), it create
 
 A Condition Node holds a reference to the general Condition Definition, and stores the argument values particular to that instance. 
 
-E.g. when you apply the _sp-Aid_ Spell Effect condition to a character
+A Condition Node can generally be instantiated multiple times, though most of the Conditions prevent that with a standard callback that checks if the condition had already been applied. The relevant event is ConditionAddPre, which is triggered at the beginning of Condition application and may abort it.
 
-
-
-These values can manipulated and retrieved by various functions, most notably the D20SendSignal and the D20Query function, which invoke the relevant callbacks.
 
 TODO: translate my weird names to standard event system parlance. Until then, this diagram should explain everything.
 
