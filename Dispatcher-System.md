@@ -6,7 +6,7 @@ It is essentially an **Event system**, which is also coupled to a state keeping 
 Events are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. To illustrate, the game engine might do something like this:<br><br>
 `toHitBonus = Dispatch(obj, dispTypeToHitBonusBase, eventObj) `
 
-This triggers an Event that tells the engine that **obj** is looking to get its Base To Hit Bonus. It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
+In this case, the **Event Type** (or **Dispatch Type**) is _dispTypeToHitBonusBase_. This triggers an Event that tells the engine that **obj** is looking to get its Base To Hit Bonus (BAB). It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
 
 Let's take a look at the **[Barbarian](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian)** condition for example.
 
@@ -30,13 +30,16 @@ TakingDamage2 | &mdash; | 0x0 | 0x0 | **0x100feba0**
 
 ***
 
-You can see it has various Events, and each Event is associated with a callback (specified as a function address within temple.dll) that is in charge of handling that Event.
+You can see it has various Events. Each Event is associated with a **callback hook** (specified as a function address within temple.dll) that is in charge of handling that Event.
 
-When an Event is triggered by the engine, it creates an **Event Object** that holds and aggregates various kinds of data, depending on the context. It is the modified by **callback hooks** which are attached to a character.
+How is information relayed from the callback to the calculation of value? This is done through the **Event Object**.
 
-In the To Hit Bonus example, the Event Object contains a **Bonus List**. 
+An Event Object is created whenever the game dispatches an event. It holds and aggregates various kinds of data, depending on the context. In the To Hit Bonus example, the Event Object contains a **Bonus List**. It is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
 
-Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. The condition definitions are essentially a list of callbacks which you can tack onto an object's Dispatcher. These callbacks can be used to perform queries, store data, send signals (e.g. d20_send_signal function), remove other conditions, etc.
+
+As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. Each Condition definition holds a list of callbacks and predefined parameters. It also defines a number of **Arguments** which are used for state keeping - for example, [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)) usually hold the Spell ID in their first argument.
+
+Whenever a Condition is instantiated onto a character (game object), it attaches these callbacks onto its **Dispatcher Object**. These callbacks can be used to perform queries, store data, send signals (e.g. d20_send_signal function), remove other conditions, etc.
 
 When Conditions are instantiated, the result is a Condition Node (CondNode) which is appended to the Dispatcher. The CondNode stores a list of arguments / data, which helps with state tracking. For example, you might have an Animal Companion CondNode which stores the proto ID of the animal companion, a spell-generated CondNode which contains the spell ID and remaining duration, or a Cast Defensively CondNode which contains a simple flag.
 These values can manipulated and retrieved by various functions, most notably the D20SendSignal and the D20Query function, which invoke the relevant callbacks.
