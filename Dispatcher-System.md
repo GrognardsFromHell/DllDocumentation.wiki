@@ -32,7 +32,7 @@ TakingDamage2 | &mdash; | 0x0 | 0x0 | **0x100feba0**
 
 ***
 
-You can see it has various Event entries. Each Event entry is associated with a **callback hook** (specified as a function address within temple.dll) that is in charge of handling that Event.
+You can see it has various Event entries. Each Event entry is associated with a **callback hook** (a function address within temple.dll that specifies the callback to use), which is in charge of handling that Event.
 
 How is information relayed from the callback to the calculation of value? This is done through the **Event Object**.
 
