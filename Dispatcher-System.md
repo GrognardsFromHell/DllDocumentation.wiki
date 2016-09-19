@@ -37,15 +37,24 @@ How is information relayed from the callback to the calculation of value? This i
 An Event Object is created whenever the game dispatches an event. It holds and aggregates various kinds of data, depending on the context. In the To Hit Bonus example, the Event Object contains a **Bonus List**. It is then modified by the various callback hooks which are attached to a character, such as from the above Barbarian Condition.
 
 ## Conditions
-As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. Each Condition definition holds a list of callbacks associated with an Event and a couple of predefined parameters (Data1, Data2). It also defines the number of **Arguments** - which are internal variables used for state keeping.
+As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. 
+
+Each Condition definition holds a list of callbacks associated with an Event and a couple of predefined parameters (Data1, Data2). 
+
+### Condition Arguments 
+A Condition also defines the number of **Arguments** it has - these are internal variables used for state keeping.
 
 For example, [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)) usually hold the Spell ID in their first argument, and Remaining Duration in the second argument.
 
-**Q: Where are these arguments held?**
+### Condition Nodes
 
 Whenever a Condition is instantiated onto a character (a game object), it creates a **Condition Node**.
 
-A Condition Node holds a reference to the general Condition Definition, and stores the argument values particular to that instance. E.g. the Spell ID in the above example
+A Condition Node holds a reference to the general Condition Definition, and stores the argument values particular to that instance. 
+
+E.g. when you apply the _sp-Aid_ Spell Effect condition to a character
+
+    target_item.obj.condition_add_with_args( 'sp-Aid', spell.id, spell.duration, 0 )
 
 These values can manipulated and retrieved by various functions, most notably the D20SendSignal and the D20Query function, which invoke the relevant callbacks.
 
