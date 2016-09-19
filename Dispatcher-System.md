@@ -41,7 +41,7 @@ As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/D
 
 For example, [Spell Effect conditions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)) usually hold the Spell ID in their first argument, and Remaining Duration in the second argument.
 
-**Q:** Where are these arguments held?
+**Q: Where are these arguments held?**
 
 Whenever a Condition is instantiated onto a character (a game object), it creates a **Condition Node**.
 
