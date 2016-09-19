@@ -2,8 +2,8 @@ The Dispatcher system is at the core of the game's gameplay system.
 
 It is essentially an **Event system**, which is also coupled to a state keeping system applied to each game character / object via [**Conditions**](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)).
 
-**Events** are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. The game engine might do something like this:<br>
-    asd
+**Events** are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. To illustrate, the game engine might do something like this:<br>
+`toHitBonus = Dispatch(obj, dispTypeToHitBonusBase, eventObj) `
 
 When an Event is triggered by the engine, it creates an **Event Object** that holds and aggregates various kinds of data, depending on the context. It is the modified by **callback hooks** which are attached to a character.
 
