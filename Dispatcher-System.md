@@ -79,8 +79,6 @@ These values are accessible to the callback hooks. Thus they can be retrieved an
 
     obj.d20_send_signal(S_SetPowerAttack, 5)
 
-As you can see, the [Power Attack](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#power-attack) has a hook for D20SendSignal, which is in charge of setting the power attack level (in the above case it will try to set it to 5).
-
 ***
 #### Power Attack
 Arguments: 3
@@ -98,6 +96,7 @@ D20Signal | DK_SIG_SetPowerAttack | 0x0 | 0x0 | **0x100f8660**
 
 ***
 
+As you can see, the [Power Attack](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#power-attack) has a hook for D20SendSignal, which is in charge of setting the power attack level (in the above case it will try to set it to 5).
 
 ### Condition Nodes
 
