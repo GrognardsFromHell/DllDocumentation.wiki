@@ -39,7 +39,7 @@ An Event Object is created whenever the game dispatches an event. It holds and a
 ## Conditions
 As you can see from the [Condition Lists](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)), Conditions encompass things like spell effects, class/race abilities and modifiers, feats, immunities, etc. 
 
-Each Condition definition holds a list of callbacks associated with an Event and a couple of predefined parameters (Data1, Data2). 
+Each Condition definition holds a list of callbacks associated with an Event and a couple of predefined parameters (Data1, Data2). The Key field is basically a sub-type of the Event Type, and Data1/Data2 are generic pieces of data which may be used to customize a generic callback (e.g. Damage Type flags for a Damage Resistance callback).
 
 You've probably seen conditions applied to game characters in ToEE's various script files. For example, the script file for the spell Aid (scr\Spell001 - Aid.py) does:
 
@@ -65,7 +65,7 @@ Arguments: 3
 
 **Dispatcher Hooks:**
 
-Dispatcher Type | Key | Data1 | Data2 | Callback
+Event Type | Key | Data1 | Data2 | Callback
 --- | --- | --- | --- | ---
 ConditionAddPre | &mdash; | Power Attack (Cond Ref) | 0x0 | 0x100ecf30 
 ConditionAdd | &mdash; | 0x0 | 0x0 | 0x100ed110 
