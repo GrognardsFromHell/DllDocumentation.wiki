@@ -7,7 +7,7 @@ It is essentially an **Event system**, which is also coupled to a state keeping 
 
 This triggers an Event that tells the engine that **obj** is looking to get its Base To Hit Bonus. It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
 
-Let's take a look at the **Barbarian** condition for example.
+Let's take a look at the **[Barbarian](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian)** condition for example.
 
 ### Barbarian
 Arguments: 0
@@ -24,6 +24,8 @@ SaveThrowLevel | DK_SAVE_WILL | 0x7 | 0x0 | 0x100fe0c0
 GetAC | &mdash; | 0x7 | 0x0 | 0x100feac0 
 GetAC | 0x8 | 0x7 | 0x0 | 0x100feb30 
 TakingDamage2 | &mdash; | 0x0 | 0x0 | **0x100feba0** 
+
+You can see it has various Events, and each Event is associated with a callback (specified as a function address within temple.dll) that is in charge of handling that Event.
 
 When an Event is triggered by the engine, it creates an **Event Object** that holds and aggregates various kinds of data, depending on the context. It is the modified by **callback hooks** which are attached to a character.
 
