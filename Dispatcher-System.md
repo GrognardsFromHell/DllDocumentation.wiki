@@ -5,6 +5,8 @@ It is essentially an **Event system**, which is also coupled to a state keeping 
 **Events** are most often just queries performed by the engine to obtain a value, such as getting a character's To Hit bonus. To illustrate, the game engine might do something like this:<br><br>
 `toHitBonus = Dispatch(obj, dispTypeToHitBonusBase, eventObj) `
 
+This triggers an Event that tells the engine that obj is looking to get its Base To Hit Bonus. It is then up to the various **Conditions** applied to the character to fill in the bonuses, e.g. from its [character class](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#barbarian) or a [spell](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects)#sp-divine-power).
+
 When an Event is triggered by the engine, it creates an **Event Object** that holds and aggregates various kinds of data, depending on the context. It is the modified by **callback hooks** which are attached to a character.
 
 In the To Hit Bonus example, the Event Object contains a **Bonus List**. 
