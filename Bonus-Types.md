@@ -20,6 +20,7 @@ Bonus type | Interpretation / Known uses
 13 | - morale (?)   used by cause fear,  Aid To Hit Bonus 2, Bless To Hit Bonus 2, Bane To Hit Bonus 2, Heroism To Hit Bonus 2, Aura Of Courage saving throw
 14 | - Prayer, Divine Favor
 15 | - Saving Throw Resisance Bonus, Luck Poison Save Bonus
+18 | - Insight Bonus (True Strike)
 21 | - Circumstance Bonus (no stacking limit)   Potion of hiding/sneaking 0x100d2b20, Thieves Tools Masterwork (0x10104530), Cooperation Bonus (secret door search)
 28 | - Armor Bonus, Gaseous Form AC Bonus Cap 0, Mage Armor AC bonus
 29 | - Two Weapon Defense, Shield AC Bonus, Buckler AC Bonus, Shield Spell AC Bonus, Shield of Faith AC Bonus
