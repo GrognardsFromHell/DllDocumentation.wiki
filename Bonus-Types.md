@@ -30,4 +30,5 @@ Bonus type | Interpretation / Known uses
 36 | - Spell Resistance?
 37 | - Bracers of Archery cap
 40 | - Divine Power to Hit Bonus (NEW!)
+41 | - Insight Bonus (NEW!) used for Psi Speed Of Thought feat
 99 | - Special Equipment Skill Bonus (NEW!)
