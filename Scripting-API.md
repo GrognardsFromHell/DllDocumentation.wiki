@@ -42,14 +42,14 @@ Return a list of objects near a location: (up to a fairly large but limited radi
 * `game.obj_list_cone(game.leader, type, range, 0, 360) `
  360 degree cone, up to <range>, around game.leader
  Haven't tested "pathological" cases yet
-type can be: 
-OLC_PC for PCs<br>
-OLC_NPC for NPCs<br>
-OLC_SCENERY for scenery objects<br>
-OLC_GENERIC for generic objects (includes the commonly used spell_obj )<br>
-OLC_CONTAINER for containers<br>
-OLC_PORTAL for portals (doors, maybe more?)<br>
-OLC_ALL for all of the above and everything else
+type can be: <br>
+    OLC_PC for PCs<br>
+    OLC_NPC for NPCs<br>
+    OLC_SCENERY for scenery objects<br>
+    OLC_GENERIC for generic objects (includes the commonly used spell_obj )<br>
+    OLC_CONTAINER for containers<br>
+    OLC_PORTAL for portals (doors, maybe more?)<br>
+    OLC_ALL for all of the above and everything else
 
 NOTE WELL: objects that are OFF (OF_OFF is set) cannot be found by this method.
 
