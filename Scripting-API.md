@@ -26,7 +26,7 @@ Currently just dumping my notes file :)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 ### 8. [Caster Reference](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#8-caster-reference-1)
 ### 9. [PyObjHandle Methods List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#9-pyobjhandle-methods-list-1)
-### 10. PyGame Methods List
+### 10. [PyGame Methods List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#10-pygame-methods-list-1)
 
 ***
 ***
@@ -1969,6 +1969,8 @@ Wizard feats:
     { "unconceal", PyObjHandle_Unconceal, METH_VARARGS, NULL },
 
 #10. PyGame Methods List
+
+These are the methods you can use from the predefined `game` object.
 
     { "create_history_freeform", PyGame_CreateHistoryFreeform, METH_VARARGS, NULL },
     {"fade_and_teleport", PyGame_FadeAndTeleport, METH_VARARGS, NULL},
