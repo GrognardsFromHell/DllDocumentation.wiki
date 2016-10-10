@@ -26,6 +26,7 @@ Currently just dumping my notes file :)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 ### 8. [Caster Reference](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#8-caster-reference-1)
 ### 9. [PyObjHandle Methods List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#9-pyobjhandle-methods-list-1)
+### 10. PyGame Methods List
 
 ***
 ***
@@ -1966,3 +1967,65 @@ Wizard feats:
     {"turn_towards", PyObjHandle_TurnTowards, METH_VARARGS, NULL},
     {"trip_check", PyObjHandle_TripCheck, METH_VARARGS, NULL },
     { "unconceal", PyObjHandle_Unconceal, METH_VARARGS, NULL },
+
+#10. PyGame Methods List
+
+    { "create_history_freeform", PyGame_CreateHistoryFreeform, METH_VARARGS, NULL },
+    {"fade_and_teleport", PyGame_FadeAndTeleport, METH_VARARGS, NULL},
+    {"fade", PyGame_Fade, METH_VARARGS, NULL},
+    { "fnn", PyGame_FindNpcNear, METH_VARARGS, NULL },
+    {"party_size", PyGame_PartySize, METH_VARARGS, NULL},
+    {"party_pc_size", PyGame_PartyPcSize, METH_VARARGS, NULL},
+    {"party_npc_size", PyGame_PartyNpcSize, METH_VARARGS, NULL},
+    {"obj_list", PyGame_ObjList, METH_VARARGS, NULL},
+    {"obj_list_vicinity", PyGame_ObjListVicinity, METH_VARARGS, NULL},
+    {"obj_list_range", PyGame_ObjListRange, METH_VARARGS, NULL},
+    {"obj_list_cone", PyGame_ObjListCone, METH_VARARGS, NULL},
+    {"sound", PyGame_Sound, METH_VARARGS, NULL},
+    // Not implemented, because it needs internal knowledge about the sound coordinate space
+    // {"sound_local_xy", PyGame_SoundLocalXY, METH_VARARGS, NULL},
+    {"sound_local_obj", PyGame_SoundLocalObj, METH_VARARGS, NULL},
+    {"sound_local_loc", PyGame_SoundLocalLoc, METH_VARARGS, NULL},
+    {"particles", PyGame_Particles, METH_VARARGS, NULL},
+    {"obj_create", PyGame_ObjCreate, METH_VARARGS, NULL},
+    {"timeevent_add", PyGame_TimeEventAdd, METH_VARARGS, NULL},
+    {"timevent_add", PyGame_TimeEventAdd, METH_VARARGS, NULL},
+    {"map_flags", PyGame_MapFlags, METH_VARARGS, NULL},
+    {"particles_kill", PyGame_ParticlesKill, METH_VARARGS, NULL},
+    {"particles_end", PyGame_ParticlesEnd, METH_VARARGS, NULL},
+    {"savegame", PyGame_SaveGame, METH_VARARGS, NULL},
+    {"loadgame", PyGame_LoadGame, METH_VARARGS, NULL},
+    {"update_combat_ui", PyGame_UpdateCombatUi, METH_VARARGS, NULL},
+    {"update_party_ui", PyGame_UpdatePartyUi, METH_VARARGS, NULL},
+    {"random_range", PyGame_RandomRange, METH_VARARGS, NULL},
+    {"target_random_tile_near_get", PyGame_TargetRandomTileNearGet, METH_VARARGS, NULL},
+    {"get_stat_mod", PyGame_GetStatMod, METH_VARARGS, NULL},
+    {"ui_show_worldmap", PyGame_UiShowWorldmap, METH_VARARGS, NULL},
+    {"worldmap_travel_by_dialog", PyGame_WorldmapTravelByDialog, METH_VARARGS, NULL},
+    {"pfx_call_lightning", PyGame_PfxCallLightning, METH_VARARGS, NULL},
+    {"pfx_chain_lightning", PyGame_PfxChainLightning, METH_VARARGS, NULL},
+    {"pfx_lightning_bolt", PyGame_PfxLightningBolt, METH_VARARGS, NULL},
+    {"gametime_add", PyGame_GametimeAdd, METH_VARARGS, NULL},
+    {"is_outdoor", PyGame_IsOutdoor, METH_VARARGS, NULL},
+    { "scroll_to", PyGame_ScrollTo, METH_VARARGS, NULL },
+    {"shake", PyGame_Shake, METH_VARARGS, NULL},
+    {"moviequeue_add", PyGame_MoviequeueAdd, METH_VARARGS, NULL},
+    {"moviequeue_play", PyGame_MoviequeuePlay, METH_VARARGS, NULL},
+    {"moviequeue_play_end_game", PyGame_MoviequeuePlayEndGame, METH_VARARGS, NULL},
+    {"picker", PyGame_Picker, METH_VARARGS, NULL},
+    {"party_pool", PyGame_PartyPool, METH_VARARGS, NULL},
+    {"char_ui_hide", PyGame_CharUiHide, METH_VARARGS, NULL},
+    {"sleep_status_update", PyGame_SleepStatusUpdate, METH_VARARGS, NULL},
+    {"brawl", PyGame_Brawl, METH_VARARGS, NULL},
+    {"tutorial_toggle", PyGame_TutorialToggle, METH_VARARGS, NULL},
+    {"tutorial_is_active", PyGame_TutorialIsActive, METH_VARARGS, NULL},
+    {"tutorial_show_topic", PyGame_TutorialShowTopic, METH_VARARGS, NULL},
+    {"combat_is_active", PyGame_CombatIsActive, METH_VARARGS, NULL},
+    {"written_ui_show", PyGame_WrittenUiShow, METH_VARARGS, NULL},
+    {"is_daytime", PyGame_IsDaytime, METH_VARARGS, NULL},
+    {"vlist", PyGame_Vlist, METH_VARARGS, NULL },
+    {"getproto", PyGame_GetProto, METH_VARARGS, NULL },
+    {"get_bab_for_class", PyGame_GetBabForClass,METH_VARARGS, NULL },
+    {"is_save_favored_for_class", PyGame_IsSaveFavoerdForClass,METH_VARARGS, NULL },
+    // This is some unfinished UI for which the graphics are missing
+    // {"charmap", PyGame_Charmap, METH_VARARGS, NULL},
