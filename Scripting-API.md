@@ -1816,13 +1816,10 @@ Wizard feats:
     { "arcane_spell_level_can_cast", PyObjHandle_ArcaneSpellLevelCanCast, METH_VARARGS, NULL },<br>
     { "attack", PyObjHandle_Attack, METH_VARARGS, NULL },<br>
     { "award_experience", PyObjHandle_AwardExperience, METH_VARARGS, NULL },<br>
-<br>
-<br>
     {"balor_death", PyObjHandle_BalorDeath, METH_VARARGS, NULL },<br>
     {"begin_dialog", PyObjHandle_BeginDialog, METH_VARARGS, NULL},<br>
     {"begian_dialog", PyObjHandle_BeginDialog, METH_VARARGS, "I make this typo so much that I want it supported :P" },<br>
     {"barter", PyObjHandle_Barter, METH_VARARGS, NULL },<br>
-<br>
     {"cast_spell", PyObjHandle_CastSpell, METH_VARARGS, NULL },<br>
     {"can_see", PyObjHandle_HasLos, METH_VARARGS, NULL },<br>
     { "concealed_set", PyObjHandle_ConcealedSet, METH_VARARGS, NULL },<br>
@@ -1838,7 +1835,6 @@ Wizard feats:
     { "critter_get_alignment", PyObjHandle_CritterGetAlignment, METH_VARARGS, NULL },<br>
     { "critter_kill", PyObjHandle_Kill, METH_VARARGS, NULL },<br>
     { "critter_kill_by_effect", PyObjHandle_KillByEffect, METH_VARARGS, NULL },<br>
-<br>
     { "d20_query", PyObjHandle_D20Query, METH_VARARGS, NULL },<br>
     { "d20_query_has_spell_condition", PyObjHandle_D20QueryHasSpellCond, METH_VARARGS, NULL },<br>
     { "d20_query_with_data", PyObjHandle_D20QueryWithData, METH_VARARGS, NULL },<br>
@@ -1853,7 +1849,6 @@ Wizard feats:
     { "distance_to", PyObjHandle_DistanceTo, METH_VARARGS, NULL },<br>
     { "divine_spell_level_can_cast", PyObjHandle_DivineSpellLevelCanCast, METH_VARARGS, NULL },<br>
     { "dominate", PyObjHandle_Dominate, METH_VARARGS, NULL },<br>
-<br>
     { "faction_has", PyObjHandle_FactionHas, METH_VARARGS, "Check if NPC has faction. Doesn't work on PCs!" },<br>
     { "faction_add", PyObjHandle_FactionAdd, METH_VARARGS, "Adds faction to NPC. Doesn't work on PCs!" },<br>
     { "fade_to", PyObjHandle_FadeTo, METH_VARARGS, NULL },<br>
@@ -1866,7 +1861,6 @@ Wizard feats:
     { "float_line", PyObjHandle_FloatLine, METH_VARARGS, NULL },<br>
     { "float_mesfile_line", PyObjHandle_FloatMesFileLine, METH_VARARGS, NULL },<br>
     { "float_text_line", PyObjHandle_FloatTextLine, METH_VARARGS, NULL },<br>
-<br>
     { "get_base_attack_bonus", PyObjHandle_GetBaseAttackBonus, METH_VARARGS, NULL },<br>
     { "get_category_type", PyObjHandle_GetCategoryType, METH_VARARGS, NULL },<br>
     { "get_initiative", PyObjHandle_GetInitiative, METH_VARARGS, NULL },<br>
@@ -1886,7 +1880,6 @@ Wizard feats:
     { "heal", PyObjHandle_Heal, METH_VARARGS, NULL },<br>
     { "healsubdual", PyObjHandle_HealSubdual, METH_VARARGS, NULL },<br>
     <br>
-<br>
     { "identify_all", PyObjHandle_IdentifyAll, METH_VARARGS, NULL },<br>
     { "inventory_item", PyObjHandle_InventoryItem, METH_VARARGS, NULL },<br>
     { "is_active_combatant", PyObjHandle_IsActiveCombatant, METH_VARARGS, NULL },<br>
@@ -1905,15 +1898,12 @@ Wizard feats:
     { "item_flag_set", SetFlag<obj_f_item_flags>, METH_VARARGS, NULL },<br>
     { "item_flag_unset", ClearFlag<obj_f_item_flags>, METH_VARARGS, NULL },<br>
     { "item_wield_best_all", PyObjHandle_WieldBestAll, METH_VARARGS, NULL },<br>
-<br>
     { "leader_get", PyObjHandle_LeaderGet, METH_VARARGS, NULL },<br>
-<br>
     { "make_wiz", PyObjHandle_MakeWizard, METH_VARARGS, "Makes you a wizard of level N" },<br>
     { "make_class", PyObjHandle_MakeClass, METH_VARARGS, "Makes you a CLASS N of level M" },<br>
     { "money_get", PyObjHandle_MoneyGet, METH_VARARGS, NULL},<br>
     { "money_adj", PyObjHandle_MoneyAdj, METH_VARARGS, NULL},<br>
     { "move", PyObjHandle_Move, METH_VARARGS, NULL },<br>
-<br>
     { "npc_flags_get", GetFlags<obj_f_npc_flags>, METH_VARARGS, NULL },<br>
     { "npc_flag_set", SetFlag<obj_f_npc_flags>, METH_VARARGS, NULL },<br>
     { "npc_flag_unset", ClearFlag<obj_f_npc_flags>, METH_VARARGS, NULL },<br>
@@ -1933,15 +1923,12 @@ Wizard feats:
     { "object_flag_set", PyObjHandle_ObjectFlagSet, METH_VARARGS, NULL },<br>
     { "object_flag_unset", PyObjHandle_ObjectFlagUnset, METH_VARARGS, NULL },<br>
     { "object_script_execute", PyObjHandle_ObjectScriptExecute, METH_VARARGS, NULL },<br>
-<br>
     { "pc_add", PyObjHandle_PCAdd, METH_VARARGS, "Adds object as a PC party member." },<br>
     { "perform_touch_attack", PyObjHandle_PerformTouchAttack, METH_VARARGS, NULL },<br>
     { "portal_flags_get", GetFlags<obj_f_portal_flags>, METH_VARARGS, NULL },<br>
     { "portal_flag_set", SetFlag<obj_f_portal_flags>, METH_VARARGS, NULL },<br>
     { "portal_flag_unset", ClearFlag<obj_f_portal_flags>, METH_VARARGS, NULL },<br>
     { "portal_toggle_open", PyObjHandle_PortalToggleOpen, METH_VARARGS, NULL },<br>
-<br>
-<br>
     { "reaction_get", PyObjHandle_ReactionGet, METH_VARARGS, NULL },<br>
     { "reaction_set", PyObjHandle_ReactionSet, METH_VARARGS, NULL },<br>
     { "reaction_adj", PyObjHandle_ReactionAdjust, METH_VARARGS, NULL },<br>
@@ -1955,7 +1942,6 @@ Wizard feats:
     { "rumor_log_add", PyObjHandle_RumorLogAdd, METH_VARARGS, NULL },<br>
     { "runoff", PyObjHandle_RunOff, METH_VARARGS, NULL },<br>
     { "run_to", PyObjHandle_RunTo, METH_VARARGS, NULL },<br>
-<br>
     { "saving_throw", PyObjHandle_SavingThrow, METH_VARARGS, NULL },<br>
     { "saving_throw_with_args", PyObjHandle_SavingThrow, METH_VARARGS, NULL },<br>
     { "saving_throw_spell", PyObjHandle_SavingThrowSpell, METH_VARARGS, NULL },<br>
@@ -1977,8 +1963,6 @@ Wizard feats:
     {"stat_base_get", PyObjHandle_StatLevelGetBase, METH_VARARGS, NULL},<br>
     {"stat_base_set", PyObjHandle_StatLevelSetBase, METH_VARARGS, NULL},<br>
     {"steal_from", PyObjHandle_StealFrom, METH_VARARGS, NULL },<br>
-<br>
     {"turn_towards", PyObjHandle_TurnTowards, METH_VARARGS, NULL},<br>
     {"trip_check", PyObjHandle_TripCheck, METH_VARARGS, NULL },<br>
-<br>
     { "unconceal", PyObjHandle_Unconceal, METH_VARARGS, NULL },
