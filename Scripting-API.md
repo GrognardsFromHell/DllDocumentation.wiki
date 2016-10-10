@@ -25,7 +25,7 @@ Currently just dumping my notes file :)
 ### 6. [Actions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#6-actions-1)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
 ### 8. [Caster Reference](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#8-caster-reference-1)
-### 9. PyObjHandle Methods List
+### 9. [PyObjHandle Methods List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#9-pyobjhandle-methods-list-1)
 
 ***
 ***
