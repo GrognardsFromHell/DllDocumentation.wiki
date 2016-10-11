@@ -11,6 +11,7 @@ It interacts with quite a few other ToEE systems:
 
 Action Sequences are usually handled in a turn based context. This is not always the case however, e.g. when performing an action outside of combat, or alternately when the AI opponents execute a simultaneous turn.
 
+# Data Structures
 ## D20 Action
 The fundamental data structure associated with gameplay Actions is the D20Action.
 
