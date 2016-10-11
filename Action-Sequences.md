@@ -1,3 +1,27 @@
+# Introduction
+
+The fundamental data structure associated with gameplay Actions is the D20Action.
+Its contents are
+
+    struct D20Actn{
+    	D20ActionType d20ActType;
+    	int data1;
+    	int d20Caf; // Based on D20_CAF flags
+    	uint32_t field_C;
+    	objHndl d20APerformer;
+    	objHndl d20ATarget;
+    	LocAndOffsets destLoc;
+    	float distTraversed;
+    	uint32_t radialMenuActualArg;
+    	int rollHist3;
+    	int rollHist1;
+    	int rollHist2;
+    	D20SpellData d20SpellData;
+    	uint32_t spellId;
+    	uint32_t animID;
+    	PathQueryResult * path;
+    }
+
 Action Sequences contain a list of D20 Actions and associated information, such as spell information (SpellPacket), previous sequence, Performer ObjHandle, and so on.
 
 
@@ -7,7 +31,6 @@ Sequence Array: 0x118A09A0 ActionSequences ActSeq_Array[32]
 
 Current sequence pointer: 0x1186A8F0 ActionSequences *pActSeq_Cur
 
-Callbacks 0x102CC5C8 void * actionFuncs[ 68,12]<br>
 
 
 
