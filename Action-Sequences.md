@@ -91,8 +91,16 @@ There are 68 action types in vanilla ToEE (see the D20A_ enums), each of which i
 
 # Staging and Processing
 
+The first thing that has to happen is that an "Add To Sequence" call is made. For the player this is usually from the UI system, from clicking the cursor, choosing a radial menu option or pressing a hotkey.
+
+Afterwards the process is as follows:
+
 1. actionCheckFunc
-1. Target check
+1. (for spells) assignment of D20SpellData into the Current Sequence SpellPacketBody field.
+1. Target check<br>
+for spells with non-personal targeting, it brings up the UI picker at this stage and awaits user input.
+1. addToSeqFunc<br>at this stage, it also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
+1.
 
 # List of Action Definitions
 
