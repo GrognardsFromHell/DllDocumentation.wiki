@@ -2,7 +2,8 @@
 
 This section describes the ToEE system that handles gameplay actions: checking for validity, sequencing, targeting, interruptions, and of course execution.
 
-It interacts with quite a few other ToEE systems:<br>
+It interacts with quite a few other ToEE systems:
+
 1. UI - for generating the actions and target selection. 
 1. Animation - actions can push animation goals for game objects. Once an animation finishes it may also execute a particular action callback. 
 1. Pathfinding - actions can issue PF queries and do quite a bit of PF management, particularly for things such as Attacks of Opportunity, Ready vs. Approach etc.
