@@ -1,28 +1,46 @@
 # Introduction
 
 The fundamental data structure associated with gameplay Actions is the D20Action.
-Its contents are
+
+Its contents are:
 
     struct D20Actn{
     	D20ActionType d20ActType;
-    	int data1;
+    	int data1;  // generic piece of data (e.g. the attack index in Full Attack action, Bardic Music type for Bardic Music action)
     	int d20Caf; // Based on D20_CAF flags
-    	uint32_t field_C;
-    	objHndl d20APerformer;
-    	objHndl d20ATarget;
-    	LocAndOffsets destLoc;
-    	float distTraversed;
-    	uint32_t radialMenuActualArg;
-    	int rollHist3;
-    	int rollHist1;
-    	int rollHist2;
-    	D20SpellData d20SpellData;
+    	uint32_t field_C; // unknown
+    	objHndl d20APerformer; // action performer
+    	objHndl d20ATarget; // action target
+    	LocAndOffsets destLoc; // action location (optional, usually used in move actions)
+    	float distTraversed; // distanced traversed by a move action
+    	uint32_t radialMenuActualArg; // the value chosen by radial menu toggle/slider
+    	int rollHistId0; 
+    	int rollHistId1; 
+    	int rollHistId2; 
+    	D20SpellData d20SpellData; // packed spell data
     	uint32_t spellId;
     	uint32_t animID;
     	PathQueryResult * path;
     }
 
-Action Sequences contain a list of D20 Actions and associated information, such as spell information (SpellPacket), previous sequence, Performer ObjHandle, and so on.
+The other fundamental structure is the Action Sequence. This contains an array of D20 Actions and associated information:
+
+    struct ActnSeq
+    {
+    	D20Actn d20ActArray[32];
+    	int32_t d20ActArrayNum;
+    	int32_t d20aCurIdx; // inited to -1
+    	ActnSeq * prevSeq;
+    	ActnSeq * interruptSeq;
+    	uint32_t seqOccupied; // is actually flags; 1 - performing; 2 - aoo maybe?
+    	TurnBasedStatus tbStatus; // contains info on remaining actions for this round
+    	objHndl performer;
+    	LocAndOffsets performerLoc;
+    	objHndl targetObj;
+    	SpellPacketBody spellPktBody;
+    	D20Actn * d20Action;
+    	uint32_t ignoreLos;
+    };
 
 
 
