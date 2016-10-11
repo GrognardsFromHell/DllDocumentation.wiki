@@ -75,20 +75,24 @@ The other fundamental structure is the Action Sequence. This contains an array o
 There are 68 action types in vanilla ToEE (see the D20A_ enums), each of which is associated with an Action Definition struct as follows:
 
     struct D20ActionDef{
-    	ActionErrorCode (__cdecl *addToSeqFunc)(D20Actn *, ActnSeq *, TurnBasedStatus*iO);
-    	ActionErrorCode (__cdecl* turnBasedStatusCheck)(D20Actn* d20a, TurnBasedStatus* iO);
-    	ActionErrorCode (__cdecl * actionCheckFunc)(D20Actn* d20a, TurnBasedStatus* iO);
-    	uint32_t (__cdecl * tgtCheckFunc)(D20Actn* d20a, TurnBasedStatus* iO);
-    	ActionErrorCode (__cdecl * locCheckFunc)(D20Actn* d20a, TurnBasedStatus* iO, LocAndOffsets * locAndOff); // also seems to double as a generic check function (e.g. for move silently it checks if combat is active and nothing to do with location)
-    	ActionErrorCode (__cdecl * performFunc)(D20Actn* d20a);
-    	BOOL(__cdecl * actionFrameFunc)(D20Actn* d20a);
-    	BOOL (__cdecl*projectileHitFunc)(D20Actn* d20a, objHndl projectile, objHndl ammoItem);
-    	uint32_t pad_apparently; // only spell related actions have this as non-zero, and the callback is just    return0()...
-    	ActionErrorCode (__cdecl * actionCost)(D20Actn* d20a, TurnBasedStatus* iO, ActionCostPacket * actionCostPacket);
-    	uint32_t (__cdecl * seqRenderFunc)(D20Actn* d20a, int flags);
+    	ActionErrorCode (__cdecl *addToSeqFunc)(D20Actn *d20a, ActnSeq *actSeq, TurnBasedStatus *tbStat);
+    	ActionErrorCode (__cdecl* turnBasedStatusCheck)(D20Actn *d20a, TurnBasedStatus *tbStat);
+    	ActionErrorCode (__cdecl *actionCheckFunc)(D20Actn *d20a, TurnBasedStatus *tbStat);
+    	uint32_t (__cdecl *tgtCheckFunc)(D20Actn *d20a, TurnBasedStatus *tbStat);
+    	ActionErrorCode (__cdecl *locCheckFunc)(D20Actn *d20a, TurnBasedStatus *tbStat, LocAndOffsets *locAndOff); // also seems to double as a generic check function (e.g. for move silently it checks if combat is active and nothing to do with location)
+    	ActionErrorCode (__cdecl *performFunc)(D20Actn *d20a);
+    	BOOL(__cdecl *actionFrameFunc)(D20Actn *d20a);
+    	BOOL (__cdecl *projectileHitFunc)(D20Actn *d20a, objHndl projectile, objHndl ammoItem);
+    	uint32_t pad_apparently; // only spell related actions have this as non-zero, and the callback is just return0()...
+    	ActionErrorCode (__cdecl *actionCost)(D20Actn *d20a, TurnBasedStatus *tbStat, ActionCostPacket *actionCostPacket);
+    	uint32_t (__cdecl *seqRenderFunc)(D20Actn *d20a, int flags);
     	D20ADF flags;
     };
 
+# Staging and Processing
+
+1. actionCheckFunc
+1. Target check
 
 # List of Action Definitions
 
