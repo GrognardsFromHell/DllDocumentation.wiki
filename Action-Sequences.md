@@ -1,6 +1,6 @@
 # Introduction
 
-This section describes the ToEE system that handles gameplay actions: checking for validity, sequencing, targeting, interruptions, and of course execution.
+This section describes the ToEE system that handles gameplay actions. This encompasses checking actions for validity, sequencing, targeting, interruptions, and of course execution.
 
 It interacts with quite a few other ToEE systems:
 
@@ -91,7 +91,7 @@ There are 68 action types in vanilla ToEE (see the D20A_ enums), each of which i
 
 # Staging and Processing
 
-The first thing that has to happen is that an "Add To Sequence" call is made. For the player this is usually from the UI system, from clicking the cursor, choosing a radial menu option or pressing a hotkey.
+The first thing that has to happen is that an "Add To Sequence" call is made. For the player this is usually from the UI system, which can be triggered by clicking the cursor, choosing a radial menu option or pressing a hotkey.
 
 Afterwards the process is as follows:
 
