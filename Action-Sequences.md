@@ -114,13 +114,15 @@ As you can see it contains several validation callbacks (`actionCheckFunc, tgtCh
 
 In addition there are the action definition flags (D20ADF - see [d20.h](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/d20.h#L202)) which define various properties used by the engine.
 
+Many of these callbacks return an error code - enumerated by ActionErrorCode. If there is no error, the return code is AEC_OK (0).
+
 # Staging and Processing
 
 The first thing that has to happen is that an "Add To Sequence" call is made. For the player this is usually from the UI system, which can be triggered by clicking the cursor, choosing a radial menu option or pressing a hotkey.
 
 Afterwards the process is as follows:
 
-1. Action Check: runs `actionCheckFunc`
+1. Action Check: runs the `actionCheckFunc` callback. For some actions, this performs a Dispatch for an ActionCheck event.
 1. (for spells) assignment of D20SpellData into the Current Sequence SpellPacketBody field.
 1. Target check<br>
 For spells with non-personal targeting, or if a target is otherwise require and not yet specified, it brings up the UI picker at this stage and awaits user input. Otherwise it proceeds to the next stage.
