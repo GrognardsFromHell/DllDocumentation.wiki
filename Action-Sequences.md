@@ -120,11 +120,11 @@ The first thing that has to happen is that an "Add To Sequence" call is made. Fo
 
 Afterwards the process is as follows:
 
-1. actionCheckFunc
+1. Action Check: runs `actionCheckFunc`
 1. (for spells) assignment of D20SpellData into the Current Sequence SpellPacketBody field.
 1. Target check<br>
-for spells with non-personal targeting, it brings up the UI picker at this stage and awaits user input.
-1. addToSeqFunc<br>at this stage, it also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
+For spells with non-personal targeting, or if a target is otherwise require and not yet specified, it brings up the UI picker at this stage and awaits user input. Otherwise it proceeds to the next stage.
+1. Add to Sequence:<br>This is where the Action gets appended to the Action Array inside the Action Sequence, using the `addToSeqFunc` callback. Additional actions may also be appended in the callback, e.g. Whirlwind Attack appends a Standard Attack action for every nearby opponent, and some actions may also stage a Move Action to reach an opponent before executing the action.<br>It also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
 1.
 
 # List of Action Definitions
