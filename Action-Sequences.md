@@ -70,6 +70,25 @@ The other fundamental structure is the Action Sequence. This contains an array o
     	uint32_t errCode;
     }
 
+## ActionCostPacket
+
+This lightweight struct contains the "action cost".
+
+    struct ActionCostPacket
+    {
+    	int hourglassCost; // this is the action cost amount
+    	int chargeAfterPicker; // flag I think; is only set at stuff that requires using the picker it seems
+    	float moveDistCost;
+    };
+
+Action cost is codified as:
+* Free Action - 0
+* Move Action - 1
+* Standard Action - 2
+* Partial Charge - 3 (this is a special state apparently triggered by interruption of a full action)
+* Full Round - 4
+
+
 # Action Definitions
 
 There are 68 action types in vanilla ToEE (see the D20A_ enums), each of which is associated with an Action Definition struct as follows:
@@ -88,6 +107,12 @@ There are 68 action types in vanilla ToEE (see the D20A_ enums), each of which i
     	uint32_t (__cdecl *seqRenderFunc)(D20Actn *d20a, int flags);
     	D20ADF flags;
     };
+
+As you can see it contains several validation callbacks (`actionCheckFunc, tgtCheckFunc, locCheckFunc`) and execution callbacks (`performFunc, actionFrameFunc, projectileHitFunc`). 
+
+`actionCost` is used for obtaining the action cost. For move actions, if you have already moved it may instead fill in the moveDistCost field of the ActionCostPacket.
+
+In addition there are the action definition flags (D20ADF - see [d20.h](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/d20.h#L202)) which define various properties used by the engine.
 
 # Staging and Processing
 
