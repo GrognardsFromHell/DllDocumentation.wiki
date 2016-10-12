@@ -114,7 +114,7 @@ As you can see it contains several validation callbacks (`actionCheckFunc, tgtCh
 
 In addition there are the action definition flags (D20ADF - see [d20.h](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/d20.h#L202)) which define various properties used by the engine.
 
-Many of these callbacks return an error code - enumerated by ActionErrorCode. If there is no error, the return code is AEC_OK (0). Otherwise the error code specifies the general cause of the error (e.g. AEC_TARGET_OUT_OF_RANGE).
+Many of these callbacks return an error code - enumerated by [ActionErrorCode](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/action_sequence.h#L23). If there is no error, the return code is AEC_OK (0). Otherwise the error code specifies the general cause of the error (e.g. AEC_TARGET_OUT_OF_RANGE).
 
 # Staging and Processing
 
