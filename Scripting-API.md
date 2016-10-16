@@ -155,9 +155,10 @@ optional function arguments:
 
     	# NB: optional arguments are not static in ToEE
 
-###Ternary operator:
+###Ternary operator
 
 Python doesn't really have that, except maybe in advanced versions, but it can be simulated:
+
     	a = ([condition] and [value_if_true]) or [value_if_false]
     	# short for:
     	if [condition]:
