@@ -1,15 +1,3 @@
-Currently just dumping my notes file :)
-
-	fff = open('command_file.py', 'r')
-	try:
-		exec(fff)
-	except:
-		print 'error'
-	fff.close()
-
-
-
-
 # Table of Contents
 
 
@@ -202,6 +190,7 @@ try / except:
 
 exec()
 	# can read commands from a file, as though it were a normal py file
+        # useful for debugging / testing new scripts without relaunching the game
 	fff = open('command_file.py', 'r')
 	try:
 		exec(fff)
