@@ -165,38 +165,39 @@ Ternary operator:
 	# E.g.
 	weaponx1_1 = (weapon1_1 != 0 and npc.item_find_by_proto(weapon1_1)) or OBJ_HANDLE_NULL
 
-Truly global (across saves!) variables:
-	# Define within a function with the global statement
-	# E.g.
-	def jjj(jhg = 2):
-		global fdsa
-		if jhg != 2:
-			fdsa = jhg
-		print fdsa
+### Truly global (across saves!) variables:
 
-List Comprehension (shortcut for a for loop):
-	[game.particles_kill(i) for i in range(0, 200)]
+    # Define within a function with the global statement
+    # E.g.
+    def jjj(jhg = 2):
+    	global fdsa
+    	if jhg != 2:
+    		fdsa = jhg
+    	print fdsa
+
+### List Comprehension (shortcut for a for loop):
+    [game.particles_kill(i) for i in range(0, 200)]
 Nested:
-	[[float(y) for y in x] for x in l]
+    [[float(y) for y in x] for x in l]
 
-try / except:
-	try:
-		print 'insert commands you fear will return an error here, so they don't completely break the script'
-	except:
-		print 'error!'
-	finally:
-		print 'statements in this clause are executed anyway'
+###try / except:
+    try:
+    	print 'insert commands you fear will return an error here, so they don't completely break the script'
+    except:
+    	print 'error!'
+    finally:
+    	print 'statements in this clause are executed anyway'
 
 
-exec()
-	# can read commands from a file, as though it were a normal py file
-        # useful for debugging / testing new scripts without relaunching the game
-	fff = open('command_file.py', 'r')
-	try:
-		exec(fff)
-	except:
-		print 'error'
-	fff.close()
+### exec()
+    # can read commands from a file, as though it were a normal py file
+    # useful for debugging / testing new scripts without relaunching the game
+    fff = open('command_file.py', 'r')
+    try:
+    	exec(fff)
+    except:
+    	print 'error'
+    fff.close()
 
 ***
 ***
