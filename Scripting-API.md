@@ -59,23 +59,30 @@ Lists objects in the exact tile
 
 ###String operations:
 
-Converting from number to string:  
+Converting from number to string:
+  
     str(5)
+
 Concatenating strings:
+
     a = 'abc'
     b = '123'
     c = a+b ## c assigned 'abc123'
     c += 'xyz' ## c will now equal 'abc123xyz'
+
 Splitting strings:
+
     'asdf'.split('c')
     # Where 'c' is the delimiter string
 
 Converting from string to integer number:
+
     int('5')
     # only works on "number strings", e.g. int('a') will return an error
 
 
 Concatenating arrays:
+
     a = [(1,1), (2,2)]
     b = [(3,3), (4,4)]
     c = a + b
@@ -83,6 +90,7 @@ Concatenating arrays:
     # e.g. c[3] will return (4,4)
 
 Writing Hexadecimal:
+
     0xFF #will return 255
 
 
