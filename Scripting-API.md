@@ -54,116 +54,110 @@ Lists objects in the exact tile
 # 3. "Advanced Basics"
 
 
-Range of numbers:
-	range(1,5) # will return [1,2,3,4]
+###Range of numbers:
+    range(1,5) # will return [1,2,3,4]
 
-String operations:
+###String operations:
 
-Converting from number to string:
-	str(5)
+Converting from number to string:  
+    str(5)
 Concatenating strings:
-	a = 'abc'
-	b = '123'
-	c = a+b ## c assigned 'abc123'
-	c += 'xyz' ## c will now equal 'abc123xyz'
+    a = 'abc'
+    b = '123'
+    c = a+b ## c assigned 'abc123'
+    c += 'xyz' ## c will now equal 'abc123xyz'
 Splitting strings:
-	'asdf'.split('c')
-	# Where 'c' is the delimiter string
+    'asdf'.split('c')
+    # Where 'c' is the delimiter string
 
 Converting from string to integer number:
-	int('5')
-	# only works on "number strings", e.g. int('a') will return an error
+    int('5')
+    # only works on "number strings", e.g. int('a') will return an error
 
 
 Concatenating arrays:
-	a = [(1,1), (2,2)]
-	b = [(3,3), (4,4)]
-	c = a + b
-	# c now equals [(1,1), (2,2), (3,3), (4,4)]
-	# e.g. c[3] will return (4,4)
+    a = [(1,1), (2,2)]
+    b = [(3,3), (4,4)]
+    c = a + b
+    # c now equals [(1,1), (2,2), (3,3), (4,4)]
+    # e.g. c[3] will return (4,4)
 
 Writing Hexadecimal:
-	0xFF #will return 255
+    0xFF #will return 255
 
 
-Bit Operations:
+###Bit Operations:
 Binary Shift:
-<< - shift left (towards MSB)
->> - shift right (towards LSB)
-	# number to be shifted (integer) << amount of shifting (integer)
-	# examples:
-	3 << 1 # shift left - returns 6
-	3 << 2 # returns 12
-	3 >> 1 # shift right - will return 1
-	
-	~x 	# Bitwise NOT (not accessible in console :) )
-	x & y  	# AND
-	x | y 	# OR
-	x^y	# XOR
+    << - shift left (towards MSB)
+    >> - shift right (towards LSB)
+    # number to be shifted (integer) << amount of shifting (integer)
+    # examples:
+    3 << 1 # shift left - returns 6
+    3 << 2 # returns 12
+    3 >> 1 # shift right - will return 1
+    
+    ~x 	# Bitwise NOT (not accessible in console :) )
+    x & y  	# AND
+    x | y 	# OR
+    x^y	# XOR
 
-Math:
+###Math:
 
-	x**y # exponentiation - x^y
-	x % y # division remainder
+    x**y # exponentiation - x^y
+    x % y # division remainder
 
-File operations:
-	f = open('filename.txt', 'w')
-		# 'w' - creates a new file called 'filename.txt', deleting and overwriting if one exists
-		# 'a' - append mode. Will only add to existing file. Seems you can't access existing content this way (?)
-	f.write("string")
-	f.write( chr(11) ) #write ascii char 11 (used in TAB files as line break)
-	f.seek(offset[, whence=0]) 
-		# whence == 0 then use absolute indexing.
-		# whence == 1 then offset relative to current pos.
-		# whence == 2 then offset relative to file end.
-	f.tell() 
-	f.writelines(list) 
-	f.read([size]) 
-		# size is optional, otherwise whole file is read
-	f.readline() 
-	f.close()
-
-List of available function names for object: (write into a file)
-
-	f = open('filename.txt', 'w')
-	f.write(str(dir(obj)))
-	f.close()
+###File operations:
+    f = open('filename.txt', 'w')
+    	# 'w' - creates a new file called 'filename.txt', deleting and overwriting if one exists
+    	# 'a' - append mode. Will only add to existing file. Seems you can't access existing content this way (?)
+    f.write("string")
+    f.write( chr(11) ) #write ascii char 11 (used in TAB files as line break)
+    f.seek(offset[, whence=0]) 
+    	# whence == 0 then use absolute indexing.
+    	# whence == 1 then offset relative to current pos.
+    	# whence == 2 then offset relative to file end.
+    f.tell() 
+    f.writelines(list) 
+    f.read([size]) 
+    	# size is optional, otherwise whole file is read
+    f.readline() 
+    f.close()
 
 
+###Functions
 return multiple arguments from a function:
-
-	def sheker(kolshehu):
-	x = kolshehu/2
-	y = kolshehu+1
-	return (x,y)
+    def sheker(kolshehu):
+        x = kolshehu/2
+        y = kolshehu+1
+        return (x,y)
 
 optional function arguments:
 
-def tai(strat, prot = 14262)
-	npc=game.obj_create( prot, location_from_axis (481L, 536L) )
-	npc.obj_set_int(324, strat)
-	#create a troll by default, may be changed if the user so wishes
+    def tai(strat, prot = 14262)
+    	npc=game.obj_create( prot, location_from_axis (481L, 536L) )
+    	npc.obj_set_int(324, strat)
+    	#create a troll by default, may be changed if the user so wishes
+    
+    	# Example of usage:
+    	tai(28) #will spawn troll
+    	tai(28, 14313)  # will spawn brigand archer (proto 14313)
+    	tai(28, prot = 14313) 	# same as above
+    				# may be used to alter specific optional parameter if there are many or the order is different etc.
 
-	# Example of usage:
-	tai(28) #will spawn troll
-	tai(28, 14313)  # will spawn brigand archer (proto 14313)
-	tai(28, prot = 14313) 	# same as above
-				# may be used to alter specific optional parameter if there are many or the order is different etc.
+    	# NB: optional arguments are not static in ToEE
 
-	# NB: optional arguments are not static in ToEE
+###Ternary operator:
 
-Ternary operator:
-
-	# Python doesn't really have that, except maybe in advanced versions, but it can be simulated:
-	a = ([condition] and [value_if_true]) or [value_if_false]
-	# short for:
-	if [condition]:
-		a = [value_if_true]
-	else:
-		a = [value_if_false]
-	# Note - the square brackets are just for illustration
-	# E.g.
-	weaponx1_1 = (weapon1_1 != 0 and npc.item_find_by_proto(weapon1_1)) or OBJ_HANDLE_NULL
+Python doesn't really have that, except maybe in advanced versions, but it can be simulated:
+    	a = ([condition] and [value_if_true]) or [value_if_false]
+    	# short for:
+    	if [condition]:
+    		a = [value_if_true]
+    	else:
+    		a = [value_if_false]
+    	# Note - the square brackets are just for illustration
+    	# E.g.
+    	weaponx1_1 = (weapon1_1 != 0 and npc.item_find_by_proto(weapon1_1)) or OBJ_HANDLE_NULL
 
 ### Truly global (across saves!) variables:
 
