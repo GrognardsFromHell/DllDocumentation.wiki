@@ -134,6 +134,7 @@ Binary Shift:
 
 ###Functions
 return multiple arguments from a function:
+
     def sheker(kolshehu):
         x = kolshehu/2
         y = kolshehu+1
