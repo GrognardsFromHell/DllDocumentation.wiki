@@ -98,6 +98,10 @@ D20Signal | DK_SIG_SetPowerAttack | 0x0 | 0x0 | **0x100f8660**
 
 As you can see, the [Power Attack](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)#power-attack) has a hook for D20SendSignal, which is in charge of setting the power attack level (in the above case it will try to set it to 5).
 
+#### Special / Reserved Args
+
+Item-related conditions (such as "Damage Bonus") always keep the inventory index in their 3rd arg. This is maintained by the engine whenever it puts the item into an inventory slot. On that note, equipped items occupy slots 200-216.
+
 ### Condition Nodes
 
 Whenever a Condition is instantiated onto a character (a game object), it creates a **Condition Node**.
