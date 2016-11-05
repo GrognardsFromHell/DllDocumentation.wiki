@@ -842,9 +842,9 @@ Float comments:
 	# 2 - green		7 - blue (same as 3)	12 - black
 	# 3 - blue		8 - grey green
 	# 4 - yellow		9 - light/pinkish red	
-        
-        #New in Temple+: you can float freeform text lines
-        attachee.float_text_line('freeform text', color_ID ) 
+	
+	#New in Temple+: you can float freeform text lines
+	attachee.float_text_line('freeform text', color_ID ) 
 
 Attack:
 -------
