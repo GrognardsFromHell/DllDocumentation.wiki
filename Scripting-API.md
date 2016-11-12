@@ -12,7 +12,7 @@
 ### 5. [Object & Inventory Manipulation](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#5-object--inventory-manipulation-1)
 ### 6. [Actions](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#6-actions-1)
 ### 7. [Audiovisual Effects](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#7-audiovisual-effects-1)
-### 8. [Time & Time Events](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#8-audiovisual-effects-1)
+### 8. [Time & Time Events](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#8-time)
 ### 9. [Caster Reference](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#8-caster-reference-1)
 ### 10. [PyObjHandle Methods List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#9-pyobjhandle-methods-list-1)
 ### 11. [PyGame Methods List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#10-pygame-methods-list-1)
