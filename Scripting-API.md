@@ -725,13 +725,13 @@ game.hovered - party member you're hovering your mouse over!
 
 
 
-How to create/spawn an object:
+## Creating/spawning objects
 
 	spider2 = game.obj_create( 14398, location_from_axis (481L, 536L) )
 	obj = game.obj_create( [proto id], [location])
 
 
-Create item in NPC's inventory:
+### Create item in NPC's inventory:
 
 
 	ring_givr = game.obj_create(14460, location_from_axis( 465, 499 ))
@@ -744,18 +744,22 @@ Create item in NPC's inventory:
 	frogi.item_get(b)
 	# Seems NPCs won't be able to equip it when used this way, though!
 
-Transfer item to someone:
+### Transfer item to someone
 
 	dude.item_transfer_to_by_proto(receiver_obj, proto_num) # doesn't return a value on success/failure
 	dude.item_transfer_to(receiver_obj, obj_name) # returns 1 if succeeded
 
-Look for item in NPC's inventory:
+### Look for item in a critter's inventory
 
 	attachee.item_find(6016) == OBJ_HANDLE_NULL
 	attachee.item_find_by_proto(#) != OBJ_HANDLE_NULL
 	attachee.has_item(#) # returns boolean
 
-Check if anyone has some item: (e.g. 3003)
+### Directly access critter/container inventory (Temple+ only)
+
+    obj.inventory_item(n) # n is the inventory index. 0 is the item in the top left slot.
+
+### Check if anyone has some item: (e.g. 3003)
 
 	anyone( pc.group_list(), "has_item", 3003 )
 		^-bug?
@@ -763,7 +767,7 @@ Check if anyone has some item: (e.g. 3003)
 
 One of them is buggy IIRC! (look for falrinth dialogue bug with elemental gem or sthg...)
 
-Worn items:
+### Worn items
 
 	obj.item_worn_at([slot index])
 	# 0 - Helm
@@ -783,7 +787,21 @@ Worn items:
 	# 14 - Bardic Instrument
 	# 15 - Misc. (Thieves' Tools / belt / ioun stones)
 
-Move an object across the map:
+### Equipping items
+
+To auto-equip all items:
+
+	npc.item_wield_best_all()
+
+#### Equipping a specific item
+
+	obj.item_wield(item, slot_index ) # slot_index as above
+
+#### Unquipping an item
+
+    obj.item_worn_unwield( slot_index )
+
+### Move an object across the map
 
 	obj.move(location, offsetx [floating point!], offsety [floating point!])
 	obj.move(location_from_axis(x,y) , offsetx [floating point!], offsety [floating point!])
@@ -803,8 +821,7 @@ Mark as unlootable: (won't show up when looting nor in inventory)
 	obj.item_flag_set(OIF_NO_LOOT)
 	
 	
-Auto-equip items:
-	npc.item_wield_best_all()
+
 
 
 ***
