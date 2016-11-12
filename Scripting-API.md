@@ -1075,11 +1075,13 @@ Fade to black and pass time:
 
 NOTE: It's timevent, not timeevent or time_event
 
-USAGE NOTE: once the time event is added to the game, it counts the number specified (in ms). Then once you return to THE MAP WHERE IT WAS TRIGGERED, and ONLY then, will the specified script run! Otherwise you can wait for years and nothing will happen!
+USAGE NOTE: once the time event is added to the game, it counts the number specified (in ms). 
 
+HOWEVER! The event will only trigger in THE MAP WHERE IT WAS SPAWNED. If you go to another map, it will only trigger when you return to that map! Otherwise you can wait for years and nothing will happen.  
 It does, however, count the time no matter where you are (i.e. you can pass the time in a completely different area, and it will work, once you return to where it was triggered that is)
 
-Note about callback args: For long term events, this should only consist of objects the game knows how to save to file. Thus you shouldn't use any of the new Temple+ objects here. It's generally best to keep this simple (just numeric types and object handles).
+#### Note on callback args
+For long term events, this should only consist of objects the game knows how to save to file. Thus you shouldn't use any of the new Temple+ objects here. It's generally best to keep this simple (just numeric types and object handles).
 
 ### Get Current Time
 
