@@ -1081,10 +1081,14 @@ It does, however, count the time no matter where you are (i.e. you can pass the 
 
 Note about callback args: For long term events, this should only consist of objects the game knows how to save to file. Thus you shouldn't use any of the new Temple+ objects here. It's generally best to keep this simple (just numeric types and object handles).
 
+### Get Current Time
+
 Hours elapsed from start of game + 2367: (i.e. there's an offset of 2367)
+
 	game.time.time_game_in_hours2(game.time)
 	
 Seconds elapsed from start of game:
+
 	game.time.time_game_in_seconds(game.time)
 	# Likewise, there's an offset of about 2367 hours, plus a few seconds perhaps.
 	# I.e. it starts at about 2367*60*60 = 8521200
@@ -1093,6 +1097,7 @@ Seconds elapsed from start of game:
 
 	
 Shorter method:
+
 	game.time.time_in_game_in_seconds()
 
 Year:
