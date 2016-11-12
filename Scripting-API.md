@@ -1055,15 +1055,15 @@ Fade to black and pass time:
 
 
 
-Time an event:
+### Time an event:
 
 	game.timevent_add( callback, callback_args_tuple, time_ms, is_realtime )
-	# callback - the function to be executed when the time event transpires.
-	# callback_args_tuple - a tuple containing the args to be used in the callback. 
-	# time_ms - The time to pass (in milliseconds) until the event transpires.
-	#	Note: a combat round is supposed to last 6 seconds per D&D rules, but in ToEE it lasts for 1 second.
-	#	Check out Spell795 - Vigor.py (in co8fixes.dat) to see how this should be handled.
-	# is_realtime (optional arg) - if set to 1, the timer will use a real time clock, meaning it will also pass time during turn based combat.
+		# callback - the function to be executed when the time event transpires.
+		# callback_args_tuple - a tuple containing the args to be used in the callback. 
+		# time_ms - The time to pass (in milliseconds) until the event transpires.
+		#	Note: a combat round is supposed to last 6 seconds per D&D rules, but in ToEE it lasts for 1 	second.
+		#	Check out Spell795 - Vigor.py (in co8fixes.dat) to see how this should be handled.
+		# is_realtime (optional arg) - if set to 1, the timer will use a real time clock, meaning it will also pass time during turn based combat.
 	
 
 	# Example: 
