@@ -1057,15 +1057,29 @@ Fade to black and pass time:
 
 Time an event:
 
+	game.timevent_add( callback, callback_args_tuple, time_ms, is_realtime )
+	# callback - the function to be executed when the time event transpires.
+	# callback_args_tuple - a tuple containing the args to be used in the callback. 
+	# time_ms - The time to pass (in milliseconds) until the event transpires.
+	#	Note: a combat round is supposed to last 6 seconds per D&D rules, but in ToEE it lasts for 1 second.
+	#	Check out Spell795 - Vigor.py (in co8fixes.dat) to see how this should be handled.
+	# is_realtime (optional arg) - if set to 1, the timer will use a real time clock, meaning it will also pass time during turn based combat.
+	
+
+	# Example: 
+	# Spell123 - Dimension Door.py
 	game.timevent_add( fade_back_in, ( target, spell.target_loc, spell ), 750 )
 
 	game.timevent_add( fade_back_in, ( target, spell.target_loc, spell ), 750, 1 ) - will count time in real-time (useful for combat, where time is frozen)
 
 
 NOTE: It's timevent, not timeevent or time_event
+
 USAGE NOTE: once the time event is added to the game, it counts the number specified (in ms). Then once you return to THE MAP WHERE IT WAS TRIGGERED, and ONLY then, will the specified script run! Otherwise you can wait for years and nothing will happen!
+
 It does, however, count the time no matter where you are (i.e. you can pass the time in a completely different area, and it will work, once you return to where it was triggered that is)
 
+Note about callback args: For long term events, this should only consist of objects the game knows how to save to file. Thus you shouldn't use any of the new Temple+ objects here. It's generally best to keep this simple (just numeric types and object handles).
 
 Hours elapsed from start of game + 2367: (i.e. there's an offset of 2367)
 	game.time.time_game_in_hours2(game.time)
