@@ -793,11 +793,11 @@ To auto-equip all items:
 
 	npc.item_wield_best_all()
 
-#### Equipping a specific item
+#### Equipping a specific item (Temple+ only)
 
 	obj.item_wield(item, slot_index ) # slot_index as above
 
-#### Unquipping an item
+#### Unquipping an item (Temple+ only)
 
     obj.item_worn_unwield( slot_index )
 
