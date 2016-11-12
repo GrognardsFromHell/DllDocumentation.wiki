@@ -940,14 +940,12 @@ Remove from / Add to party:
 
 # 7. Audiovisual Effects
 
+    game.leader.anim_callback(ag_anim_get_up)
 
-ag_anim_get_up
-game.leader.anim_callback(ag_anim_get_up)
-
-Play a sound:
+### Play a sound:
 	game.sound( [sound index number], [no of times to play] )
 
-Play Particle Effects: (not case sensitive)
+### Play Particle Effects: (not case sensitive)
 
 	game.particles( "[effect name]", [object] )
 	# The second field can be a location in some cases! 
@@ -1030,7 +1028,7 @@ Play Particle Effects: (not case sensitive)
 	game.particles( "sp-evocation-conjure", spell.caster )
 
 
-Change object's visibility/alpha over time:
+### Change object's visibility/alpha over time
 
 	obj.fade_to( [0-255 value (visibility)], ??? , [rate of change])
 	# e.g.
@@ -1039,13 +1037,7 @@ Change object's visibility/alpha over time:
 	
 	# NB: Hovering the cursor over an alpha = 0 target will still display the tooltip!
 
-***
-***
-
-
----------------------------------------------------------------
-
-Fade to black and pass time:
+### Fade to black, pass time, and (optionally) play movie/sound
 
 	game.fade(48800,0,0,1) 
 	# first number is game time passed, measured in seconds
@@ -1053,7 +1045,7 @@ Fade to black and pass time:
 	# third number is movie played
 	# fourth number is how long the game fades out in seconds (i.e. for how long you get a black screen)
 
-
+# 8. Time
 
 ### Time an event
 
@@ -1086,9 +1078,9 @@ For long term events, this should only consist of objects the game knows how to 
 An example of a mistake you can easily make - 
 
     target = spell.target_list[0]
-    game.timevent_add( some_callback, ( target ), t) # BAD!!!!
+    game.timevent_add( some_callback, ( target ), t) # BAD!!!! GAME WILL CRASH!
 
-This is wrong because `target` is not a PyObjHandle object - it's a PySpellTarget object, which will be invalid if the spell expires.
+This is wrong because `target` is not a PyObjHandle object - it's a PySpellTarget object, which will become invalid when the spell expires.
 
 Instead, you should do:
 
@@ -1104,10 +1096,10 @@ Hours elapsed from start of game + 2367: (i.e. there's an offset of 2367)
 Seconds elapsed from start of game:
 
 	game.time.time_game_in_seconds(game.time)
-	# Likewise, there's an offset of about 2367 hours, plus a few seconds perhaps.
-	# I.e. it starts at about 2367*60*60 = 8521200
-	# Tested ok to at least day 1023
-	# game flags should be able to store up to day 11208 at least (over 30 game years)
+		# Likewise, there's an offset of about 2367 hours, plus a few seconds perhaps.
+		# I.e. it starts at about 2367*60*60 = 8521200
+		# Tested ok to at least day 1023
+		# game flags should be able to store up to day 11208 at least (over 30 game years)
 
 	
 Shorter method:
