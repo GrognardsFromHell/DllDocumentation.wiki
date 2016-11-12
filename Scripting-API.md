@@ -1055,7 +1055,7 @@ Fade to black and pass time:
 
 
 
-### Time an event:
+### Time an event
 
 	game.timevent_add( callback, callback_args_tuple, time_ms, is_realtime )
 		# callback - the function to be executed when the time event transpires.
@@ -1081,7 +1081,19 @@ HOWEVER! The event will only trigger in THE MAP WHERE IT WAS SPAWNED. If you go 
 It does, however, count the time no matter where you are (i.e. you can pass the time in a completely different area, and it will work, once you return to where it was triggered that is)
 
 #### Note on callback args
-For long term events, this should only consist of objects the game knows how to save to file. Thus you shouldn't use any of the new Temple+ objects here. It's generally best to keep this simple (just numeric types and object handles).
+For long term events, this should only consist of objects the game knows how to save to file. Thus you shouldn't use any of the new Temple+ objects here. It's generally best to keep this simple (just numeric types, PyObjHandle and PyDice).
+
+An example of a mistake you can easily make - 
+
+    target = spell.target_list[0]
+    game.timevent_add( some_callback, ( target ), t) # BAD!!!!
+
+This is wrong because `target` is not a PyObjHandle object - it's a PySpellTarget object, which will be invalid if the spell expires.
+
+Instead, you should do:
+
+    target = spell.target_list[0]
+    game.timevent_add( some_callback, ( target.obj ), t) # GOOD!!!!
 
 ### Get Current Time
 
