@@ -1765,57 +1765,57 @@ obj_f_prototype_handle=429
 
 
 
-# 8. Caster Reference
+# 9. Caster Reference
 
 
 
 Wizard/Cleric/Druid:
 
-spells per day
-	base: 1, 2 2, 3 3 3, 4 4 4 4, ... (1 at first eligibility level)
-	bonus: ability bonus -> highest level. If over 4, pattern is:
-	... 3 3 2 2 2 2 1 1 1 1  (starting at spell level 1, ending at ability bonus)
+spells per day  
+	base: 1, 2 2, 3 3 3, 4 4 4 4, ... (1 at first eligibility level)  
+	bonus: ability bonus -> highest level. If over 4, pattern is:  
+	... 3 3 2 2 2 2 1 1 1 1  (starting at spell level 1, ending at ability bonus)  
 
 
-e.g. Lev 3, Int 16:
-1+1 = 2 level 2
-2+1 = 3 level 1
+e.g. Lev 3, Int 16:  
+1+1 = 2 level 2  
+2+1 = 3 level 1  
 
-Lev 5, Int 18:
-1+1 = 2 level 3
-2+1 = 3 level 2
-3+1 = 4 level 1
+Lev 5, Int 18:  
+1+1 = 2 level 3  
+2+1 = 3 level 2  
+3+1 = 4 level 1  
 
-Lev 9, Int 18:
-1+0 = 1 level 5
-2+1 = 3 level 4
-3+1 = 4 level 3
-4+1 = 5 level 2
-4+1 = 5 level 1
+Lev 9, Int 18:  
+1+0 = 1 level 5  
+2+1 = 3 level 4  
+3+1 = 4 level 3  
+4+1 = 5 level 2  
+4+1 = 5 level 1  
+  
 
-
-Wizard feats:
- bonus feat on levels 5, 10, 15,...
+Wizard feats:  
+ bonus feat on levels 5, 10, 15,...  
  
  
  Spells:
  
  Wiz
- 1 - Magic Missile, Grease, Sleep;     Enlarge Person, Shield
- 2 - Web, Glitterdust
+ 1 - Magic Missile, Grease, Sleep;     Enlarge Person, Shield  
+ 2 - Web, Glitterdust  
  
- Clr
- 1 - Bane, Bless, Cause Fear, Command, Cure Light Wounds, Divine Favor, Obscuring Mist, Sanctuary, Shield of Faith, Summon Monster I
- 2 - Aid, Bears Endurance, Hold Person, Inflict Moderate Wounds, Silence, Sound Burst, Summon Monster II
- 3 - Animate Dead, Bestow Curse, Blindness/Deafness, Cure Serious Wounds, Dispel Magic, Inflict Serious Wounds, Prayer, Searing Light, Summon Monster III; prebuff: Protection From Energy
- 4 - Cure Critical Wounds, Inflict Critical Wounds, Divine Power, Greater Magic Weapon, Poison, Summon Monster IV; prebuff: Freedom of Movement, 
- 5 - Slay Living, Righteous Might, Flame Strike, Greater Command, Summon Monster V; prebuff: Spell Resistance
- Domains:
+ Clr  
+ 1 - Bane, Bless, Cause Fear, Command, Cure Light Wounds, Divine Favor, Obscuring Mist, Sanctuary, Shield of Faith, Summon Monster I  
+ 2 - Aid, Bears Endurance, Hold Person, Inflict Moderate Wounds, Silence, Sound Burst, Summon Monster II  
+ 3 - Animate Dead, Bestow Curse, Blindness/Deafness, Cure Serious Wounds, Dispel Magic, Inflict Serious Wounds, Prayer, Searing Light, Summon Monster III; prebuff: Protection From Energy  
+ 4 - Cure Critical Wounds, Inflict Critical Wounds, Divine Power, Greater Magic Weapon, Poison, Summon Monster IV;   prebuff: Freedom of Movement,   
+ 5 - Slay Living, Righteous Might, Flame Strike, Greater Command, Summon Monster V; prebuff: Spell Resistance  
+ Domains:  
  
- Death	1 - Cause Fear		2 - Death Knell		3 - Animate Dead				4 - Death Ward		5 - Slay Living
- Law	1 - Prot from Chaos	2 - Calm Emotions	3 - Magic Circle Against Chaos	4 - Hold Monster	5 - Dispel Chaos
- Fire	1 - Burning Hands	2 - Resist Energy	3 - [none in ToEE]				4 - Fire Shield		5 - Dispel Fire
- Sun	1 - Endure Elements	2 - Heat Metal		3 - Searing Light				4 - Fire Shield		5 - Flame Strike
+ Death	1 - Cause Fear		2 - Death Knell		3 - Animate Dead				4 - Death Ward		5 - Slay Living  
+ Law	1 - Prot from Chaos	2 - Calm Emotions	3 - Magic Circle Against Chaos	4 - Hold Monster	5 - Dispel Chaos  
+ Fire	1 - Burning Hands	2 - Resist Energy	3 - [none in ToEE]				4 - Fire Shield		5 - Dispel Fire  
+ Sun	1 - Endure Elements	2 - Heat Metal		3 - Searing Light				4 - Fire Shield		5 - Flame Strike  
  
  
  
