@@ -33,3 +33,4 @@ Bonus type | Interpretation / Known uses
 40 | - Divine Power to Hit Bonus (NEW!)
 41 | - Insight Bonus (NEW!) used for Psi Speed Of Thought feat
 99 | - Special Equipment Skill Bonus (NEW!)
+856 | Melee Weapon Mastery feat bonus (NEW!)
