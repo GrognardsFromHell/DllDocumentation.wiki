@@ -102,6 +102,8 @@ As you can see, the [Power Attack](https://github.com/GrognardsFromHell/DllDocum
 
 Item-related conditions (such as "Damage Bonus") always keep the inventory index in their 3rd arg. This is maintained by the engine whenever it puts the item into an inventory slot. On that note, equipped items occupy slots 200-216.
 
+Feat-related conditions will init the 1st arg with the feat enum, and the second arg (if applicable) may hold a feat "subtype". You may override these with an OnConditionAdd callback, as many feats do. **If you don't, you may have unwanted initial values in those args, so beware!**
+
 ### Condition Nodes
 
 Whenever a Condition is instantiated onto a character (a game object), it creates a **Condition Node**.
