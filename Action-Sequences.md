@@ -124,10 +124,12 @@ Afterwards the process is as follows:
 
 1. Action Check: runs the `actionCheckFunc` callback. For some actions, this performs a Dispatch for an ActionCheck event.
 1. (for spells) assignment of D20SpellData into the Current Sequence SpellPacketBody field.
-1. Target check<br>
-For spells with non-personal targeting, or if a target is otherwise require and not yet specified, it brings up the UI picker at this stage and awaits user input. Otherwise it proceeds to the next stage.
-1. Add to Sequence:<br>This is where the Action gets appended to the Action Array inside the Action Sequence, using the `addToSeqFunc` callback. Additional actions may also be appended in the callback, e.g. Whirlwind Attack appends a Standard Attack action for every nearby opponent, and some actions may also stage a Move Action to reach an opponent before executing the action.<br>It also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
-1.
+1. Preliminary Target check<br>  
+For spells with non-personal targeting, or if a target is otherwise require and not yet specified, it brings up the UI picker at this stage and awaits user input. Otherwise it proceeds to the next stage.  
+If a target is already specefied, it'll run some basic checks on it with respect to the action's targeting specification (e.g. D20TC_SingleExcSelf will check exactly that).
+1. Add to Sequence:<br>This is where the Action gets appended to the Action Array inside the Action Sequence, using the `addToSeqFunc` callback.  
+Additional actions may also be appended in the callback, e.g. Whirlwind Attack appends a Standard Attack action for every nearby opponent, and some actions may also stage a Move Action to reach an opponent before executing the action.<br>It also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
+1. Sequence Perform<br>
 
 # List of Action Definitions
 
