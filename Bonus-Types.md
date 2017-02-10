@@ -13,7 +13,7 @@ Bonus type | Interpretation / Known uses
 6 | - will bonus
 7 | - cha bonus
 8 | - Dodge, Uncanny Dodge, Mobility, Combat Expertise ( no stacking limit ), Haste AC bonus, Invisibility Cap, Flatfooted AC bonus cap, Feint AC Bonus 2 Cap, Boots of Speed AC Bonus, Fight Defensively AC Bonus
-9 | - Tree Shape AC Bonus, Gaseous Form AC Bonus cap 0
+9 | - NPC AC Bonus, Tree Shape AC Bonus, Gaseous Form AC Bonus cap 0
 10 | - barkskin, 
 11 | - Deflection bonus, Chaos Hammer AC bonus, Magic Circle AC Bonus 2, Protection From Alignment AC Bonus, Protection from Monster AC Bonus
 12 | - Augment Summoning Stat Bonus, Weapon Masterwork To hit bonus, Weapon Enhancement To hit bonus, Armor Enhancement AC bonus, Fragarach To Hit Bonus, Magic Vestment AC Bonus
