@@ -184,6 +184,8 @@ Python doesn't really have that, except maybe in advanced versions, but it can b
     [game.particles_kill(i) for i in range(0, 200)]
 Nested:
     [[float(y) for y in x] for x in l]
+With condition:
+    [p for p in range(0,10) if p > 5]
 
 ###try / except:
     try:
