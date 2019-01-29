@@ -226,8 +226,11 @@ Map, location:
 e.g.:
 	if (attachee.map == 5121):
 
-	game.fade_and_teleport(0,0,0,game.party[0].map,X,Y)
-	
+	game.fade_and_teleport(t, sound_id, movie_id, map_id, X,Y)
+	# t - time to pass [seconds]
+	# sound_id - sound ID to play
+	# movie_id - movie ID to play
+	# map_id - map ID to teleport to
 	game.fade(48800,0,0,1) 
 	# first number is game time passed, measured in seconds
 	# second number is what sound should play
