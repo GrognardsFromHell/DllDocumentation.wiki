@@ -1809,6 +1809,9 @@ Wizard feats:
  1 - Magic Missile, Grease, Sleep;     Enlarge Person, Shield  
  2 - Web, Glitterdust  
  
+ Druid
+ 1 - Cure Light Wounds, Magic Stone, Entangle, Produce Flame, Summon Nature's Ally I;  Magic Fang, Shillelagh
+
  Clr  
  1 - Bane, Bless, Cause Fear, Command, Cure Light Wounds, Divine Favor, Obscuring Mist, Sanctuary, Shield of Faith, Summon Monster I  
  2 - Aid, Bears Endurance, Hold Person, Inflict Moderate Wounds, Silence, Sound Burst, Summon Monster II  
