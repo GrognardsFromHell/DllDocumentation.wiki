@@ -356,7 +356,7 @@ Feats:
 	# list of attachee's feat;
 	# it returns a tuple of feats - e.g. "(alertness, iron will, power attack)"
 
-
+        pc.feat_add(x) # adds feat; Temple+ only
 Reputation:
 -----------------
 Check reputation:
