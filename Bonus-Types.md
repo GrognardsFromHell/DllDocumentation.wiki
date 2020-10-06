@@ -16,7 +16,8 @@ Bonus type | Interpretation / Known uses
 9 | - NPC AC Bonus, Tree Shape AC Bonus, Gaseous Form AC Bonus cap 0
 10 | - barkskin, 
 11 | - Deflection bonus, Chaos Hammer AC bonus, Magic Circle AC Bonus 2, Protection From Alignment AC Bonus, Protection from Monster AC Bonus
-12 | - Augment Summoning Stat Bonus, Weapon Masterwork To hit bonus, Weapon Enhancement To hit bonus, Armor Enhancement AC bonus, Fragarach To Hit Bonus, Magic Vestment AC Bonus
+12 | - Attribute Enhancement Bonus,  
+Augment Summoning Stat Bonus, Weapon Masterwork To hit bonus, Weapon Enhancement To hit bonus, Armor Enhancement AC bonus, Fragarach To Hit Bonus, Magic Vestment AC Bonus
 13 | - morale (?)   used by cause fear,  Aid To Hit Bonus 2, Bless To Hit Bonus 2, Bane To Hit Bonus 2, Heroism To Hit Bonus 2, Aura Of Courage saving throw
 14 | - Prayer, Divine Favor
 15 | - Saving Throw Resisance Bonus, Luck Poison Save Bonus
