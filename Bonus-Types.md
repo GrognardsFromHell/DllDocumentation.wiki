@@ -34,4 +34,5 @@ Bonus type | Interpretation / Known uses
 41 | - Insight Bonus (NEW!) used for Psi Speed Of Thought feat
 99 | - Special Equipment Skill Bonus (NEW!)
 100-150 | Reserved for doug1234
+151-200 | Reserved for Sagenlicht
 856 | Melee Weapon Mastery feat bonus (NEW!)
