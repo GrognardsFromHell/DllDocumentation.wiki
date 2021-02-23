@@ -35,4 +35,6 @@ Bonus type | Interpretation / Known uses
 99 | - Special Equipment Skill Bonus (NEW!)
 100-150 | Reserved for doug1234
 151-200 | Reserved for Sagenlicht
+151 | Alchemical Bonus
+152 | Luck Bonus
 856 | Melee Weapon Mastery feat bonus (NEW!)
