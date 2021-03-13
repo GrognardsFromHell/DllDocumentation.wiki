@@ -38,4 +38,5 @@ Bonus type | Interpretation / Known uses
 151 | Alchemical Bonus
 152 | Luck Bonus
 153 | Sacred Bonus
+154 | Profane Bonus
 856 | Melee Weapon Mastery feat bonus (NEW!)
