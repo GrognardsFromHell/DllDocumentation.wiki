@@ -18,7 +18,7 @@ Bonus type | Interpretation / Known uses
 11 | - Deflection bonus, Chaos Hammer AC bonus, Magic Circle AC Bonus 2, Protection From Alignment AC Bonus, Protection from Monster AC Bonus
 12 | - Attribute Enhancement Bonus, Augment Summoning Stat Bonus, Weapon Masterwork To hit bonus, Weapon Enhancement To hit bonus, Armor Enhancement AC bonus, Fragarach To Hit Bonus, Magic Vestment AC Bonus
 13 | - morale (?)   used by cause fear,  Aid To Hit Bonus 2, Bless To Hit Bonus 2, Bane To Hit Bonus 2, Heroism To Hit Bonus 2, Aura Of Courage saving throw
-14 | - Prayer, Divine Favor
+14 | - Luck Bonus, e.g. Prayer, Divine Favor
 15 | - Saving Throw Resisance Bonus, Luck Poison Save Bonus
 18 | - Insight Bonus (True Strike)
 21 | - Circumstance Bonus (no stacking limit)   Potion of hiding/sneaking 0x100d2b20, Thieves Tools Masterwork (0x10104530), Cooperation Bonus (secret door search)
@@ -36,7 +36,6 @@ Bonus type | Interpretation / Known uses
 100-150 | Reserved for doug1234
 151-200 | Reserved for Sagenlicht
 151 | Alchemical Bonus
-152 | Luck Bonus
 153 | Sacred Bonus
 154 | Profane Bonus
 856 | Melee Weapon Mastery feat bonus (NEW!)
