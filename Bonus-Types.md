@@ -13,7 +13,7 @@ Bonus type | Interpretation / Known uses
 6 | - will bonus
 7 | - cha bonus
 8 | - Dodge, Uncanny Dodge, Mobility, Combat Expertise ( no stacking limit ), Haste AC bonus, Invisibility Cap, Flatfooted AC bonus cap, Feint AC Bonus 2 Cap, Boots of Speed AC Bonus, Fight Defensively AC Bonus
-9 | - NPC AC Bonus, Tree Shape AC Bonus, Gaseous Form AC Bonus cap 0, Amulet of Natural Armor bonus
+9 | - NPC AC Bonus, Tree Shape AC Bonus, Gaseous Form AC Bonus cap 0, Amulet of Natural Armor bonus, Righteous Might Natural Armor AC Bonus (after fix, was 35)  
 10 | - barkskin, 
 11 | - Deflection bonus, Chaos Hammer AC bonus, Magic Circle AC Bonus 2, Protection From Alignment AC Bonus, Protection from Monster AC Bonus
 12 | - Attribute Enhancement Bonus, Augment Summoning Stat Bonus, Weapon Masterwork To hit bonus, Weapon Enhancement To hit bonus, Armor Enhancement AC bonus, Fragarach To Hit Bonus, Magic Vestment AC Bonus, Weapon Keen / Improved Critical crit range bonus (in Temple+)
@@ -28,6 +28,7 @@ Bonus type | Interpretation / Known uses
 32 | - Synergy (?)
 33 | - Shield Enhancement AC Bonus
 34 | - Skill Competence Bonus, Guidance, Potion of Heroism/SuperHeroism (0x100d2b40), Armor Shadow / Silent Moves (0x10102370; registers as "feat"), Charisma Competence Bonus (0x10104880; feat (probably for paladins???)), Bracers of Archery To Hit (Feat)
+35 | - Was Righteous Might (in vanilla)  
 36 | - Spell Resistance?
 37 | - Bracers of Archery cap, Weapon Proficiency Penalty
 40 | - Divine Power to Hit Bonus (NEW!)
