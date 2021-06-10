@@ -21,6 +21,7 @@ Bonus type | Interpretation / Known uses
 14 | - Luck Bonus, e.g. Prayer, Divine Favor
 15 | - Saving Throw Resisance Bonus, Luck Poison Save Bonus
 18 | - Insight Bonus (True Strike)
+19 | - Concealment (e.g. Fog Cloud, Blur)
 21 | - Circumstance Bonus (no stacking limit)   Potion of hiding/sneaking 0x100d2b20, Thieves Tools Masterwork (0x10104530), Cooperation Bonus (secret door search)
 28 | - Armor Bonus, Gaseous Form AC Bonus Cap 0, Mage Armor AC bonus
 29 | - Two Weapon Defense, Shield AC Bonus, Buckler AC Bonus, Shield Spell AC Bonus, Shield of Faith AC Bonus
