@@ -132,35 +132,48 @@ The first thing that has to happen is that an "Add To Sequence" call is made. Fo
 - 0x100961C0 sequencePerform()  
 
 ## UiIntgameGenerateSequence:  
-Prepares an automatic action sequence when hovering the mouse over an object
+Prepares an automatic action sequence when hovering the mouse over an object (gets target via screen raycast).
+Part of the UiIntgame widget (generic window that covers the whole screen).
+### Stages  
 - ActionTypeAutomatedSelection(raycastObj)
 - GlobD20ActnSetTarget(raycastObj) - checks result, if OK:  
 - ActionAddToSeq()  
-
-Radial menu hotkey:
-
-prepare GlobD20Action (Init, SetTypeAndData1, SetTarget..)
-ActionAddToSeq()
-
-ActionAddToSeq()  
-  - runs actionCheckFunc()
-  - if not ok, returns with error code
-  - (runs addD20AToSeq(), which is only used here )
+- Then when the user left clicks, it invokes  
+  UiIntgamePathSequenceHandler (0x10174790), which does  
+- sequencePerform()  
 
 
-AI:
-
-
-Afterwards the process is as follows:
-
-1. Action Check: runs the `actionCheckFunc` callback. For some actions, this performs a Dispatch for an ActionCheck event.
+## ActionAddToSeq()  
+1. Action Check: runs the **`actionCheckFunc`** callback. For some actions, this performs a Dispatch for an ActionCheck event.  If not ok, returns with error code.
 1. (for spells) assignment of D20SpellData into the Current Sequence SpellPacketBody field.
-1. Preliminary Target check<br>  
-For spells with non-personal targeting, or if a target is otherwise require and not yet specified, it brings up the UI picker at this stage and awaits user input. Otherwise it proceeds to the next stage.  
-If a target is already specefied, it'll run some basic checks on it with respect to the action's targeting specification (e.g. D20TC_SingleExcSelf will check exactly that).
-1. Add to Sequence:<br>This is where the Action gets appended to the Action Array inside the Action Sequence, using the `addToSeqFunc` callback.  
-Additional actions may also be appended in the callback, e.g. Whirlwind Attack appends a Standard Attack action for every nearby opponent, and some actions may also stage a Move Action to reach an opponent before executing the action.<br>It also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
-1. Sequence Perform<br>
+1. d20Sys.TargetCheck() - Preliminary Target check  
+For spells with non-personal targeting, or if a target is otherwise required and not yet specified, it brings up the UI picker at this stage and awaits user input. Otherwise it proceeds to the next stage.  
+If a target is already specified, it'll run some basic checks on it with respect to the action's targeting specification (e.g. D20TC_SingleExcSelf will check exactly that).
+1. Add to Sequence:  
+This is where the initial Action gets appended to the Action Array inside the Action Sequence, using the **`addToSeqFunc`** callback.  
+Additional actions may also be appended in the callback, e.g. Whirlwind Attack appends a Standard Attack action for every nearby opponent, and some actions may also stage a Move Action to reach an opponent before executing the action.  
+If movement is added, it may also add things such as AoOs and Ready vs. Approach triggers.  
+Lastly, it also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_FullAttack`
+
+## sequencePerform()
+- Marks curSeq flags with SEQF_PERFORMING
+- Invokes ActionPerform() in a loop
+- Loop ends if:  
+  - any of the actions performed are flagged with D20CAF_NEED_PROJECTILE_HIT or D20CAF_NEED_ANIM_COMPLETED
+  - SEQF_PERFORMING is unset
+
+## ActionPerform()
+- Advances the curSeq field d20aCurIdx
+- Does action checks (0x10096450):  
+  - **`tgtCheckFunc`**
+  - seqCheckAction() (this is also used inside UnspecifiedAttackAddToSeq)
+    - TurnBasedStatusUpdate()  
+      - ActionCostProcess() - calls **`actionCost`**
+      - 
+    - **`actionCheckFunc`**
+  - **`locCheckFunc`** - uses performer location as input
+  - If any action in the sequence is flagged D20ADF_DoLocationCheckAtDestination:  
+  ActionSequenceChecksRegardLoc with d20a->path->to
 
 # List of Action Definitions
 
