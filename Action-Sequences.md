@@ -120,6 +120,37 @@ Many of these callbacks return an error code - enumerated by [ActionErrorCode](h
 
 The first thing that has to happen is that an "Add To Sequence" call is made. For the player this is usually from the UI system, which can be triggered by clicking the cursor, choosing a radial menu option or pressing a hotkey.
 
+## Sequence contexts
+- NormalLmbHandleTarget - out of combat mouse handling, e.g. talking / opening containers
+- UiIntgameGenerateSequence
+- RadialMenuKeypressHandler
+- HandleNonCombatKeyStateChange - calls radial menu handler
+- AI system - the various AiTactic's
+
+## Key functions
+- 0x10097C20 ActionAddToSeq()  
+- 0x100961C0 sequencePerform()  
+
+UiIntgameGenerateSequence:
+
+- ActionTypeAutomatedSelection
+- GlobD20ActnSetTarget - checks result, if OK:  
+- ActionAddToSeq  
+
+Radial menu hotkey:
+
+prepare GlobD20Action (Init, SetTypeAndData1, SetTarget..)
+ActionAddToSeq()
+
+ActionAddToSeq()  
+  - runs actionCheckFunc()
+  - if not ok, returns with error code
+  - (runs addD20AToSeq(), which is only used here )
+
+
+AI:
+
+
 Afterwards the process is as follows:
 
 1. Action Check: runs the `actionCheckFunc` callback. For some actions, this performs a Dispatch for an ActionCheck event.
