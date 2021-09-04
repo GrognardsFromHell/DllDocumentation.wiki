@@ -122,7 +122,7 @@ The first thing that has to happen is that an "Add To Sequence" call is made. Fo
 
 ## Sequence contexts
 - NormalLmbHandleTarget - out of combat mouse handling, e.g. talking / opening containers
-- UiIntgameGenerateSequence
+- UiIntgameGenerateSequence (0x10174100)
 - RadialMenuKeypressHandler
 - HandleNonCombatKeyStateChange - calls radial menu handler
 - AI system - the various AiTactic's
@@ -131,11 +131,11 @@ The first thing that has to happen is that an "Add To Sequence" call is made. Fo
 - 0x10097C20 ActionAddToSeq()  
 - 0x100961C0 sequencePerform()  
 
-UiIntgameGenerateSequence:
-
-- ActionTypeAutomatedSelection
-- GlobD20ActnSetTarget - checks result, if OK:  
-- ActionAddToSeq  
+## UiIntgameGenerateSequence:  
+Prepares an automatic action sequence when hovering the mouse over an object
+- ActionTypeAutomatedSelection(raycastObj)
+- GlobD20ActnSetTarget(raycastObj) - checks result, if OK:  
+- ActionAddToSeq()  
 
 Radial menu hotkey:
 
