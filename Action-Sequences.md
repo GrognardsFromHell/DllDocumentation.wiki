@@ -120,21 +120,21 @@ Many of these callbacks return an error code - enumerated by [ActionErrorCode](h
 
 The first thing that has to happen is that an "Add To Sequence" call is made. For the player this is usually from the UI system, which can be triggered by clicking the cursor, choosing a radial menu option or pressing a hotkey.
 
-## Sequence contexts
+## Sequence generation
 - NormalLmbHandleTarget - out of combat mouse handling, e.g. talking / opening containers
 - UiIntgameGenerateSequence (0x10174100)
 - RadialMenuKeypressHandler
 - HandleNonCombatKeyStateChange - calls radial menu handler
 - AI system - the various AiTactic's
 
-## Key functions
+### Key functions
 - 0x10097C20 ActionAddToSeq()  
 - 0x100961C0 sequencePerform()  
 
-## UiIntgameGenerateSequence:  
+### UiIntgameGenerateSequence:  
 Prepares an automatic action sequence when hovering the mouse over an object (gets target via screen raycast).
 Part of the UiIntgame widget (generic window that covers the whole screen).
-### Stages  
+#### Stages  
 - ActionTypeAutomatedSelection(raycastObj)
 - GlobD20ActnSetTarget(raycastObj) - checks result, if OK:  
 - ActionAddToSeq()  
@@ -169,11 +169,32 @@ Lastly, it also marks the actions with `D20CAF_FULL_ATTACK` if `tbsFlags & TBSF_
   - seqCheckAction() (this is also used inside UnspecifiedAttackAddToSeq)
     - TurnBasedStatusUpdate()  
       - ActionCostProcess() - calls **`actionCost`**
-      - 
+      - If failed, calls **`turnBasedStatusCheck`**, and then if ok, **`actionCost`** again
     - **`actionCheckFunc`**
   - **`locCheckFunc`** - uses performer location as input
   - If any action in the sequence is flagged D20ADF_DoLocationCheckAtDestination:  
   ActionSequenceChecksRegardLoc with d20a->path->to
+- Handling for AOOs, which adds and perform interrupt sequences, and terminate the execution of the current one (to be resumed later)
+- Handling for Counterspells
+- **`performFunc`**
+- Handling for other Interrupts
+- Return
+- If any of the checks failed or reached final action:  curSeqNext()
+
+## curSeqNext()
+- Generally this moves on to next sequence
+
+## Examples
+
+### Unspecified Attack
+- This action is used when you just left click on an enemy without picking an explicit action.
+- Sets global flag `performingDefaultAction`
+- If holding charge: add touch attack sequence.
+- Ranged weapons ...
+- If out of reach
+
+### Full Attack
+### Single Attack
 
 # List of Action Definitions
 
