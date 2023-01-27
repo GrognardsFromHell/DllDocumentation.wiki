@@ -5,9 +5,9 @@ Note: this document was originally written for vanilla ToEE. Temple+ has expande
 See the following for up to date method lists:  
 
 Python object methods:
-https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_object.cpp#L4426
+https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_object.cpp#L4426  
 PyGame methods:  
-https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_game.cpp#L1457
+https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_game.cpp#L1457  
 
 
 ### 1. General
