@@ -6,7 +6,7 @@ See the following for up to date method lists:
 
 Python object methods:
 https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_object.cpp#L4426
-PyGame methods:
+PyGame methods:  
 https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_game.cpp#L1457
 
 
