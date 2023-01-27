@@ -1,5 +1,14 @@
 # Table of Contents
 
+Note: this document was originally written for vanilla ToEE. Temple+ has expanded the python API quite a bit, rendering this somewhat outdated. Nevertheless it's a good reference for beginner modders. Keep in mind Temple+ can quite easily extend the API further. 
+
+See the following for up to date method lists:  
+
+Python object methods:
+https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_object.cpp#L4426
+PyGame methods:
+https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_game.cpp#L1457
+
 
 ### 1. General
 ### 2. [Basics](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API#2-basics-1)
