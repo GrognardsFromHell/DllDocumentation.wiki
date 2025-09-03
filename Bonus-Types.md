@@ -35,6 +35,7 @@ Bonus type | Interpretation / Known uses
 37 | - Bracers of Archery cap, Weapon Proficiency Penalty
 40 | - Divine Power to Hit Bonus (NEW!)
 41 | - Insight Bonus (NEW!) used for Psi Speed Of Thought feat
+42 | - Deafness initiative penalty (NEW)
 99 | - Special Equipment Skill Bonus (NEW!)
 100-150 | Reserved for doug1234
 151-200 | Reserved for Sagenlicht
